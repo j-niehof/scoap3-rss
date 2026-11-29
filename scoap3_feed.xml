@@ -5,7 +5,7 @@
     <link>https://repo.scoap3.org/</link>
     <description>20 most recent open-access high-energy physics articles from SCOAP3 with CERN or United States affiliations.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 17:54:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 18:27:00 +0000</lastBuildDate>
     <item>
       <title>Triaxial shapes and the angular structure of nuclear three-body correlations</title>
       <link>https://doi.org/10.1016/j.physletb.2026.141213</link>
@@ -29,20 +29,6 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1007/JHEP11(2026)251</guid>
     </item><item>
-      <title>Configurational temperature in matrix models and random matrix ensembles</title>
-      <link>https://doi.org/10.1007/JHEP11(2026)258</link>
-      <description>We investigate the configurational temperature estimator in interacting matrix models and Gaussian random-matrix ensembles. The estimator follows from an exact Schwinger-Dyson identity and may be expressed in terms of the gradient and Hessian of the action. We study the Gross-Witten-Wadia model, a quartic double-well matrix model, and the Gaussian Orthogonal, Unitary, and Symplectic Ensembles. In all cases, the estimator satisfies the exact Schwinger-Dyson identity, β = 1, within statistical uncertainties. Separating the estimator into isotropic and anisotropic parts, we find that the leading finite-N corrections satisfy the approximate relation β − 1 ≃ −β . We also show that the configurational-temperature estimator provides a sensitive measure-level diagnostic of Monte Carlo sampling. In a double-well matrix model, however, we find that agreement with the exact configurational-temperature identity does not by itself guarantee global equilibration when slow collective degrees of freed</description>
-      <source url="https://doi.org/10.1007/JHEP11(2026)258">Journal of High Energy Physics</source>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP11(2026)258</guid>
-    </item><item>
-      <title>Charged black holes in the 1/N expansion</title>
-      <link>https://doi.org/10.1007/JHEP11(2026)249</link>
-      <description>We study some implications of SU (N) × U (1) theories coupled to gravity in the large-N limit. We find that in theories with quarks transforming as q ~ ( , 1), black holes (BH) with charge larger than a critical value approach extremality (M_BH=sqrt2M_PlQ_BH) as they evaporate. This occurs because BHs in this theory can only lose charge by emitting baryons, a process suppressed by a combinatoric factor e . Once extremality is reached the BH evolution halts for exponentially long times, τ ∝ e , without being protected by any symmetry. At times t ≳ τ the BH forms a cloud of deconfined quarks around it, a quark corona. The quarks are connected to the horizon by strings extending throughout distances that can be much larger than the inverse of the confinement scale, Lambda_N^-1 . Strikingly, due to energy conservation, these long strings cannot break even for light quarks. These effects can be further enhanced in clockwork-like theories based on Yang-Mills sectors of the type, SU (N ) × SU</description>
-      <source url="https://doi.org/10.1007/JHEP11(2026)249">Journal of High Energy Physics</source>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP11(2026)249</guid>
-    </item><item>
       <title>A determination of the backscattering probability of low-energy antiprotons</title>
       <link>https://doi.org/10.1140/epjc/s10052-026-16553-8</link>
       <description>It is commonly assumed that antiprotons impinging on a material surface annihilate promptly with the nuclei of the material. However, at kinetic energies of a few keV, this assumption may not hold. As with low-energy protons, electrons or positrons that can be reflected from a target, they may undergo large-angle Coulomb scattering before annihilation occurs, thereby appearing to be “backscattered” from the material surface. This backscattering fraction, largely unknown, is a crucial ingredient to the determination of the production cross-section of antihydrogen atoms in the GBAR experiment. This paper presents a determination of the probability that 4 and 6 keV antiprotons backscatter on the surface of a Micro-Channel Plate detector used for beam imaging at GBAR. No evidence for backscattering has been found and an upper limit of 14% at 68% confidence level has been set on this probability. The impact of backscattering on the determination of the number of antiprotons that participate</description>
@@ -50,6 +36,14 @@
       <author>et al.</author>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-16553-8</guid>
+    </item><item>
+      <title>The QCD energy-momentum tensor on the lattice: non-perturbative renormalization with N f = 3</title>
+      <link>https://doi.org/10.1007/JHEP11(2026)233</link>
+      <description>We construct the traceless components of the energy-momentum tensor on the lattice for QCD with N = 3 flavours, such that their correlation functions satisfy the appropriate Ward identities in the continuum limit. To carry out this program, we define the theory on the lattice by the Wilson-plaquette and the O(a)-improved Wilson actions for gluons and quarks respectively. The discretization of the space-time entails that (i) the irreducible nonet representation of the SO(4) group splits into a triplet and a sextet irreducible representations of the hypercubic group, and (ii) for each multiplet non-perturbative determinations of the gluonic and fermionic renormalization constants are required. The bare gluonic components of the energy-momentum tensor are defined via the clover discretization of the field strength tensor, while the fermionic ones are discretized by appropriate combinations of symmetric covariant derivatives. For both the triplet and sextet representations, the two indepen</description>
+      <source url="https://doi.org/10.1007/JHEP11(2026)233">Journal of High Energy Physics</source>
+      <author>et al.</author>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP11(2026)233</guid>
     </item><item>
       <title>The QCD energy-momentum tensor on the lattice: non-perturbative renormalization with N f = 3</title>
       <link>https://doi.org/10.1007/JHEP11(2026)233</link>
@@ -112,12 +106,28 @@
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/8rg8-tmgg</guid>
     </item><item>
-      <title>Extremely High-Energy Bremsstrahlung in Matter</title>
-      <link>https://doi.org/10.1103/rk4d-45t9</link>
-      <description>The theory of bremsstrahlung e→eγ by extremely high energy electrons passing through ordinary matter has been qualitatively incomplete. We revisit the suppression of bremsstrahlung by the Landau-Pomeranchuk-Migdal effect, here accounting for quantum disruption of that effect from pair production. Our analysis covers the full range of ultrarelativistic electron and photon energies (subject to a few simplifying approximations).</description>
-      <source url="https://doi.org/10.1103/rk4d-45t9">Physical Review Letters</source>
+      <title>Calculating extremely high-energy bremsstrahlung in matter</title>
+      <link>https://doi.org/10.1103/8rg8-tmgg</link>
+      <description>Ultrarelativistic electrons initiate electromagnetic showers in ordinary matter that evolve through bremsstrahlung and pair production. At very high energy, the quantum mechanical duration of bremsstrahlung becomes longer than the mean free time to elastically scatter from the medium, leading to a significant suppression known as the Landau-Pomeranchuk-Migdal (LPM) effect. For some ranges of bremsstrahlung photon and initial electron energies (kγ,E), the duration becomes so long that it will also overlap with subsequent pair production by the bremsstrahlung photon, disrupting LPM suppression and drastically changing LPM predictions. We have previously calculated this change for extremely high energies (kγ≫2 TeV or more, depending on the medium), for which the electron mass and medium-induced photon mass could be ignored. In this paper, we extend that analysis to lower (but still ultrarelativistic) energy by accounting for those masses, leading to a rich map of behavior in different reg</description>
+      <source url="https://doi.org/10.1103/8rg8-tmgg">Physical Review D</source>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/rk4d-45t9</guid>
+      <guid isPermaLink="false">https://doi.org/10.1103/8rg8-tmgg</guid>
+    </item><item>
+      <title>Probing the electron Yukawa coupling with resonant Higgs boson production at FCC-ee in e^+e^-→ H → WW^* lepton-plus-jets final states</title>
+      <link>https://doi.org/10.1140/epjc/s10052-026-16475-5</link>
+      <description>We report a detailed simulation study of the search for s-channel Higgs boson production in e^+e^-collisions at a center-of-mass (c.m.) energy of sqrts=125,textrmGeV at the CERN Future Circular Collider (FCC-ee), as a means to constrain the electron Yukawa coupling, y_e . The process of interest is e^+e^-→ H→ WW^*→ ell ^± ν + jj with four different WW^* final states considered, involving both on-and off-shell W bosons decaying either into dileptons ( ell ^± = e^± and μ ^± , including those from τ ^± decays) or into dijets (jj). Signal and background events are discriminated through a multiclass gradient boosted decision tree exploiting a comprehensive set of kinematic and topological variables across the four final-state categories. Assuming a monochromatized c.m. energy spread commensurate with the Higgs boson width, yielding a σ _ee→ H = 280 ab resonant cross section, and an integrated luminosity of 10 ab ^-1 , the analysis achieves a combined statistical significance of 2.0 standard</description>
+      <source url="https://doi.org/10.1140/epjc/s10052-026-16475-5">European Physical Journal C</source>
+      <author>et al.</author>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-16475-5</guid>
+    </item><item>
+      <title>Inclusive mathrm psi (2S) production at midrapidity in pp collisions at sqrts = 13 TeV</title>
+      <link>https://doi.org/10.1140/epjc/s10052-026-15879-7</link>
+      <description>Inclusive production of mathrm psi (2S) mesons is measured at midrapidity ( |y| &lt; 0.9 ) in pp collisions at sqrts = 13 TeV using the ALICE detector at the LHC, extending the available midrapidity coverage towards lower transverse-momentum ( p_textrmT ). The measurement is performed in the p_textrmT range of 4 to 16 GeV/ c and is based on events triggered by the Transition Radiation Detector, corresponding to an integrated luminosity of 1.7 ± 1.8% (syst.) pb ^-1 . The p_textrmT-differential production cross section of the mathrm psi (2S) and its ratio to the mathrm J/psi production cross section are presented. The results extend the accessible p_textrmT range down to 4 GeV/ c , and a mild rise of the mathrm psi (2S)-to-mathrm J/psi cross section ratio with increasing p_textrmT is observed. The measurements are compared with theoretical predictions based on NRQCD and the ICEM model.</description>
+      <source url="https://doi.org/10.1140/epjc/s10052-026-15879-7">European Physical Journal C</source>
+      <author>et al.</author>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-15879-7</guid>
     </item><item>
       <title>Crossover or first-order? Regularization effects in a contact interaction treatment * Supported by the Natural Science Foundation of Jiangsu Province (BK20220122); the National Natural Science Foundation of China (12233002), and the Program of China Scholarship Council (202606190076)</title>
       <link>https://doi.org/10.1088/1674-1137/aea287</link>
