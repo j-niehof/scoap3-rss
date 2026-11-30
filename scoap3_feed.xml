@@ -5,8 +5,66 @@
     <link>https://repo.scoap3.org/</link>
     <description>20 most recent open-access high-energy physics articles from SCOAP3 with CERN or United States affiliations.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 18:27:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:03:31 +0000</lastBuildDate>
     <item>
+      <title>Search for Nonresonant Triple Higgs Boson Production in the Final State with Six Bottom Quarks in Proton-Proton Collisions at s=13 TeV</title>
+      <link>https://doi.org/10.1103/2zxk-9yvw</link>
+      <description>A search for nonresonant triple Higgs boson (HHH) production in the final state with six bottom quarks is performed using proton-proton collisions at s=13 TeV corresponding to an integrated luminosity of 138 fb−1 recorded by the CMS experiment. No significant excess of events over the background prediction is seen. Observed (expected) 95% confidence level upper limits on the signal cross section are set at 44 (43) fb, corresponding to 588 (572) times the standard model expectation. The HHH process is directly sensitive to both the trilinear and quartic Higgs self-couplings. The observed (expected) constraint on the quartic coupling modifier κ4 is −177κ4185 (−180κ4190), assuming κ3=1. The corresponding constraint on the trilinear coupling modifier κ3 is −7.4κ312.4 (−6.4κ311.2), assuming κ4=1. This analysis provides the most stringent constraint to date on nonresonant HHH production and excludes, for the first time, part of the (κ3,κ4) space allowed by the perturbative unitarity bound.</description>
+      <source url="https://doi.org/10.1103/2zxk-9yvw">Physical Review Letters</source>
+      <author>et al.</author>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/2zxk-9yvw</guid>
+    </item><item>
+      <title>Search for Heavy Resonances Decaying into Four-Lepton Final States via Light Bosons in Proton-Proton Collisions at s=13 TeV</title>
+      <link>https://doi.org/10.1103/vkyn-sp78</link>
+      <description>A search for a resonance heavier than 250 GeV decaying into four leptons via two intermediate bosons is presented. The search uses proton-proton collision data at s=13 TeV collected by the CMS experiment, corresponding to an integrated luminosity of 138 fb−1. Novel techniques are used to enhance the sensitivity to a collimated pair of dileptons reconstructed as a single merged object, resulting from the decay of an intermediate light boson. No significant excess of data over the background predictions is observed. Upper limits are set on the production cross section for a four-lepton resonance, including the previously unexplored phase space at the LHC with a dilepton mass of 0.4–15 GeV.</description>
+      <source url="https://doi.org/10.1103/vkyn-sp78">Physical Review Letters</source>
+      <author>et al.</author>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/vkyn-sp78</guid>
+    </item><item>
+      <title>High energy photon polarimetry at lepton colliders: Quantum information from converted photons</title>
+      <link>https://doi.org/10.1103/nn51-zg5k</link>
+      <description>We study high-energy photons produced at a lepton collider that convert into an e+e− pair in the detector, as a tool for measuring quantum information observables. We consider single-and double-conversion processes in e+e−→γγ and e+e−→e+e−γ. Single conversions enable an in situ extraction of the spin-analyzing power, while double conversions probe polarization correlations. Focusing on the Belle-II detector, we show that, depending on the reconstruction resolution of the opening angle of the conversion e+e− pair, quantum correlations of the diphoton system can be probed. In particular, measurements of violations of the Bell inequality, quantum discord, concurrence, nonstabilizerness, and steerability with spatially separated GeV-scale photons can be made at high significance.</description>
+      <source url="https://doi.org/10.1103/nn51-zg5k">Physical Review D</source>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/nn51-zg5k</guid>
+    </item><item>
+      <title>Second-order effective renormalized Hamiltonian of quantum chromodynamics</title>
+      <link>https://doi.org/10.1103/8vbs-8zql</link>
+      <description>The effective Hamiltonian of quantum chromodynamics in the front form of Hamiltonian dynamics is calculated and renormalized. The renormalization group procedure for effective particles up to the second order in the coupling constant is used. Small gluon mass is used to regulate infrared singularities of the theory. The counterterms necessary to renormalize the theory are determined by computing matrix elements of the effective Hamiltonian. The effective Hamiltonians are well-defined symmetric forms on a dense subspace of the Fock space. The zero modes are cut off but, once ultraviolet renormalization is performed, no divergences are found in the color singlet subspace in the limit of the gluon mass approaching zero. A major result is that the interplay between self-energy terms and gluon exchange effective terms generates a term proportional to the quadratic SU(3) Casimir operator times the logarithm of the gluon mass. Therefore, the matrix elements are logarithmically divergent in th</description>
+      <source url="https://doi.org/10.1103/8vbs-8zql">Physical Review D</source>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/8vbs-8zql</guid>
+    </item><item>
+      <title>Enhanced stellar production of weakly interacting slim particles from nonthermal nuclear cascades</title>
+      <link>https://doi.org/10.1103/lq2w-w6vp</link>
+      <description>Weakly interacting slim particles (WISPs) can be produced in stars through the conversion of nonthermal photons generated in nuclear reactions. Previous studies have generally treated these sources only at the level of their primary injection lines. We show that this picture is incomplete; repeated Compton scatterings redistribute the injected photons into a broad low-energy spectrum, while associated positrons can thermalize and annihilate into a 511 keV line. Together, these effects define a generic nonthermal photon reservoir and thus a broadly applicable source term for any photon-coupled WISP. We develop a general framework for this mechanism and illustrate its impact with the example of dark-photon production in the solar pp chain. Our results show that nonthermal stellar WISP production can be substantially underestimated if Compton reprocessing and positron annihilation are neglected. We further identify the energy window above ≃90 keV, where this reprocessed reservoir becomes </description>
+      <source url="https://doi.org/10.1103/lq2w-w6vp">Physical Review D</source>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/lq2w-w6vp</guid>
+    </item><item>
+      <title>Fate of metastable vacua in the type-II two-Higgs-doublet model</title>
+      <link>https://doi.org/10.1103/rd6l-1q9s</link>
+      <description>The scalar potential of the two-Higgs-doublet model (2HDM) can admit multiple nondegenerate vacua due to the presence of the two Higgs doublets unlike the Standard Model. For a physically viable parameter point, one of these vacua must correspond to the physical electroweak (EW) symmetry breaking vacuum with the vacuum expectation value of about 246 GeV. Given the complex structure of the scalar potential, the physical EW vacuum may be metastable in nature rather than the global minimum of the potential. In this work, we delineate regions of the parameter space in the type-II 2HDM accommodating multiple extrema of the scalar potential and analyze, in a gauge-independent manner, the stability of the EW vacuum there at the tree level and beyond. A Bayesian global fit of the type-II 2HDM, including next-to-leading-order (NLO) unitarity constraints and the latest experimental measurements, excludes the parameter space regions that lead to a metastable EW vacuum at both tree and one-loop le</description>
+      <source url="https://doi.org/10.1103/rd6l-1q9s">Physical Review D</source>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/rd6l-1q9s</guid>
+    </item><item>
+      <title>WIMP dark matter and SO(10) unification with parity</title>
+      <link>https://doi.org/10.1103/wlnt-tgn7</link>
+      <description>We consider weakly interacting massive particle (WIMP) dark matter in an SO(10) unified theory that solves the strong CP problem via parity. In the minimal embedding into the fundamental of SO(10), WIMP dark matter has a colored partner whose decays lead to cosmological problems unless its mass is much above that of the dark matter. We find that this mass hierarchy can be naturally achieved by an SO(10)×CP symmetry breaking Higgs with a missing vacuum expectation value structure. The mass hierarchy between dark matter and the colored partner lowers the unification scale, enhancing the proton decay rate. Hyper-Kamiokande will probe the parameter space with precise gauge coupling unification. We derive the range of the top quark mass and the strong coupling constant preferred by radiative parity breaking by the Higgs parity mechanism.</description>
+      <source url="https://doi.org/10.1103/wlnt-tgn7">Physical Review D</source>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/wlnt-tgn7</guid>
+    </item><item>
+      <title>Second-order effective renormalized Hamiltonian of quantum chromodynamics</title>
+      <link>https://doi.org/10.1103/8vbs-8zql</link>
+      <description>The effective Hamiltonian of quantum chromodynamics in the front form of Hamiltonian dynamics is calculated and renormalized. The renormalization group procedure for effective particles up to the second order in the coupling constant is used. Small gluon mass is used to regulate infrared singularities of the theory. The counterterms necessary to renormalize the theory are determined by computing matrix elements of the effective Hamiltonian. The effective Hamiltonians are well-defined symmetric forms on a dense subspace of the Fock space. The zero modes are cut off but, once ultraviolet renormalization is performed, no divergences are found in the color singlet subspace in the limit of the gluon mass approaching zero. A major result is that the interplay between self-energy terms and gluon exchange effective terms generates a term proportional to the quadratic SU(3) Casimir operator times the logarithm of the gluon mass. Therefore, the matrix elements are logarithmically divergent in th</description>
+      <source url="https://doi.org/10.1103/8vbs-8zql">Physical Review D</source>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/8vbs-8zql</guid>
+    </item><item>
       <title>Triaxial shapes and the angular structure of nuclear three-body correlations</title>
       <link>https://doi.org/10.1016/j.physletb.2026.141213</link>
       <description>Relativistic nuclear collisions have emerged as a new tool for probing many-body correlations of nucleons in the ground states of atomic nuclei. Here, we investigate the connection between three-nucleon correlations inside nuclei and three-particle correlations measured in collider final states. We work within a classical rigid-rotor picture of the colliding ions, whereby correlations in the lab frame arise solely from the averaging over orientations of an intrinsic-frame nucleon density with a triaxial quadrupole deformation, characterized by Bohr parameters β 2 and γ. With a Gaussian Ansatz for the density, we derive the leading-order form of the resulting two-and three-body nucleon distributions and perform a detailed analysis of their harmonic structure. With this, we provide an analytical understanding of empirical results linking shape parameters to final-state observables, notably, the fact that in the deformation-dominated limit, where 1/ A background fluctuations are subdomina</description>
@@ -44,21 +102,6 @@
       <author>et al.</author>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1007/JHEP11(2026)233</guid>
-    </item><item>
-      <title>The QCD energy-momentum tensor on the lattice: non-perturbative renormalization with N f = 3</title>
-      <link>https://doi.org/10.1007/JHEP11(2026)233</link>
-      <description>We construct the traceless components of the energy-momentum tensor on the lattice for QCD with N = 3 flavours, such that their correlation functions satisfy the appropriate Ward identities in the continuum limit. To carry out this program, we define the theory on the lattice by the Wilson-plaquette and the O(a)-improved Wilson actions for gluons and quarks respectively. The discretization of the space-time entails that (i) the irreducible nonet representation of the SO(4) group splits into a triplet and a sextet irreducible representations of the hypercubic group, and (ii) for each multiplet non-perturbative determinations of the gluonic and fermionic renormalization constants are required. The bare gluonic components of the energy-momentum tensor are defined via the clover discretization of the field strength tensor, while the fermionic ones are discretized by appropriate combinations of symmetric covariant derivatives. For both the triplet and sextet representations, the two indepen</description>
-      <source url="https://doi.org/10.1007/JHEP11(2026)233">Journal of High Energy Physics</source>
-      <author>et al.</author>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP11(2026)233</guid>
-    </item><item>
-      <title>On the asymptotic causal structure in gravitational EFTs</title>
-      <link>https://doi.org/10.1007/JHEP11(2026)237</link>
-      <description>It is usually assumed that a healthy EFT should not allow superluminal propagation. In the presence of gravity, however, the notion of superluminality becomes subtle, since there is no invariant way to compare with an underlying Minkowski light cone. One can instead resort to an asymptotic criterion: whether the EFT can induce signal propagation faster than what allowed by the asymptotic structure of spacetime. In this work we study the asymptotic causal structure of gravitational EFTs by analysing signal propagation in black-hole backgrounds in the presence of higher-derivative operators. We show that in spacetime dimensions D &gt; 4 the effective light cones can lead to genuine asymptotic superluminality, which can be used to constrain the regime of validity of the EFT. By contrast, in D = 4 the asymptotic causal structure is universally identical to that of Schwarzschild: prompt null curves remain insensitive to higher-derivative corrections and no asymptotic time advance is possible. </description>
-      <source url="https://doi.org/10.1007/JHEP11(2026)237">Journal of High Energy Physics</source>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP11(2026)237</guid>
     </item><item>
       <title>Strong and electromagnetic amplitudes and direct CP and isospin asymmetries in the decays J/ψ→KS0K+π−+c.c.</title>
       <link>https://doi.org/10.1103/53s5-k8zc</link>
@@ -112,29 +155,6 @@
       <source url="https://doi.org/10.1103/8rg8-tmgg">Physical Review D</source>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/8rg8-tmgg</guid>
-    </item><item>
-      <title>Probing the electron Yukawa coupling with resonant Higgs boson production at FCC-ee in e^+e^-→ H → WW^* lepton-plus-jets final states</title>
-      <link>https://doi.org/10.1140/epjc/s10052-026-16475-5</link>
-      <description>We report a detailed simulation study of the search for s-channel Higgs boson production in e^+e^-collisions at a center-of-mass (c.m.) energy of sqrts=125,textrmGeV at the CERN Future Circular Collider (FCC-ee), as a means to constrain the electron Yukawa coupling, y_e . The process of interest is e^+e^-→ H→ WW^*→ ell ^± ν + jj with four different WW^* final states considered, involving both on-and off-shell W bosons decaying either into dileptons ( ell ^± = e^± and μ ^± , including those from τ ^± decays) or into dijets (jj). Signal and background events are discriminated through a multiclass gradient boosted decision tree exploiting a comprehensive set of kinematic and topological variables across the four final-state categories. Assuming a monochromatized c.m. energy spread commensurate with the Higgs boson width, yielding a σ _ee→ H = 280 ab resonant cross section, and an integrated luminosity of 10 ab ^-1 , the analysis achieves a combined statistical significance of 2.0 standard</description>
-      <source url="https://doi.org/10.1140/epjc/s10052-026-16475-5">European Physical Journal C</source>
-      <author>et al.</author>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-16475-5</guid>
-    </item><item>
-      <title>Inclusive mathrm psi (2S) production at midrapidity in pp collisions at sqrts = 13 TeV</title>
-      <link>https://doi.org/10.1140/epjc/s10052-026-15879-7</link>
-      <description>Inclusive production of mathrm psi (2S) mesons is measured at midrapidity ( |y| &lt; 0.9 ) in pp collisions at sqrts = 13 TeV using the ALICE detector at the LHC, extending the available midrapidity coverage towards lower transverse-momentum ( p_textrmT ). The measurement is performed in the p_textrmT range of 4 to 16 GeV/ c and is based on events triggered by the Transition Radiation Detector, corresponding to an integrated luminosity of 1.7 ± 1.8% (syst.) pb ^-1 . The p_textrmT-differential production cross section of the mathrm psi (2S) and its ratio to the mathrm J/psi production cross section are presented. The results extend the accessible p_textrmT range down to 4 GeV/ c , and a mild rise of the mathrm psi (2S)-to-mathrm J/psi cross section ratio with increasing p_textrmT is observed. The measurements are compared with theoretical predictions based on NRQCD and the ICEM model.</description>
-      <source url="https://doi.org/10.1140/epjc/s10052-026-15879-7">European Physical Journal C</source>
-      <author>et al.</author>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-15879-7</guid>
-    </item><item>
-      <title>Crossover or first-order? Regularization effects in a contact interaction treatment * Supported by the Natural Science Foundation of Jiangsu Province (BK20220122); the National Natural Science Foundation of China (12233002), and the Program of China Scholarship Council (202606190076)</title>
-      <link>https://doi.org/10.1088/1674-1137/aea287</link>
-      <description>The equation of state of hot and dense, strongly interacting quark matter plays a fundamental role in many areas. However, owing to the nonperturbative nature of strong interactions, a reliable treatment remains under debate. We use a symmetry-preserving treatment of a vector otimes vector contact interaction to study related issues at nonzero temperature or quark chemical potential, and we carefully compare a three-momentum cutoff with a proper-time regularization scheme. The numerical results show that the character of the phase transition in the present model depends sensitively on the regularization scheme and parameter choices.</description>
-      <source url="https://doi.org/10.1088/1674-1137/aea287">Chinese Physics C</source>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1088/1674-1137/aea287</guid>
     </item>
   </channel>
 </rss>
