@@ -5,8 +5,118 @@
     <link>https://repo.scoap3.org/</link>
     <description>20 most recent open-access high-energy physics articles from SCOAP3 with CERN or United States affiliations.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 23:03:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:29:18 +0000</lastBuildDate>
     <item>
+      <title>Self-gravitating magnetic monopoles and dyons in string-inspired models: structure and stability</title>
+      <link>https://doi.org/10.1140/epjc/s10052-026-16657-1</link>
+      <description>We present classical magnetic–monopole (MM) and dyon solutions induced by global monopoles in string-inspired gravitational models. Although several ingredients of the construction have appeared previously, we examine a new synthesis via their organised use in a self-gravitating finite-energy monopole/dyon system with explicit mass, charge, core and stability diagnostics. The global monopole provides the topological seed, while the dilaton, Kalb–Ramond (KR) axion and Born–Infeld (BI) electromagnetic (EM) sector supply the string-inspired dressing. Two related branches are analysed. The first is a dilaton–BI magnetic branch, distinct from earlier KR-induced MM constructions; the second, is a dyonic extension in which the KR axion couples electric and magnetic sectors through an axion–Pontryagin–anomaly interaction. In both cases BI dynamics regularises the EM self-energy within a self-gravitating global-monopole construction, and the solutions possess a de Sitter core, a positive ADM-ma</description>
+      <source url="https://doi.org/10.1140/epjc/s10052-026-16657-1">European Physical Journal C</source>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-16657-1</guid>
+    </item><item>
+      <title>Magnetized bottom-up thermalization in heavy-ion collisions</title>
+      <link>https://doi.org/10.1103/b2lt-chfw</link>
+      <description>We investigate how a strong magnetic field generated in noncentral heavy-ion collisions may modify the bottom-up equilibration scenario. In the conventional weak-coupling picture, the earliest stages of the evolution are dominated by overoccupied gluons, while quark production is parametrically delayed. In a background magnetic field, however, additional inelastic channels become kinematically allowed or enhanced, most notably gluon decay into quark-antiquark pairs, g→q+q¯. Using parametric estimates, we show that for sufficiently strong fields, with |eB| approaching the saturation scale squared, Qs2, magnetic-field-induced quark production can become important during the earliest stages of bottom-up evolution. This mechanism can populate the hard quark sector, modify the chemical composition of the preequilibrium matter, and provide an additional pathway toward chemical equilibration. We also discuss possible backreaction effects, including quark-antiquark annihilation, depletion of t</description>
+      <source url="https://doi.org/10.1103/b2lt-chfw">Physical Review D</source>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/b2lt-chfw</guid>
+    </item><item>
+      <title>Analytic next-to-leading-order helicity cross sections for vector-boson production at finite transverse momentum</title>
+      <link>https://doi.org/10.1140/epjc/s10052-026-16606-y</link>
+      <description>We present a complete analytic calculation of the next-to-leading-order (NLO) QCD cross sections for the production of an electroweak vector boson ( W^± , Z/γ ^* ) at finite transverse momentum, decomposed into the full set of helicity cross sections that determine the angular coefficients A₀ – A_7 of the lepton-pair angular distribution in the Collins–Soper frame. The calculation includes the unpolarised cross section and all eight helicity projections for both neutral-and charged-current Drell–Yan production, the axial quark-triangle contributions in the m_t→ infty limit and with full top-quark-mass dependence, and closed-form expressions for all coefficient functions. The results are implemented in the program and validated at the level of a few times 10^-4 against its numerical implementation derived from , as well as through the analytic q_textrmT→ 0 limit. The analytic implementation achieves a speed-up of more than five orders of magnitude with respect to the numerical code, ena</description>
+      <source url="https://doi.org/10.1140/epjc/s10052-026-16606-y">European Physical Journal C</source>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-16606-y</guid>
+    </item><item>
+      <title>CJ26 global QCD analysis with large-x Jefferson Lab 6 and 12 GeV data</title>
+      <link>https://doi.org/10.1103/tfzp-w2sv</link>
+      <description>We present CJ26, the new CTEQ-JLab global QCD analysis that incorporates for the first time the complete suite of JLab 6 GeV deep inelastic scattering measurements and the first published JLab 12 GeV measurements. Focused on the large-x region, the analysis utilizes the increased Q2 leverage of the 12 GeV data to robustly disentangle higher-twist effects from off-shell nucleon corrections. This leads to a highly accurate determination of the neutron-to-proton structure function ratio n/p and the d/u valence quark ratio, with uncertainties reduced by 30%–50% and 5%–10%, respectively. We highlight the critical role of experimental correlated systematic uncertainties in achieving this precision and provide the resulting next-to-leading-order parton distribution functions and structure functions in LHAPDF format for general use.</description>
+      <source url="https://doi.org/10.1103/tfzp-w2sv">Physical Review D</source>
+      <author>et al.</author>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/tfzp-w2sv</guid>
+    </item><item>
+      <title>Quantum signatures of cosmic topology: How Casimir backreaction transmits isotropy violation</title>
+      <link>https://doi.org/10.1103/2tf7-9p21</link>
+      <description>A finite, scheme-independent Casimir contribution to the stress-energy tensor arises naturally for quantum fields in universes with nontrivial spatial topology. We compute this Casimir stress-energy tensor contribution for a conformally coupled scalar field and for a minimally coupled scalar field. We show that, for the conformally coupled case on a noncubic three torus, the backreaction of the Casimir contribution to the Einstein equations during an expanding de Sitter phase drives anisotropic expansion even when the Universe begins in a locally homogeneous and isotropic state. More generally, our results establish Casimir backreaction as a mechanism through which the global symmetry breaking imposed by nontrivial topology can be transmitted to the local expansion of the Universe.</description>
+      <source url="https://doi.org/10.1103/2tf7-9p21">Physical Review D</source>
+      <author>et al.</author>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/2tf7-9p21</guid>
+    </item><item>
+      <title>Quantum tomography of fermion pairs in e+e− collisions: Longitudinal beam polarization effects</title>
+      <link>https://doi.org/10.1103/l5x9-z6zh</link>
+      <description>We present a quantum tomography study of fermion pair production at future e+e− colliders, emphasizing how longitudinal beam polarization controls the two-qubit spin density matrix. We study the processes e+e−→tt¯,e+e−→μ+μ− and Bhabha scattering e+e−→e+e−, representing the mass threshold behavior, the Z pole resonance, and the s/t-channel interplay. We choose to focus on three key concepts: quantum entanglement via the concurrence C, Bell nonlocality via the optimal Clauser Horne Shimony Holt (CHSH) parameter B, and nonstabilizerness (“magic”) via the second stabilizer Rényi entropy M2. For the s-channel-dominated channels, longitudinal polarization mainly reshapes single-spin polarizations while leaving the spin-correlation matrix largely unchanged, rendering C and B comparatively robust, but inducing a pronounced variation of M2. In contrast, in Bhabha scattering, polarization modifies the relative contributions of the s channel and t channel and can strongly affect all three observa</description>
+      <source url="https://doi.org/10.1103/l5x9-z6zh">Physical Review D</source>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/l5x9-z6zh</guid>
+    </item><item>
+      <title>Thermal double-twist data in holography</title>
+      <link>https://doi.org/10.1103/nxyy-99b3</link>
+      <description>We explain how to extract thermal operator product expansion (OPE) coefficients of double-twist operators in scalar two-point functions at infinite spatial volume from suitably regularized integrals of thermal response functions in momentum space. As a specific application, we implement the proposed approach to four-dimensional holographic conformal field theories with an Einstein bulk action, where the finite-temperature state is captured by a five-dimensional anti–de Sitter black brane geometry. In that case, the thermal response function can be computed on the gravitational side by solving numerically a radial ODE reduction of the Klein-Gordon equation. We obtain accurate values of double-twist data from this solution, completing previous holographic and bootstrap studies of thermal two-point functions. Some of the reported spin-resolved data that we compute are new.</description>
+      <source url="https://doi.org/10.1103/nxyy-99b3">Physical Review D</source>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/nxyy-99b3</guid>
+    </item><item>
+      <title>Observation of ψ(3686)→pK−KS0Ξ¯0+c.c.</title>
+      <link>https://doi.org/10.1103/gsth-3l56</link>
+      <description>Using a sample of (2.712±0.014)×109 ψ(3686) events collected with the BESIII detector, the decay of ψ(3686)→pK−KS0Ξ¯0+c.c. is observed for the first time with a statistical significance of 11.5σ. The branching fraction of this decay is measured to be (2.84±0.40±0.25)×10−6, where the first and second uncertainties are statistical and systematic, respectively. This measurement extends the experimental information on rare multistrange ψ(3686) decays and provides an experimental reference for future studies of related decay modes.</description>
+      <source url="https://doi.org/10.1103/gsth-3l56">Physical Review D</source>
+      <author>et al.</author>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/gsth-3l56</guid>
+    </item><item>
+      <title>Observation of ηc(1S)→Σ0Σ¯0 and search for hc(1P)→Σ0Σ¯0 via ψ(3686) transitions</title>
+      <link>https://doi.org/10.1103/mqnc-n453</link>
+      <description>Using (2712.4±14.3)×106ψ(3686) events collected by the BESIII detector operating at the BEPCII collider, the hadronic decay ηc→Σ0Σ0¯ is observed for the first time via the radiative transition from ψ(3686). It is found that the branching fraction has a significant dependence on the interference pattern between ηc and non-ηc processes. They are determined to be B(ηc→Σ0Σ¯0)=(2.59±0.14(stat)±0.44(syst))×10−3 and (1.18±0.12(stat)±0.21(syst))×10−3, for the destructive and constructive interference scenarios, respectively. No significant signal is observed for the decay hc→Σ0Σ¯0 in the hadronic transition ψ(3686)→π0hc, and an upper limit on its branching fraction is set to be 1.02×10−4 at the 90% confidence level.</description>
+      <source url="https://doi.org/10.1103/mqnc-n453">Physical Review D</source>
+      <author>et al.</author>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/mqnc-n453</guid>
+    </item><item>
+      <title>Improved amplitude analysis of η′→π+π−π0 and η′→π0π0π0</title>
+      <link>https://doi.org/10.1103/zmb9-qs41</link>
+      <description>Using a sample of (10.087±0.044)×109 J/ψ events collected with the BESIII detector at BEPCII, we perform an amplitude analysis of the decays η′→π+π−π0 and η′→π0π0π0, where we observe significant π±π0 P-wave and π−π S-wave interactions. Two different parametrizations, a π−π scattering phase shift and the Gounaris-Sakurai Breit-Wigner formalism, are used to describe the P-wave propagator. Due to the large interference, the branching fractions for both the P-and the S-waves are found to be strongly model dependent.</description>
+      <source url="https://doi.org/10.1103/zmb9-qs41">Physical Review D</source>
+      <author>et al.</author>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/zmb9-qs41</guid>
+    </item><item>
+      <title>Clearing up the Strong CP problem</title>
+      <link>https://doi.org/10.1103/mvlz-nzpp</link>
+      <description>The absence of a neutron electric dipole moment (EDM) constrains the QCD theta angle to be less than one part in ten billion, posing the Strong CP problem. We revisit two classes of proposed solutions. First, we show that when P or CP is realized as a gauged discrete symmetry—as can arise in quantum gravity—the vacuum necessarily preserves CP, contrary to recent claims that discrete-symmetry solutions fail. Gauged discrete models face model-building challenges, such as avoiding contributions to the neutron EDM after spontaneous P or CP breaking, but in principle have no fundamental obstructions. Second, we critically examine recent arguments that the Strong CP problem is illusory, and present several complementary arguments that a nonzero neutron EDM at finite θ¯ is a robust consequence of QCD dynamics. Taken together, our results reinforce the reality of the Strong CP problem and highlight gauged discrete-symmetry realizations of P or CP as plausible solutions.</description>
+      <source url="https://doi.org/10.1103/mvlz-nzpp">Physical Review D</source>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/mvlz-nzpp</guid>
+    </item><item>
+      <title>Five legs @ three loops: N=4 super-Yang-Mills amplitude near mass shell</title>
+      <link>https://doi.org/10.1103/yh2r-f3z5</link>
+      <description>We present a three-loop analysis of the scattering amplitude of five nearly massless W-bosons in planar maximally supersymmetric Yang-Mills theory. The basis of the master integrals is established, making use of the unitarity-cut sewing technique in six-dimensional N=(1,1) super-Yang-Mills theory. Its dimensional reduction down to four allows us to generate masses for internal and external states. We descend onto the special Coulomb branch of maximally supersymmetric Yang-Mills theory by setting all propagator masses to zero. Employing explicit expressions for all integrals that we calculated in a separate study, we find a concise representation for this infrared-sensitive observable. We confirm its exponentiation, for both the infrared and the finite terms. The infrared double logarithm manifests the anticipated universality through the octagon anomalous dimension as its governing coefficient. Unlike our previous two-loop result, this analysis reveals that each of the three independen</description>
+      <source url="https://doi.org/10.1103/yh2r-f3z5">Physical Review D</source>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/yh2r-f3z5</guid>
+    </item><item>
+      <title>Distance-Higuchi bounds on inflationary field ranges and lifetimes</title>
+      <link>https://doi.org/10.1103/zyq4-cbrz</link>
+      <description>We show that quasi-de Sitter inflation driven by a nearly flat scalar potential has a finite polynomial lifespan dictated by the interplay between the swampland distance conjecture and the generalized Higuchi bound. By analyzing classical scalar rolling and quantum stochastic diffusion, we demonstrate that for any arbitrarily high but fixed statistical confidence, a universe cannot live longer than ∼minln(1H)VV′,V−d−12ln2(1H) in reduced Planck units while remaining Higuchi consistent, where H is the Hubble parameter, V is the scalar potential, d is the number of spacetime dimensions, and prime denotes derivative with respect to the scalar field. This bound despite being weaker than the Trans-Planckian censorship conjecture, which has been argued for classical cosmologies that flow to the asymptotic of the field space without tunneling, is powerful given its minimal quantum gravity input and applicability to all points in the moduli space.</description>
+      <source url="https://doi.org/10.1103/zyq4-cbrz">Physical Review D</source>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/zyq4-cbrz</guid>
+    </item><item>
+      <title>Sterile neutrino dark matter in conformal Majoron models</title>
+      <link>https://doi.org/10.1103/4k8t-zqyp</link>
+      <description>We study sterile neutrino dark matter (DM) in a classically conformal U(1)′ extension of the Standard Model with three right-handed neutrinos and a Majoron-like singlet scalar that generate the observed pattern of active neutrino masses and mixing via the type-I seesaw mechanism. Working in the regime of strongly suppressed active-sterile mixing, we show that the observed DM abundance can be produced through freeze-in from feeble interactions mediated by the heavy Z′ and the conformal scalar. We solve the Boltzmann equation for the nonthermal phase-space distribution and confront the scenario with Lyman-α and strong gravitational lensing data by computing the matter power spectrum. For keV-mass sterile neutrinos, we identify the viable parameter space consistent with the inferred relic density and structure-formation and x-ray bounds, including regions compatible with a tentative 3.5 keV line. If a second sterile state is long-lived, late decays can realize a two-component setup that a</description>
+      <source url="https://doi.org/10.1103/4k8t-zqyp">Physical Review D</source>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/4k8t-zqyp</guid>
+    </item><item>
+      <title>Searching for axion dark matter with magnetic resonance force microscopy</title>
+      <link>https://doi.org/10.1103/gr5n-pvp1</link>
+      <description>We propose a magnetic resonance force microscopy (MRFM) search for axion dark matter around 1 GHz. The experiment leverages the axion’s derivative coupling to electrons, which induces an effective ac magnetic field on a sample of electron spins polarized by a dc magnetic field and a micromagnet. A second pump field at a nearby frequency enhances the signal, with the detuning matched to the resonant frequency of a magnet-loaded mechanical oscillator. The resulting spin-dependent force is detected with high sensitivity via optical interferometry. Accounting for the relevant noise sources, we show that current technology can be used to put constraints competitive with those from laboratory experiments with just a minute of integration time. Furthermore, varying the pump field frequency and dc magnetic field allows one to scan the axion mass. Finally, we explore this setup’s capability to put constraints on other dark matter-Standard Model couplings.</description>
+      <source url="https://doi.org/10.1103/gr5n-pvp1">Physical Review D</source>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/gr5n-pvp1</guid>
+    </item><item>
       <title>Search for Nonresonant Triple Higgs Boson Production in the Final State with Six Bottom Quarks in Proton-Proton Collisions at s=13 TeV</title>
       <link>https://doi.org/10.1103/2zxk-9yvw</link>
       <description>A search for nonresonant triple Higgs boson (HHH) production in the final state with six bottom quarks is performed using proton-proton collisions at s=13 TeV corresponding to an integrated luminosity of 138 fb−1 recorded by the CMS experiment. No significant excess of events over the background prediction is seen. Observed (expected) 95% confidence level upper limits on the signal cross section are set at 44 (43) fb, corresponding to 588 (572) times the standard model expectation. The HHH process is directly sensitive to both the trilinear and quartic Higgs self-couplings. The observed (expected) constraint on the quartic coupling modifier κ4 is −177κ4185 (−180κ4190), assuming κ3=1. The corresponding constraint on the trilinear coupling modifier κ3 is −7.4κ312.4 (−6.4κ311.2), assuming κ4=1. This analysis provides the most stringent constraint to date on nonresonant HHH production and excludes, for the first time, part of the (κ3,κ4) space allowed by the perturbative unitarity bound.</description>
@@ -23,33 +133,12 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/vkyn-sp78</guid>
     </item><item>
-      <title>High energy photon polarimetry at lepton colliders: Quantum information from converted photons</title>
-      <link>https://doi.org/10.1103/nn51-zg5k</link>
-      <description>We study high-energy photons produced at a lepton collider that convert into an e+e− pair in the detector, as a tool for measuring quantum information observables. We consider single-and double-conversion processes in e+e−→γγ and e+e−→e+e−γ. Single conversions enable an in situ extraction of the spin-analyzing power, while double conversions probe polarization correlations. Focusing on the Belle-II detector, we show that, depending on the reconstruction resolution of the opening angle of the conversion e+e− pair, quantum correlations of the diphoton system can be probed. In particular, measurements of violations of the Bell inequality, quantum discord, concurrence, nonstabilizerness, and steerability with spatially separated GeV-scale photons can be made at high significance.</description>
-      <source url="https://doi.org/10.1103/nn51-zg5k">Physical Review D</source>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/nn51-zg5k</guid>
-    </item><item>
       <title>Second-order effective renormalized Hamiltonian of quantum chromodynamics</title>
       <link>https://doi.org/10.1103/8vbs-8zql</link>
       <description>The effective Hamiltonian of quantum chromodynamics in the front form of Hamiltonian dynamics is calculated and renormalized. The renormalization group procedure for effective particles up to the second order in the coupling constant is used. Small gluon mass is used to regulate infrared singularities of the theory. The counterterms necessary to renormalize the theory are determined by computing matrix elements of the effective Hamiltonian. The effective Hamiltonians are well-defined symmetric forms on a dense subspace of the Fock space. The zero modes are cut off but, once ultraviolet renormalization is performed, no divergences are found in the color singlet subspace in the limit of the gluon mass approaching zero. A major result is that the interplay between self-energy terms and gluon exchange effective terms generates a term proportional to the quadratic SU(3) Casimir operator times the logarithm of the gluon mass. Therefore, the matrix elements are logarithmically divergent in th</description>
       <source url="https://doi.org/10.1103/8vbs-8zql">Physical Review D</source>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/8vbs-8zql</guid>
-    </item><item>
-      <title>Enhanced stellar production of weakly interacting slim particles from nonthermal nuclear cascades</title>
-      <link>https://doi.org/10.1103/lq2w-w6vp</link>
-      <description>Weakly interacting slim particles (WISPs) can be produced in stars through the conversion of nonthermal photons generated in nuclear reactions. Previous studies have generally treated these sources only at the level of their primary injection lines. We show that this picture is incomplete; repeated Compton scatterings redistribute the injected photons into a broad low-energy spectrum, while associated positrons can thermalize and annihilate into a 511 keV line. Together, these effects define a generic nonthermal photon reservoir and thus a broadly applicable source term for any photon-coupled WISP. We develop a general framework for this mechanism and illustrate its impact with the example of dark-photon production in the solar pp chain. Our results show that nonthermal stellar WISP production can be substantially underestimated if Compton reprocessing and positron annihilation are neglected. We further identify the energy window above ≃90 keV, where this reprocessed reservoir becomes </description>
-      <source url="https://doi.org/10.1103/lq2w-w6vp">Physical Review D</source>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/lq2w-w6vp</guid>
-    </item><item>
-      <title>Fate of metastable vacua in the type-II two-Higgs-doublet model</title>
-      <link>https://doi.org/10.1103/rd6l-1q9s</link>
-      <description>The scalar potential of the two-Higgs-doublet model (2HDM) can admit multiple nondegenerate vacua due to the presence of the two Higgs doublets unlike the Standard Model. For a physically viable parameter point, one of these vacua must correspond to the physical electroweak (EW) symmetry breaking vacuum with the vacuum expectation value of about 246 GeV. Given the complex structure of the scalar potential, the physical EW vacuum may be metastable in nature rather than the global minimum of the potential. In this work, we delineate regions of the parameter space in the type-II 2HDM accommodating multiple extrema of the scalar potential and analyze, in a gauge-independent manner, the stability of the EW vacuum there at the tree level and beyond. A Bayesian global fit of the type-II 2HDM, including next-to-leading-order (NLO) unitarity constraints and the latest experimental measurements, excludes the parameter space regions that lead to a metastable EW vacuum at both tree and one-loop le</description>
-      <source url="https://doi.org/10.1103/rd6l-1q9s">Physical Review D</source>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/rd6l-1q9s</guid>
     </item><item>
       <title>WIMP dark matter and SO(10) unification with parity</title>
       <link>https://doi.org/10.1103/wlnt-tgn7</link>
@@ -58,103 +147,12 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/wlnt-tgn7</guid>
     </item><item>
-      <title>Second-order effective renormalized Hamiltonian of quantum chromodynamics</title>
-      <link>https://doi.org/10.1103/8vbs-8zql</link>
-      <description>The effective Hamiltonian of quantum chromodynamics in the front form of Hamiltonian dynamics is calculated and renormalized. The renormalization group procedure for effective particles up to the second order in the coupling constant is used. Small gluon mass is used to regulate infrared singularities of the theory. The counterterms necessary to renormalize the theory are determined by computing matrix elements of the effective Hamiltonian. The effective Hamiltonians are well-defined symmetric forms on a dense subspace of the Fock space. The zero modes are cut off but, once ultraviolet renormalization is performed, no divergences are found in the color singlet subspace in the limit of the gluon mass approaching zero. A major result is that the interplay between self-energy terms and gluon exchange effective terms generates a term proportional to the quadratic SU(3) Casimir operator times the logarithm of the gluon mass. Therefore, the matrix elements are logarithmically divergent in th</description>
-      <source url="https://doi.org/10.1103/8vbs-8zql">Physical Review D</source>
+      <title>High energy photon polarimetry at lepton colliders: Quantum information from converted photons</title>
+      <link>https://doi.org/10.1103/nn51-zg5k</link>
+      <description>We study high-energy photons produced at a lepton collider that convert into an e+e− pair in the detector, as a tool for measuring quantum information observables. We consider single-and double-conversion processes in e+e−→γγ and e+e−→e+e−γ. Single conversions enable an in situ extraction of the spin-analyzing power, while double conversions probe polarization correlations. Focusing on the Belle-II detector, we show that, depending on the reconstruction resolution of the opening angle of the conversion e+e− pair, quantum correlations of the diphoton system can be probed. In particular, measurements of violations of the Bell inequality, quantum discord, concurrence, nonstabilizerness, and steerability with spatially separated GeV-scale photons can be made at high significance.</description>
+      <source url="https://doi.org/10.1103/nn51-zg5k">Physical Review D</source>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/8vbs-8zql</guid>
-    </item><item>
-      <title>Triaxial shapes and the angular structure of nuclear three-body correlations</title>
-      <link>https://doi.org/10.1016/j.physletb.2026.141213</link>
-      <description>Relativistic nuclear collisions have emerged as a new tool for probing many-body correlations of nucleons in the ground states of atomic nuclei. Here, we investigate the connection between three-nucleon correlations inside nuclei and three-particle correlations measured in collider final states. We work within a classical rigid-rotor picture of the colliding ions, whereby correlations in the lab frame arise solely from the averaging over orientations of an intrinsic-frame nucleon density with a triaxial quadrupole deformation, characterized by Bohr parameters β 2 and γ. With a Gaussian Ansatz for the density, we derive the leading-order form of the resulting two-and three-body nucleon distributions and perform a detailed analysis of their harmonic structure. With this, we provide an analytical understanding of empirical results linking shape parameters to final-state observables, notably, the fact that in the deformation-dominated limit, where 1/ A background fluctuations are subdomina</description>
-      <source url="https://doi.org/10.1016/j.physletb.2026.141213">Physics Letters B</source>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1016/j.physletb.2026.141213</guid>
-    </item><item>
-      <title>Investigating forward–backward asymmetry in D-meson production and anisotropic flow in p–Pb collisions at the LHC</title>
-      <link>https://doi.org/10.1140/epjc/s10052-026-16663-3</link>
-      <description>We investigate the forward–backward asymmetry in the production and elliptic flow of prompt D^0 mesons in proton–lead (p–Pb) collisions at sqrts_textrmNN=8.16 TeV using the heavy-flavor improved string-melting version of the AMPT model. The model calculations provide a simultaneous description of nuclear modification factor R_textrmpPb and v₂ in forward and backward rapidities. We find that the observed asymmetry arises from the interplay of initial-state cold nuclear matter effects and final-state partonic interactions, with the competition between coalescence and fragmentation playing a critical role in shaping the transverse momentum and rapidity dependence of both observables. This work suggests that a partonic medium is formed in high-multiplicity p–Pb collisions at LHC energies.</description>
-      <source url="https://doi.org/10.1140/epjc/s10052-026-16663-3">European Physical Journal C</source>
-      <author>et al.</author>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-16663-3</guid>
-    </item><item>
-      <title>Antipodal self-duality for generalized fishnets from integrability</title>
-      <link>https://doi.org/10.1007/JHEP11(2026)251</link>
-      <description>Antipodal self-duality (ASD) is a remarkable property that relates an amplitude to itself, after performing a suitable kinematic map and reversing the letters of the symbol (more precisely, acting with the antipode of the Hopf algebra of the de Rham analogs of multiple polylogarithms). ASD has been seen in only one process in planar 𝒩 = 4 super-Yang-Mills theory, and its physical origin is unknown, motivating a search for ASD in other contexts. Recently, ASD was found to hold for square fishnet integrals in a strongly-deformed version of planar 𝒩 = 4. In this paper, we investigate the properties of polynomials in ladder integrals under the ASD transformation that leaves the square fishnet invariant. Our basic building blocks are determinants of certain matrices of ladder integrals, that are labeled by partitions or Young diagrams, and automatically obey the Steinmann relations. We employ integrability-based representations of such determinants, which are essentially matrix-model integr</description>
-      <source url="https://doi.org/10.1007/JHEP11(2026)251">Journal of High Energy Physics</source>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP11(2026)251</guid>
-    </item><item>
-      <title>A determination of the backscattering probability of low-energy antiprotons</title>
-      <link>https://doi.org/10.1140/epjc/s10052-026-16553-8</link>
-      <description>It is commonly assumed that antiprotons impinging on a material surface annihilate promptly with the nuclei of the material. However, at kinetic energies of a few keV, this assumption may not hold. As with low-energy protons, electrons or positrons that can be reflected from a target, they may undergo large-angle Coulomb scattering before annihilation occurs, thereby appearing to be “backscattered” from the material surface. This backscattering fraction, largely unknown, is a crucial ingredient to the determination of the production cross-section of antihydrogen atoms in the GBAR experiment. This paper presents a determination of the probability that 4 and 6 keV antiprotons backscatter on the surface of a Micro-Channel Plate detector used for beam imaging at GBAR. No evidence for backscattering has been found and an upper limit of 14% at 68% confidence level has been set on this probability. The impact of backscattering on the determination of the number of antiprotons that participate</description>
-      <source url="https://doi.org/10.1140/epjc/s10052-026-16553-8">European Physical Journal C</source>
-      <author>et al.</author>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-16553-8</guid>
-    </item><item>
-      <title>The QCD energy-momentum tensor on the lattice: non-perturbative renormalization with N f = 3</title>
-      <link>https://doi.org/10.1007/JHEP11(2026)233</link>
-      <description>We construct the traceless components of the energy-momentum tensor on the lattice for QCD with N = 3 flavours, such that their correlation functions satisfy the appropriate Ward identities in the continuum limit. To carry out this program, we define the theory on the lattice by the Wilson-plaquette and the O(a)-improved Wilson actions for gluons and quarks respectively. The discretization of the space-time entails that (i) the irreducible nonet representation of the SO(4) group splits into a triplet and a sextet irreducible representations of the hypercubic group, and (ii) for each multiplet non-perturbative determinations of the gluonic and fermionic renormalization constants are required. The bare gluonic components of the energy-momentum tensor are defined via the clover discretization of the field strength tensor, while the fermionic ones are discretized by appropriate combinations of symmetric covariant derivatives. For both the triplet and sextet representations, the two indepen</description>
-      <source url="https://doi.org/10.1007/JHEP11(2026)233">Journal of High Energy Physics</source>
-      <author>et al.</author>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP11(2026)233</guid>
-    </item><item>
-      <title>Strong and electromagnetic amplitudes and direct CP and isospin asymmetries in the decays J/ψ→KS0K+π−+c.c.</title>
-      <link>https://doi.org/10.1103/53s5-k8zc</link>
-      <description>Using e+e− annihilation data collected at 26 center-of-mass energy points between 3000.00 and 3119.88 MeV with the BESIII detector, corresponding to a total integrated luminosity of about 440.7 pb−1, we study the production cross section line shape of the e+e−→KS0K+π−+c.c. process. A partial wave analysis is used to isolate the subprocesses e+e−→K¯0K*(892)0+c.c. and e+e−→K+K*(892)−+c.c. with K*(892)0→K+π− and K*(892)−→KS0π−, respectively. The line shape fits determine the relative magnitude C and phase ϕγ,3g between the strong and electromagnetic amplitudes, together with the corresponding branching fractions B. There is a twofold ambiguity in the relative phase determinations for two of the final states analyzed. Consequently, there are two equally possible sets of results on relative phase. For (ϕγ,3g,C,B), the neutral mode has two solutions, ((147.0±11.7)°,3.80±0.26,(4.62±0.19)×10−3) and ((−146.0±11.6)°,3.85±0.25,(4.80±0.19)×10−3), whereas the charged mode has the single solution ((</description>
-      <source url="https://doi.org/10.1103/53s5-k8zc">Physical Review D</source>
-      <author>et al.</author>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/53s5-k8zc</guid>
-    </item><item>
-      <title>Unexpected Large Relative Strong Phase and Search for Isospin Breaking and CP Asymmetries in J/ψ→K*(892)K¯</title>
-      <link>https://doi.org/10.1103/bvrv-g659</link>
-      <description>Using a direct scan of 26 energy points near the J/ψ resonance, we perform the first measurement of the relative phase ϕγ,3g between the strong and electromagnetic amplitudes in J/ψ→K¯0K*(892)0+c.c. and J/ψ→K+K*(892)−+c.c. Unexpectedly, the phase in the neutral channel is found to be ∼150°, deviating from orthogonality (90°) by 4.8σ and from a relative real amplitude (0° or 180°) by 12.6σ or 2.8σ, respectively. By contrast, the charged channel phase is consistent with ∼180° within 1σ, exhibiting channel-dependent behavior. The corresponding branching fractions are consistent with the world averages but achieve better than twofold improvement in precision. The ratios between the branching fractions of J/ψ→K¯0K*(892)0+c.c. and J/ψ→K+K*(892)−+c.c. are also measured. After subtracting the electromagnetic contribution, the corresponding strong contribution ratios obey isospin symmetry within 1.4σ. A search for direct CP violation yields asymmetries consistent with zero.</description>
-      <source url="https://doi.org/10.1103/bvrv-g659">Physical Review Letters</source>
-      <author>et al.</author>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/bvrv-g659</guid>
-    </item><item>
-      <title>First Measurement of the Ds+→K*(892)0μ+νμ Decay, Study of Dynamics and Test of Lepton Universality with Ds+→K*(892)0ℓ+νℓ Decays</title>
-      <link>https://doi.org/10.1103/flqh-zxzr</link>
-      <description>We report the first measurement of the semileptonic decay Ds+→K*(892)0μ+νμ and an improved measurement of the decay Ds+→K*(892)0e+νe using a sample of 7.33 fb−1 of e+e− annihilation data collected at center-of-mass energies between 4.128 and 4.226 GeV with the BESIII detector at the Beijing Electron Positron Collider (BEPCII). We measure the branching fractions to be B(Ds+→K*(892)0μ+νμ)=(2.07±0.22stat±0.10syst)×10−3 and B(Ds+→K*(892)0e+νe)=(2.14±0.18stat±0.10syst)×10−3. Based on a simultaneous study of the dynamics in two semileptonic decays, the hadronic form factor parameters in the Ds+→K*(892)0 transition are determined to be rV=V(0)/A1(0)=1.63±0.14stat±0.08syst, r2=A2(0)/A1(0)=0.60±0.13stat±0.06syst, and A1(0)=0.56±0.02stat±0.01syst, where V(0) is the vector form factor and A1,2(0) are the axial-vector form factors evaluated at q2=0. The precision of rV and r2 is improved by twofold and A1(0) is measured for the first time. We also report the first model-independent measurements of</description>
-      <source url="https://doi.org/10.1103/flqh-zxzr">Physical Review Letters</source>
-      <author>et al.</author>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/flqh-zxzr</guid>
-    </item><item>
-      <title>Probing long-lived particle production in muon decays at the SNS with a highly capable hydrocarbon detector</title>
-      <link>https://doi.org/10.1103/xtl2-wj6n</link>
-      <description>The spallation neutron source (SNS) at Oak Ridge National Laboratory (ORNL) is a prolific muon producer, making it an ideal location for studying dark sector particles produced in muon decays at rest. In this paper, we explore sub-GeV dark particle detection possibilities in a tons-scale, highly capable hydrocarbon scintillator (HC2) detector at the SNS. We consider a search for e+e− final states produced by decays of long-lived, O(10–100) MeV axionlike particles and heavy neutral leptons. The HC2 technology space, exemplified by the PROSPECT and mobile antineutrino demonstrator detectors, offers strong rejection capabilities for the cosmic ray backgrounds that would normally dominate this search. By benchmarking on-surface cosmic ray signatures with data from PROSPECT at ORNL, we generate robust predictions for a multiyear SNS deployment of a range of HC2 detector implementations. Results indicate the potential for order-of-magnitude improvements in sensitivity to axionlike particles </description>
-      <source url="https://doi.org/10.1103/xtl2-wj6n">Physical Review D</source>
-      <author>et al.</author>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/xtl2-wj6n</guid>
-    </item><item>
-      <title>Large-N Yang-Mills Λ-parameter from step scaling</title>
-      <link>https://doi.org/10.1103/dhzc-fc2f</link>
-      <description>We use the step-scaling method and results obtained at N=3, 5 and 8 to determine the N-dependence of the dynamically generated scale Λ of SU(N) Yang-Mills theories. We implement the step-scaling method in a suitable finite-volume renormalization scheme based on twisted boundary conditions, introduced to effectively achieve large-N volume independence, and on a coupling defined through the gradient flow. In the MS¯ scheme, we obtain the following values in terms of the gradient flow scale t0: 8t0ΛMS¯=0.577(23), 0.632(32), and 0.611(43) for N=3, 5 and 8, respectively. They extrapolate to a large-N value of: 8t0ΛMS¯(N=∞)=0.639(36), and the N-dependence is given by 8t0ΛMS¯(N)=0.639(36)[1−0.85(62)/N2+O(1/N4)]. This work represents the first calculation of the Yang–Mills Λ-parameter in the large-N limit that does not rely on asymptotic scaling strategies.</description>
-      <source url="https://doi.org/10.1103/dhzc-fc2f">Physical Review D</source>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/dhzc-fc2f</guid>
-    </item><item>
-      <title>Calculating extremely high-energy bremsstrahlung in matter</title>
-      <link>https://doi.org/10.1103/8rg8-tmgg</link>
-      <description>Ultrarelativistic electrons initiate electromagnetic showers in ordinary matter that evolve through bremsstrahlung and pair production. At very high energy, the quantum mechanical duration of bremsstrahlung becomes longer than the mean free time to elastically scatter from the medium, leading to a significant suppression known as the Landau-Pomeranchuk-Migdal (LPM) effect. For some ranges of bremsstrahlung photon and initial electron energies (kγ,E), the duration becomes so long that it will also overlap with subsequent pair production by the bremsstrahlung photon, disrupting LPM suppression and drastically changing LPM predictions. We have previously calculated this change for extremely high energies (kγ≫2 TeV or more, depending on the medium), for which the electron mass and medium-induced photon mass could be ignored. In this paper, we extend that analysis to lower (but still ultrarelativistic) energy by accounting for those masses, leading to a rich map of behavior in different reg</description>
-      <source url="https://doi.org/10.1103/8rg8-tmgg">Physical Review D</source>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/8rg8-tmgg</guid>
-    </item><item>
-      <title>Calculating extremely high-energy bremsstrahlung in matter</title>
-      <link>https://doi.org/10.1103/8rg8-tmgg</link>
-      <description>Ultrarelativistic electrons initiate electromagnetic showers in ordinary matter that evolve through bremsstrahlung and pair production. At very high energy, the quantum mechanical duration of bremsstrahlung becomes longer than the mean free time to elastically scatter from the medium, leading to a significant suppression known as the Landau-Pomeranchuk-Migdal (LPM) effect. For some ranges of bremsstrahlung photon and initial electron energies (kγ,E), the duration becomes so long that it will also overlap with subsequent pair production by the bremsstrahlung photon, disrupting LPM suppression and drastically changing LPM predictions. We have previously calculated this change for extremely high energies (kγ≫2 TeV or more, depending on the medium), for which the electron mass and medium-induced photon mass could be ignored. In this paper, we extend that analysis to lower (but still ultrarelativistic) energy by accounting for those masses, leading to a rich map of behavior in different reg</description>
-      <source url="https://doi.org/10.1103/8rg8-tmgg">Physical Review D</source>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/8rg8-tmgg</guid>
+      <guid isPermaLink="false">https://doi.org/10.1103/nn51-zg5k</guid>
     </item>
   </channel>
 </rss>
