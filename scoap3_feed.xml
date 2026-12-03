@@ -5,21 +5,37 @@
     <link>https://repo.scoap3.org/</link>
     <description>20 most recent open-access high-energy physics articles from SCOAP3 with CERN or United States affiliations.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 07:29:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:13:09 +0000</lastBuildDate>
     <item>
+      <title>Suppressing extra-dimensional axion isocurvature dynamically</title>
+      <link>https://doi.org/10.1103/pbs4-gg4r</link>
+      <description>Extra-dimensional QCD axion is well motivated by string compactifications and enjoys enhanced protection against quality-violating effects. If present during inflation, however, its quantum fluctuations generate isocurvature perturbations that strongly constrain the inflationary scale. We propose a dynamical suppression mechanism in warped five-dimensional models, where a radion-inflaton coupling sets the radion minimum at small interbrane separation during inflation, temporarily enhancing the effective four-dimensional axion decay constant. After inflation, the radion minimum shifts to larger separation, restoring the standard QCD axion window. In a warped orbifold grand unified theory (GUT) with Goldberger-Wise stabilization, this mechanism can satisfy cosmic microwave background isocurvature bounds while allowing substantially higher inflationary scales (up to Hinf∼1012 GeV for fa≲2×1011 GeV) compared to conventional preinflationary axion cosmology.</description>
+      <source url="https://doi.org/10.1103/pbs4-gg4r">Physical Review D</source>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/pbs4-gg4r</guid>
+    </item><item>
+      <title>Constraints on sub-MeV dark matter from solar reflection with DAMIC-M</title>
+      <link>https://doi.org/10.1103/1h93-cx4x</link>
+      <description>The Sun acts as a natural dark matter accelerator. Galactic halo particles scattering in the solar plasma emerge with velocities well beyond the Galactic escape speed, providing a boosted flux that extends the kinematic reach of direct detection experiments into the sub-MeV mass regime. We present constraints on solar-reflected dark matter (SRDM) from the DAMIC-M prototype detector using ∼1.3 kg−day of data acquired with silicon skipper charge-coupled devices (CCDs) at the Modane Underground Laboratory. Exploiting the spatial diffusion signature of low-energy electron recoils, we derive 90% CL upper limits on the DM-electron scattering cross section for both heavy-and ultralight-mediator benchmarks, reaching σ¯e∼10−36 cm2 at 0.1 MeV. For the ultralight mediator, our limits are competitive with the world-leading constraints. These results probe the parameter space between stellar-cooling bounds and terrestrial limits from standard halo searches, a region inaccessible to direct detection</description>
+      <source url="https://doi.org/10.1103/1h93-cx4x">Physical Review D</source>
+      <author>et al.</author>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/1h93-cx4x</guid>
+    </item><item>
+      <title>Learning the Generating Functional for Variance Reduction in Lattice QCD</title>
+      <link>https://doi.org/10.1103/kbxl-ppgc</link>
+      <description>The generating functional in quantum field theory provides the natural framework for constructing correlation functions as derivatives with respect to source operators. We present a methodology that leverages machine-learned normalizing flows to reduce the variance of arbitrary N-point correlation functions of bosonic operators in lattice gauge field theory calculations by encoding a representation of the generating functional. We show that it is possible to systematically approach noiseless estimators of correlation functions in this framework. We demonstrate this methodology with applications to calculations of glueball correlation functions and Wilson loops in quantum chromodynamics and Yang-Mills theory. The results show up to 3 orders of magnitude variance reduction.</description>
+      <source url="https://doi.org/10.1103/kbxl-ppgc">Physical Review Letters</source>
+      <author>et al.</author>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/kbxl-ppgc</guid>
+    </item><item>
       <title>Self-gravitating magnetic monopoles and dyons in string-inspired models: structure and stability</title>
       <link>https://doi.org/10.1140/epjc/s10052-026-16657-1</link>
       <description>We present classical magnetic–monopole (MM) and dyon solutions induced by global monopoles in string-inspired gravitational models. Although several ingredients of the construction have appeared previously, we examine a new synthesis via their organised use in a self-gravitating finite-energy monopole/dyon system with explicit mass, charge, core and stability diagnostics. The global monopole provides the topological seed, while the dilaton, Kalb–Ramond (KR) axion and Born–Infeld (BI) electromagnetic (EM) sector supply the string-inspired dressing. Two related branches are analysed. The first is a dilaton–BI magnetic branch, distinct from earlier KR-induced MM constructions; the second, is a dyonic extension in which the KR axion couples electric and magnetic sectors through an axion–Pontryagin–anomaly interaction. In both cases BI dynamics regularises the EM self-energy within a self-gravitating global-monopole construction, and the solutions possess a de Sitter core, a positive ADM-ma</description>
       <source url="https://doi.org/10.1140/epjc/s10052-026-16657-1">European Physical Journal C</source>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-16657-1</guid>
-    </item><item>
-      <title>Magnetized bottom-up thermalization in heavy-ion collisions</title>
-      <link>https://doi.org/10.1103/b2lt-chfw</link>
-      <description>We investigate how a strong magnetic field generated in noncentral heavy-ion collisions may modify the bottom-up equilibration scenario. In the conventional weak-coupling picture, the earliest stages of the evolution are dominated by overoccupied gluons, while quark production is parametrically delayed. In a background magnetic field, however, additional inelastic channels become kinematically allowed or enhanced, most notably gluon decay into quark-antiquark pairs, g→q+q¯. Using parametric estimates, we show that for sufficiently strong fields, with |eB| approaching the saturation scale squared, Qs2, magnetic-field-induced quark production can become important during the earliest stages of bottom-up evolution. This mechanism can populate the hard quark sector, modify the chemical composition of the preequilibrium matter, and provide an additional pathway toward chemical equilibration. We also discuss possible backreaction effects, including quark-antiquark annihilation, depletion of t</description>
-      <source url="https://doi.org/10.1103/b2lt-chfw">Physical Review D</source>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/b2lt-chfw</guid>
     </item><item>
       <title>Analytic next-to-leading-order helicity cross sections for vector-boson production at finite transverse momentum</title>
       <link>https://doi.org/10.1140/epjc/s10052-026-16606-y</link>
@@ -35,6 +51,13 @@
       <author>et al.</author>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/tfzp-w2sv</guid>
+    </item><item>
+      <title>Taming the umklapp processes in real-time lattice simulations for hydrodynamics: An Ising field theory study</title>
+      <link>https://doi.org/10.1103/pdpd-blg6</link>
+      <description>We calculate the real-time symmetric correlation function of the stress-energy tensor for a near-integrable Ising field theory consisting of three stable scalar particles via lattice Hamiltonian simulation. Using classical exact diagonalization and the matrix product state tensor network methods, we find that in the scaling region of the lattice theory, umklapp processes that break continuum momentum conservation are suppressed and the sound modes of relativistic hydrodynamics emerge at long wavelength and late time in nonequilibrium dynamics. The extracted ratio of bulk viscosity to entropy density is ζ/s=3.06±0.68, assuming the damping rate is quadratic in momentum, and the extracted speed of sound is cs/c=0.76±0.02 at the temperature T≈7.14 in units of the lowest stable particle’s mass. Our study demonstrates the utility of real-time lattice Hamiltonian simulation for describing hydrodynamization and calculating transport coefficients nonperturbatively.</description>
+      <source url="https://doi.org/10.1103/pdpd-blg6">Physical Review D</source>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/pdpd-blg6</guid>
     </item><item>
       <title>Quantum signatures of cosmic topology: How Casimir backreaction transmits isotropy violation</title>
       <link>https://doi.org/10.1103/2tf7-9p21</link>
@@ -117,42 +140,12 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/gr5n-pvp1</guid>
     </item><item>
-      <title>Search for Nonresonant Triple Higgs Boson Production in the Final State with Six Bottom Quarks in Proton-Proton Collisions at s=13 TeV</title>
-      <link>https://doi.org/10.1103/2zxk-9yvw</link>
-      <description>A search for nonresonant triple Higgs boson (HHH) production in the final state with six bottom quarks is performed using proton-proton collisions at s=13 TeV corresponding to an integrated luminosity of 138 fb−1 recorded by the CMS experiment. No significant excess of events over the background prediction is seen. Observed (expected) 95% confidence level upper limits on the signal cross section are set at 44 (43) fb, corresponding to 588 (572) times the standard model expectation. The HHH process is directly sensitive to both the trilinear and quartic Higgs self-couplings. The observed (expected) constraint on the quartic coupling modifier κ4 is −177κ4185 (−180κ4190), assuming κ3=1. The corresponding constraint on the trilinear coupling modifier κ3 is −7.4κ312.4 (−6.4κ311.2), assuming κ4=1. This analysis provides the most stringent constraint to date on nonresonant HHH production and excludes, for the first time, part of the (κ3,κ4) space allowed by the perturbative unitarity bound.</description>
-      <source url="https://doi.org/10.1103/2zxk-9yvw">Physical Review Letters</source>
-      <author>et al.</author>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/2zxk-9yvw</guid>
-    </item><item>
-      <title>Search for Heavy Resonances Decaying into Four-Lepton Final States via Light Bosons in Proton-Proton Collisions at s=13 TeV</title>
-      <link>https://doi.org/10.1103/vkyn-sp78</link>
-      <description>A search for a resonance heavier than 250 GeV decaying into four leptons via two intermediate bosons is presented. The search uses proton-proton collision data at s=13 TeV collected by the CMS experiment, corresponding to an integrated luminosity of 138 fb−1. Novel techniques are used to enhance the sensitivity to a collimated pair of dileptons reconstructed as a single merged object, resulting from the decay of an intermediate light boson. No significant excess of data over the background predictions is observed. Upper limits are set on the production cross section for a four-lepton resonance, including the previously unexplored phase space at the LHC with a dilepton mass of 0.4–15 GeV.</description>
-      <source url="https://doi.org/10.1103/vkyn-sp78">Physical Review Letters</source>
-      <author>et al.</author>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/vkyn-sp78</guid>
-    </item><item>
-      <title>Second-order effective renormalized Hamiltonian of quantum chromodynamics</title>
-      <link>https://doi.org/10.1103/8vbs-8zql</link>
-      <description>The effective Hamiltonian of quantum chromodynamics in the front form of Hamiltonian dynamics is calculated and renormalized. The renormalization group procedure for effective particles up to the second order in the coupling constant is used. Small gluon mass is used to regulate infrared singularities of the theory. The counterterms necessary to renormalize the theory are determined by computing matrix elements of the effective Hamiltonian. The effective Hamiltonians are well-defined symmetric forms on a dense subspace of the Fock space. The zero modes are cut off but, once ultraviolet renormalization is performed, no divergences are found in the color singlet subspace in the limit of the gluon mass approaching zero. A major result is that the interplay between self-energy terms and gluon exchange effective terms generates a term proportional to the quadratic SU(3) Casimir operator times the logarithm of the gluon mass. Therefore, the matrix elements are logarithmically divergent in th</description>
-      <source url="https://doi.org/10.1103/8vbs-8zql">Physical Review D</source>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/8vbs-8zql</guid>
-    </item><item>
-      <title>WIMP dark matter and SO(10) unification with parity</title>
-      <link>https://doi.org/10.1103/wlnt-tgn7</link>
-      <description>We consider weakly interacting massive particle (WIMP) dark matter in an SO(10) unified theory that solves the strong CP problem via parity. In the minimal embedding into the fundamental of SO(10), WIMP dark matter has a colored partner whose decays lead to cosmological problems unless its mass is much above that of the dark matter. We find that this mass hierarchy can be naturally achieved by an SO(10)×CP symmetry breaking Higgs with a missing vacuum expectation value structure. The mass hierarchy between dark matter and the colored partner lowers the unification scale, enhancing the proton decay rate. Hyper-Kamiokande will probe the parameter space with precise gauge coupling unification. We derive the range of the top quark mass and the strong coupling constant preferred by radiative parity breaking by the Higgs parity mechanism.</description>
-      <source url="https://doi.org/10.1103/wlnt-tgn7">Physical Review D</source>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/wlnt-tgn7</guid>
-    </item><item>
-      <title>High energy photon polarimetry at lepton colliders: Quantum information from converted photons</title>
-      <link>https://doi.org/10.1103/nn51-zg5k</link>
-      <description>We study high-energy photons produced at a lepton collider that convert into an e+e− pair in the detector, as a tool for measuring quantum information observables. We consider single-and double-conversion processes in e+e−→γγ and e+e−→e+e−γ. Single conversions enable an in situ extraction of the spin-analyzing power, while double conversions probe polarization correlations. Focusing on the Belle-II detector, we show that, depending on the reconstruction resolution of the opening angle of the conversion e+e− pair, quantum correlations of the diphoton system can be probed. In particular, measurements of violations of the Bell inequality, quantum discord, concurrence, nonstabilizerness, and steerability with spatially separated GeV-scale photons can be made at high significance.</description>
-      <source url="https://doi.org/10.1103/nn51-zg5k">Physical Review D</source>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/nn51-zg5k</guid>
+      <title>Crossover or first-order? Regularization effects in a contact interaction treatment * Supported by the Natural Science Foundation of Jiangsu Province (BK20220122); the National Natural Science Foundation of China (12233002), and the Program of China Scholarship Council (202606190076)</title>
+      <link>https://doi.org/10.1088/1674-1137/aea287</link>
+      <description>The equation of state of hot and dense, strongly interacting quark matter plays a fundamental role in many areas. However, owing to the nonperturbative nature of strong interactions, a reliable treatment remains under debate. We use a symmetry-preserving treatment of a vector otimes vector contact interaction to study related issues at nonzero temperature or quark chemical potential, and we carefully compare a three-momentum cutoff with a proper-time regularization scheme. The numerical results show that the character of the phase transition in the present model depends sensitively on the regularization scheme and parameter choices.</description>
+      <source url="https://doi.org/10.1088/1674-1137/aea287">Chinese Physics C</source>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1088/1674-1137/aea287</guid>
     </item>
   </channel>
 </rss>
