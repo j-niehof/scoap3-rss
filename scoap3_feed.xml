@@ -5,8 +5,22 @@
     <link>https://repo.scoap3.org/</link>
     <description>20 most recent open-access high-energy physics articles from SCOAP3 with CERN or United States affiliations.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 18:37:47 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:34:55 +0000</lastBuildDate>
     <item>
+      <title>Universality of dissipation across holographic interfaces</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)046</link>
+      <description>Motivated by recent results in spin chains, we study the projected spectral response of a two-dimensional holographic interface conformal field theory (ICFT) coupled to an external bath on one side of the interface. In the bulk description we couple a supersymmetric Janus geometry to a BTZ endpoint bath through a renormalized double-trace boundary condition. The massless endpoint quantization produces a logarithmic boundary kernel and requires care in its physical interpretation. We focus on a fixed AdS descendant channel at large radial frequency and define c /c as the ratio of projected damping parameters with and without the interface. We find c /c = 1/κ, independently of the double-trace coupling, bath temperature, and finite subtraction constants within this projection. For the half-BPS Janus family, this equals c /c. We emphasize that the endpoint theory contains an instability and that the projected quantity should not be interpreted as a Liouvillian relaxation rate without an a</description>
+      <source url="https://doi.org/10.1007/JHEP12(2026)046">Journal of High Energy Physics</source>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)046</guid>
+    </item><item>
+      <title>Deformed BTZ radiance and single trace ToverlineT holography</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)050</link>
+      <description>We generalize the “holar wind” mechanism proposed in [1] to the case of rotating λ-deformed BTZ black holes. These backgrounds, which interpolate between AdS in the infrared and a linear dilaton spacetime in the ultraviolet, are realized as an exact fracSL(2,mathbbR)_k× U(1)U(1) gauged-WZW worldsheet theory. In the asymptotic regime, the long string sector of the theory provides a holographic dual to a single-trace ToverlineT deformed symmetric product ℳ /S CFT with a seed ℳ carrying a central charge c = 6k. By analyzing the geodesics and tunneling rates of probe particles and winding long strings, we show that the emission probabilities for both positive and negative deformation couplings are universally governed by the change in the Bekenstein-Hawking entropy, ∆S . A central result of our analysis is that the consistency of long string emission within the grand canonical ensemble dictates a unique value for the background B-field at the origin. We demonstrate that this thermodynamica</description>
+      <source url="https://doi.org/10.1007/JHEP12(2026)050">Journal of High Energy Physics</source>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)050</guid>
+    </item><item>
       <title>Electroluminescence yield measurements in xenon gas with the NEXT-DEMO++ detector</title>
       <link>https://doi.org/10.1140/epjc/s10052-026-16534-x</link>
       <description>The NEXT-DEMO++ detector, a high-pressure xenon gas time projection chamber serving as a prototype for the NEXT-100 experiment, was used to measure the electroluminescence (EL) yield as a function of reduced electric field (E/p) across pressures from 2.0 to 9.4 bar, utilizing the 41.5 keV de-excitation peak of ^83m Kr. These measurements were made to examine the pressure dependence of the slope of the reduced EL yield Y/p, which has shown inconsistencies in the literature. The reduced yield was fitted with a linear model, revealing a modest ( sim 5%) change in slope, beginning around 5 bar and increasing with pressure up to 9.4 bar.</description>
@@ -15,13 +29,6 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-16534-x</guid>
     </item><item>
-      <title>Bootstrapping the Froissart Bound at Finite Energy</title>
-      <link>https://doi.org/10.1103/8dqf-qpd6</link>
-      <description>The Froissart-Martin bound has long provided the only universal constraint on the high-energy growth of total cross sections, but its asymptotic nature has limited its use at collider energies. We use the nonperturbative S-matrix bootstrap to derive a universal finite-energy bound on an averaged total cross section. The bound reproduces Froissart growth at high energy and determines subleading corrections: the leading correction is universal, while the first theory-dependent term is controlled by low-energy S-matrix data that can itself be bounded by the bootstrap. Comparing the finite-energy bound with proton-proton data shows that TeV-scale scattering remains far from the asymptotic Froissart regime. The extremal bootstrap amplitude further displays qualitative signatures of soft hadronic scattering, including a rising total cross section, diffractive-cone shrinkage, diffractive minima, and towers of higher-spin resonances. Our results provide a finite-energy, first-principles framew</description>
-      <source url="https://doi.org/10.1103/8dqf-qpd6">Physical Review Letters</source>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/8dqf-qpd6</guid>
-    </item><item>
       <title>Study of KS0−KL0 asymmetry in the decays D0→KS0ω and D0→KL0ω</title>
       <link>https://doi.org/10.1103/692q-3tpm</link>
       <description>Based on e+e− annihilation data corresponding to an integrated luminosity of 7.93 fb−1 collected at a center-of-mass energy of 3.773 GeV with the BESIII detector at the BEPCII collider, the absolute branching fractions of the decays D0→KS0ω and D0→KL0ω are measured to be (11.73±0.18±0.25±0.47)×10−3 and (11.01±0.14±0.23±0.44)×10−3, respectively. The KS0−KL0 branching-fraction asymmetry of these two decays is R(D0,KS,L0ω)=B(D0→KS0ω)−B(D0→KL0ω)B(D0→KS0ω)+B(D0→KL0ω)=(3.2±1.0±0.9±2.8)%. Here, the first uncertainties are statistical, the second systematic, and the third arise from the interference between D0→KS,L0ω and the nonresonant D0→π+π−π0KS,L0 processes.</description>
@@ -29,6 +36,21 @@
       <author>et al.</author>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/692q-3tpm</guid>
+    </item><item>
+      <title>Three-dimensional Compton imaging of undepleted volumes of germanium detectors</title>
+      <link>https://doi.org/10.1140/epjc/s10052-026-16474-6</link>
+      <description>The shape of the undepleted volume of a p-type Broad Energy Germanium detector has been imaged at various bias voltages by measuring spatially-resolved three-dimensional Compton-scattering efficiency. The bias voltage was raised stepwise from-50,text V to the full-depletion voltage. The geometric acceptance was determined at full depletion. Below full depletion, the relative acceptance observed for 2× 2× 2,text mtext m^3 voxels was used to create the image of the undepleted volume for each bias voltage. The images were fitted with predictions from the open-source software package SolidStateDetectors.jl to extract the radial impurity density profile of the detector. The strong radial decrease in the impurity density obtained in the outermost centimeter was validated using independent capacitance measurements. This novel method to determine the impurity density via three-dimensional Compton-scattering efficiency maps provides a powerful tool for advanced detector bulk characterization.</description>
+      <source url="https://doi.org/10.1140/epjc/s10052-026-16474-6">European Physical Journal C</source>
+      <author>et al.</author>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-16474-6</guid>
+    </item><item>
+      <title>Bootstrapping the Froissart Bound at Finite Energy</title>
+      <link>https://doi.org/10.1103/8dqf-qpd6</link>
+      <description>The Froissart-Martin bound has long provided the only universal constraint on the high-energy growth of total cross sections, but its asymptotic nature has limited its use at collider energies. We use the nonperturbative S-matrix bootstrap to derive a universal finite-energy bound on an averaged total cross section. The bound reproduces Froissart growth at high energy and determines subleading corrections: the leading correction is universal, while the first theory-dependent term is controlled by low-energy S-matrix data that can itself be bounded by the bootstrap. Comparing the finite-energy bound with proton-proton data shows that TeV-scale scattering remains far from the asymptotic Froissart regime. The extremal bootstrap amplitude further displays qualitative signatures of soft hadronic scattering, including a rising total cross section, diffractive-cone shrinkage, diffractive minima, and towers of higher-spin resonances. Our results provide a finite-energy, first-principles framew</description>
+      <source url="https://doi.org/10.1103/8dqf-qpd6">Physical Review Letters</source>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/8dqf-qpd6</guid>
     </item><item>
       <title>Symbolic extraction of nonperturbative transverse-momentum-dependent distributions from Drell-Yan data</title>
       <link>https://doi.org/10.1103/wtd6-4pdf</link>
@@ -73,19 +95,19 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)034</guid>
     </item><item>
-      <title>Erratum to: Baryogenesis in SU(2) L multiplet models</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)039</link>
-      <description>A correction to this paper has been published: https://doi.org/10.1007/JHEP06(2026)161</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)039">Journal of High Energy Physics</source>
+      <title>Three-Reggeon exchange in mathcalN = 4 SYM to leading logarithmic accuracy</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)036</link>
+      <description>We study eight-point amplitudes in the planar mathcalN = 4 Super Yang-Mills theory in multi-Regge kinematics in the Mandelstam region that receives contributions from both two-and three-Reggeon exchange. We use an effective field theory approach to compute the leading contribution from three-Reggeon exchange, and we explicitly evaluate the relevant diagrams up to four loops. We also propose a compact Fourier-Mellin representation for the contribution from two-Reggeon exchange in this region which involves the same ingredients as in other Mandelstam regions and can in principle be evaluated to any desired order in perturbation theory. To validate our proposal, we show that we can reproduce the multi-Regge limit of the known results for octagons up to three loops. We then combine the contributions from two-and three-Reggeon exchange to obtain novel results for octagons in MRK up to next-to-leading-logarithmic accuracy at four loops for the maximally helicity violating (MHV) configuration</description>
+      <source url="https://doi.org/10.1007/JHEP12(2026)036">Journal of High Energy Physics</source>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)039</guid>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)036</guid>
     </item><item>
-      <title>Can one hear the shape of a black hole singularity?</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)003</link>
-      <description>We compute the large overtone quasinormal frequencies ω of asymptotically AdS black holes with interior near-singularity Kasner epochs. We show that the Kasner exponents can be extracted cleanly from the large n behaviour of the dispersion fracpartial ω_npartial k^2 at k = 0, where k is a boundary momentum. We show that Kasner transitions, as occur in BKL near-singularity chaos, are audible in the quasinormal frequencies and reveal a map between overtone number n and proper time to the singularity. Our results are obtained using a WKB analysis that isolates non-analytic exponents, determined by the near-singularity spacetime, from non-universal data such as the optical distance from the boundary to the singularity. We check our formulae in several numerical models.</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)003">Journal of High Energy Physics</source>
+      <title>Three-Reggeon exchange in mathcalN = 4 SYM to leading logarithmic accuracy</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)036</link>
+      <description>We study eight-point amplitudes in the planar mathcalN = 4 Super Yang-Mills theory in multi-Regge kinematics in the Mandelstam region that receives contributions from both two-and three-Reggeon exchange. We use an effective field theory approach to compute the leading contribution from three-Reggeon exchange, and we explicitly evaluate the relevant diagrams up to four loops. We also propose a compact Fourier-Mellin representation for the contribution from two-Reggeon exchange in this region which involves the same ingredients as in other Mandelstam regions and can in principle be evaluated to any desired order in perturbation theory. To validate our proposal, we show that we can reproduce the multi-Regge limit of the known results for octagons up to three loops. We then combine the contributions from two-and three-Reggeon exchange to obtain novel results for octagons in MRK up to next-to-leading-logarithmic accuracy at four loops for the maximally helicity violating (MHV) configuration</description>
+      <source url="https://doi.org/10.1007/JHEP12(2026)036">Journal of High Energy Physics</source>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)003</guid>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)036</guid>
     </item><item>
       <title>Search for active-sterile neutrino transitions using Pierre Auger Observatory data</title>
       <link>https://doi.org/10.1103/l3r3-mqqg</link>
@@ -109,13 +131,6 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/rz3l-qtyv</guid>
     </item><item>
-      <title>Modeling falling backgrounds with exponential mixtures</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)020</link>
-      <description>Data-driven searches for new physics at the LHC often look for localized excesses on smoothly falling background distributions. Several classes of background models have been considered, including polynomials and other parametric families; however, these approaches can require extensive analysis-specific development as datasets grow. In this work, we investigate the finite exponential mixture, defined as a weighted sum of exponential densities with non-negative weights, as a flexible semi-parametric class of functions for approximating falling distributions. Exponential mixtures are motivated as an extension to the generalized Pareto distribution with positive shape parameter, which arises as a limiting distribution in extreme value theory. Using two published datasets containing 28,619,185 and 5,036 observations, respectively, we show that the finite exponential mixture achieves performance comparable to existing background models. Finally, in simulation studies with 5,036 observation</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)020">Journal of High Energy Physics</source>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)020</guid>
-    </item><item>
       <title>Suppressing extra-dimensional axion isocurvature dynamically</title>
       <link>https://doi.org/10.1103/pbs4-gg4r</link>
       <description>Extra-dimensional QCD axion is well motivated by string compactifications and enjoys enhanced protection against quality-violating effects. If present during inflation, however, its quantum fluctuations generate isocurvature perturbations that strongly constrain the inflationary scale. We propose a dynamical suppression mechanism in warped five-dimensional models, where a radion-inflaton coupling sets the radion minimum at small interbrane separation during inflation, temporarily enhancing the effective four-dimensional axion decay constant. After inflation, the radion minimum shifts to larger separation, restoring the standard QCD axion window. In a warped orbifold grand unified theory (GUT) with Goldberger-Wise stabilization, this mechanism can satisfy cosmic microwave background isocurvature bounds while allowing substantially higher inflationary scales (up to Hinf∼1012 GeV for fa≲2×1011 GeV) compared to conventional preinflationary axion cosmology.</description>
@@ -138,20 +153,6 @@
       <author>et al.</author>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/kbxl-ppgc</guid>
-    </item><item>
-      <title>Self-gravitating magnetic monopoles and dyons in string-inspired models: structure and stability</title>
-      <link>https://doi.org/10.1140/epjc/s10052-026-16657-1</link>
-      <description>We present classical magnetic–monopole (MM) and dyon solutions induced by global monopoles in string-inspired gravitational models. Although several ingredients of the construction have appeared previously, we examine a new synthesis via their organised use in a self-gravitating finite-energy monopole/dyon system with explicit mass, charge, core and stability diagnostics. The global monopole provides the topological seed, while the dilaton, Kalb–Ramond (KR) axion and Born–Infeld (BI) electromagnetic (EM) sector supply the string-inspired dressing. Two related branches are analysed. The first is a dilaton–BI magnetic branch, distinct from earlier KR-induced MM constructions; the second, is a dyonic extension in which the KR axion couples electric and magnetic sectors through an axion–Pontryagin–anomaly interaction. In both cases BI dynamics regularises the EM self-energy within a self-gravitating global-monopole construction, and the solutions possess a de Sitter core, a positive ADM-ma</description>
-      <source url="https://doi.org/10.1140/epjc/s10052-026-16657-1">European Physical Journal C</source>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-16657-1</guid>
-    </item><item>
-      <title>Crossover or first-order? Regularization effects in a contact interaction treatment * Supported by the Natural Science Foundation of Jiangsu Province (BK20220122); the National Natural Science Foundation of China (12233002), and the Program of China Scholarship Council (202606190076)</title>
-      <link>https://doi.org/10.1088/1674-1137/aea287</link>
-      <description>The equation of state of hot and dense, strongly interacting quark matter plays a fundamental role in many areas. However, owing to the nonperturbative nature of strong interactions, a reliable treatment remains under debate. We use a symmetry-preserving treatment of a vector otimes vector contact interaction to study related issues at nonzero temperature or quark chemical potential, and we carefully compare a three-momentum cutoff with a proper-time regularization scheme. The numerical results show that the character of the phase transition in the present model depends sensitively on the regularization scheme and parameter choices.</description>
-      <source url="https://doi.org/10.1088/1674-1137/aea287">Chinese Physics C</source>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1088/1674-1137/aea287</guid>
     </item>
   </channel>
 </rss>
