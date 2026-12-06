@@ -5,7 +5,7 @@
     <link>https://repo.scoap3.org/</link>
     <description>20 most recent open-access high-energy physics articles from SCOAP3 with CERN or United States affiliations.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 18:34:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 18:27:33 +0000</lastBuildDate>
     <item>
       <title>Universality of dissipation across holographic interfaces</title>
       <link>https://doi.org/10.1007/JHEP12(2026)046</link>
@@ -102,12 +102,12 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)036</guid>
     </item><item>
-      <title>Three-Reggeon exchange in mathcalN = 4 SYM to leading logarithmic accuracy</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)036</link>
-      <description>We study eight-point amplitudes in the planar mathcalN = 4 Super Yang-Mills theory in multi-Regge kinematics in the Mandelstam region that receives contributions from both two-and three-Reggeon exchange. We use an effective field theory approach to compute the leading contribution from three-Reggeon exchange, and we explicitly evaluate the relevant diagrams up to four loops. We also propose a compact Fourier-Mellin representation for the contribution from two-Reggeon exchange in this region which involves the same ingredients as in other Mandelstam regions and can in principle be evaluated to any desired order in perturbation theory. To validate our proposal, we show that we can reproduce the multi-Regge limit of the known results for octagons up to three loops. We then combine the contributions from two-and three-Reggeon exchange to obtain novel results for octagons in MRK up to next-to-leading-logarithmic accuracy at four loops for the maximally helicity violating (MHV) configuration</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)036">Journal of High Energy Physics</source>
+      <title>Erratum to: Baryogenesis in SU(2) L multiplet models</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)039</link>
+      <description>A correction to this paper has been published: https://doi.org/10.1007/JHEP06(2026)161</description>
+      <source url="https://doi.org/10.1007/JHEP12(2026)039">Journal of High Energy Physics</source>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)036</guid>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)039</guid>
     </item><item>
       <title>Search for active-sterile neutrino transitions using Pierre Auger Observatory data</title>
       <link>https://doi.org/10.1103/l3r3-mqqg</link>
@@ -116,20 +116,6 @@
       <author>et al.</author>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/l3r3-mqqg</guid>
-    </item><item>
-      <title>Chiral soliton lattice in inhomogeneous magnetic fields</title>
-      <link>https://doi.org/10.1140/epjc/s10052-026-16692-y</link>
-      <description>It has been known that in sufficiently strong uniform magnetic fields, the ground state of quantum chromodynamics (QCD) supports a spatially modulated condensate of neutral pions, dubbed chiral soliton lattice (CSL). In this paper, we investigate whether a similar ordered ground state might exist when the external magnetic field is nonuniform, as appropriate for potential phenomenological applications, including heavy-ion collisions and neutron stars. To that end, we use the low-energy effective field theory of QCD, restricted to the neutral pions as the sole low-energy degrees of freedom in strong magnetic fields. In the limit of vanishing pion mass, we achieve a complete characterization of magnetic fields supporting a CSL-like ground state. Moreover, for a simple but infinite family of magnetic fields, we find the corresponding CSL state analytically. Going away from the massless limit requires full numerical minimization of the energy functional. Here we provide some sample numeric</description>
-      <source url="https://doi.org/10.1140/epjc/s10052-026-16692-y">European Physical Journal C</source>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-16692-y</guid>
-    </item><item>
-      <title>Large-width new physics at colliders: A gauge-invariant resummation approach</title>
-      <link>https://doi.org/10.1103/rz3l-qtyv</link>
-      <description>Broad resonances challenge the standard Monte Carlo treatment of unstable particles, which introduces a Breit-Wigner width into leading-order matrix elements and can generate unphysical gauge artifacts. We develop a gauge-consistent framework that combines a Dyson-resummed propagator with Slavnov-Taylor-identity-implied resummed vertices, enabling a consistent implementation in madgraph5. In the type-I seesaw model, heavy Majorana neutrinos naturally satisfy Γ∼m, leading to strong departures from the Breit-Wigner line shape, distorted angular correlations, and significant modifications to both s-and t-channel dynamics. Comparing with the normal and complex-mass schemes, we find that standard treatments can substantially misestimate cross sections and kinematic distributions in the large-width regime. Our results show that existing collider limits on heavy neutrinos—and, more generally, on any broad resonance—should be revisited within a fully resummed framework, opening new opportuniti</description>
-      <source url="https://doi.org/10.1103/rz3l-qtyv">Physical Review D</source>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/rz3l-qtyv</guid>
     </item><item>
       <title>Suppressing extra-dimensional axion isocurvature dynamically</title>
       <link>https://doi.org/10.1103/pbs4-gg4r</link>
@@ -153,6 +139,13 @@
       <author>et al.</author>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/kbxl-ppgc</guid>
+    </item><item>
+      <title>Crossover or first-order? Regularization effects in a contact interaction treatment * Supported by the Natural Science Foundation of Jiangsu Province (BK20220122); the National Natural Science Foundation of China (12233002), and the Program of China Scholarship Council (202606190076)</title>
+      <link>https://doi.org/10.1088/1674-1137/aea287</link>
+      <description>The equation of state of hot and dense, strongly interacting quark matter plays a fundamental role in many areas. However, owing to the nonperturbative nature of strong interactions, a reliable treatment remains under debate. We use a symmetry-preserving treatment of a vector otimes vector contact interaction to study related issues at nonzero temperature or quark chemical potential, and we carefully compare a three-momentum cutoff with a proper-time regularization scheme. The numerical results show that the character of the phase transition in the present model depends sensitively on the regularization scheme and parameter choices.</description>
+      <source url="https://doi.org/10.1088/1674-1137/aea287">Chinese Physics C</source>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1088/1674-1137/aea287</guid>
     </item>
   </channel>
 </rss>
