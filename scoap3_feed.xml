@@ -5,8 +5,99 @@
     <link>https://repo.scoap3.org/</link>
     <description>20 most recent open-access high-energy physics articles from SCOAP3 with CERN or United States affiliations.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 18:27:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 23:30:41 +0000</lastBuildDate>
     <item>
+      <title>Measurement of the Ωb− baryon lifetime</title>
+      <link>https://doi.org/10.1103/93lm-npwl</link>
+      <description>The lifetime ratio rτ≡τΩb−/τΞb− between the Ωb− and Ξb− baryons is measured using a sample of pp collision data corresponding to an integrated luminosity of 6 fb−1 and collected by the LHCb experiment during LHC Run 2 (2015–2018). The ratio rτ is measured in two sets of decay modes, (Ωb−,Ξb−)→(Ωc0π−,Ξc0π−) and (Ωb−,Ξb−)→(J/ψΩ−,J/ψΞ−), with (Ωc0,Ξc0)→pK−K−π+, (Ω−,Ξ−)→(ΛK−,Λπ−), Λ→pπ− and J/ψ→μ+μ−. The measured rτ values are averaged and combined with Run 1 (2011–2012) measurements in the same decay modes to obtain rτ=1.095±0.055±0.009. Multiplying by the known Ξb− lifetime results in the Ωb− lifetime τΩb−=1.729±0.089±0.019 ps, where the uncertainties are statistical and systematic. This measurement improves on the precision of the Ωb− lifetime by about a factor of 2 over the previous world average. The value of rτ is in agreement with the most recent theoretical predictions from the heavy quark expansion framework.</description>
+      <source url="https://doi.org/10.1103/93lm-npwl">Physical Review D</source>
+      <author>et al.</author>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/93lm-npwl</guid>
+    </item><item>
+      <title>First Measurement of Energy-Energy Correlators in D0-Tagged Jets From Proton-Proton Collisions at s=13 TeV</title>
+      <link>https://doi.org/10.1103/y4fg-ltwl</link>
+      <description>In this Letter, we present the first measurement of energy-energy correlators (EECs) in D0-tagged jets from proton-proton collisions at s=13 TeV. EECs probe the structure of QCD radiation, providing a unique test of mass-dependent effects in parton showers involving a charm quark and offering a distinct view into nonperturbative phenomena, including the hadronization process. The EEC is measured for D0-tagged jets and flavor-untagged (inclusive) jets with transverse momenta of 10pT30 GeV/c, where charm-quark mass effects are significant. We observe a significant suppression of the EEC amplitude in charm jets compared to inclusive ones, consistent with the expected suppression of radiation from massive quarks—a fundamental prediction of QCD. Despite the significant amplitude difference, the observed peak positions of the charm and inclusive-jet EECs are similar, indicating a complex interplay between Casimir factor (differentiating quark and gluon jets), and quark-mass (dead-cone) effec</description>
+      <source url="https://doi.org/10.1103/y4fg-ltwl">Physical Review Letters</source>
+      <author>et al.</author>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/y4fg-ltwl</guid>
+    </item><item>
+      <title>Dark matter energy exchange in stars orbiting supermassive black holes</title>
+      <link>https://doi.org/10.1103/2ghs-4mk6</link>
+      <description>Stars on tight orbits around the supermassive black hole at the Galactic Center pass through regions where the dark matter (DM) density may be strongly enhanced. We compute the orbit-averaged DM-induced energy exchange for S4714 as an example. It is a star on an exceptionally close and relativistic orbit around Sagittarius A*. For a spiked dark matter profile, the exchange reaches the stellar luminosity at σχp∼10−36 cm2 for MeV–GeV masses and σχe∼5×10−38 cm2 for sub-MeV masses, opening a new annihilation-free route toward dark-star phases. These cross sections lie within the range predicted by freeze-in scenarios and are consistent with cosmic-ray-boosted and solar-reflection dark matter constraints.</description>
+      <source url="https://doi.org/10.1103/2ghs-4mk6">Physical Review D</source>
+      <author>et al.</author>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/2ghs-4mk6</guid>
+    </item><item>
+      <title>Impact of parity-violating deep-inelastic scattering on the weak mixing angle and high-x parton distributions</title>
+      <link>https://doi.org/10.1103/12x5-nwrh</link>
+      <description>We discuss the impact of neutral current parity-violating deep-inelastic scattering (PVDIS) of electrons from protons and deuterons on the determination of the weak mixing angle, sin2θW, and parton distribution functions (PDFs) at large parton momentum fractions x. Using the JAM global QCD analysis framework, we study the effect of incorporating pseudodata simulated for 11 and 22 GeV Jefferson Lab kinematics, accounting for radiative corrections in a factorized QED+QCD approach and uncertainties from higher twist corrections in γZ exchange. We find that including future PVDIS pseudodata could yield important constraints on the value of sin2θW at low Q2 and on the high-x behavior of the strange quark and d/u PDF ratio. The strong correlation between sin2θW and the x dependence of the PDFs demonstrates the necessity for simultaneous analysis of QCD and electroweak quantities to ensure an unbiased determination of the weak mixing angle from PVDIS data.</description>
+      <source url="https://doi.org/10.1103/12x5-nwrh">Physical Review D</source>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/12x5-nwrh</guid>
+    </item><item>
+      <title>Cluster Algebras, Cube Roots, and Energy Correlators in N=4 Super Yang-Mills Theory</title>
+      <link>https://doi.org/10.1103/clwl-p79q</link>
+      <description>We provide a cluster algebraic construction of the cube root factors in the symbol letters that appear at leading order in the near-collinear expansion of the four-point energy correlator in N=4 SYM theory.</description>
+      <source url="https://doi.org/10.1103/clwl-p79q">Physical Review Letters</source>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/clwl-p79q</guid>
+    </item><item>
+      <title>Accelerating systems as probes of Lorentz violation</title>
+      <link>https://doi.org/10.1103/2vr3-xlbk</link>
+      <description>We investigate the Fulling-Davies-Unruh effect in a local Lorentz-violating effective field theory, focusing on the quantum-field response of accelerated detectors. We canonically quantize a real scalar field exactly in the coefficients for Lorentz violation. The dispersion relation, Hamiltonian, and massless and massive Wightman functions are obtained. We determine the conditions under which the scalar dynamics preserves boost symmetry and distinguish these from the weaker conditions required for stationarity along a single accelerated worldline. The Wightman functions are used to construct the finite-time Unruh-DeWitt response for a uniformly accelerated detector. For generic coefficients the response is nonstationary and depends on both the duration and temporal location of the measurement. The spectrum, which is the resulting excitation rate as a function of the energy level difference in the detector, is obtained numerically. It shows discernable differences with the usual massive</description>
+      <source url="https://doi.org/10.1103/2vr3-xlbk">Physical Review D</source>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/2vr3-xlbk</guid>
+    </item><item>
+      <title>First Measurement of Energy-Energy Correlators in D0-Tagged Jets From Proton-Proton Collisions at s=13 TeV</title>
+      <link>https://doi.org/10.1103/y4fg-ltwl</link>
+      <description>In this Letter, we present the first measurement of energy-energy correlators (EECs) in D0-tagged jets from proton-proton collisions at s=13 TeV. EECs probe the structure of QCD radiation, providing a unique test of mass-dependent effects in parton showers involving a charm quark and offering a distinct view into nonperturbative phenomena, including the hadronization process. The EEC is measured for D0-tagged jets and flavor-untagged (inclusive) jets with transverse momenta of 10pT30 GeV/c, where charm-quark mass effects are significant. We observe a significant suppression of the EEC amplitude in charm jets compared to inclusive ones, consistent with the expected suppression of radiation from massive quarks—a fundamental prediction of QCD. Despite the significant amplitude difference, the observed peak positions of the charm and inclusive-jet EECs are similar, indicating a complex interplay between Casimir factor (differentiating quark and gluon jets), and quark-mass (dead-cone) effec</description>
+      <source url="https://doi.org/10.1103/y4fg-ltwl">Physical Review Letters</source>
+      <author>et al.</author>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/y4fg-ltwl</guid>
+    </item><item>
+      <title>Energy calibration and performance of HPGe detectors in the LEGEND-200 experiment</title>
+      <link>https://doi.org/10.1140/epjc/s10052-026-16213-x</link>
+      <description>This paper describes the energy scale procedures and germanium detectors performance in the LEGEND-200 experiment, a critical component for the first unblinding in the search for neutrinoless double beta decay. We detail the digital signal processing pipeline, the methodologies for peak-shape modeling and energy calibration procedures utilizing weekly ^228 Th source calibration runs. The optimized energy reconstruction achieves a combined average resolution of (2.47 ± 0.08) keV at Q_β β = 2039 keV. The weekly variation of calibration peak positions are below 0.05 keV for energies up to 2614.5 keV, showing a high stability of the energy scale over time and across detectors. Furthermore, systematic corrections effectively address residual non-linearities and energy bias in the region of interest.</description>
+      <source url="https://doi.org/10.1140/epjc/s10052-026-16213-x">European Physical Journal C</source>
+      <author>et al.</author>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-16213-x</guid>
+    </item><item>
+      <title>Detection of scintillation light in noble gases with wavelength-shifting optical fibers</title>
+      <link>https://doi.org/10.1140/epjc/s10052-026-16638-4</link>
+      <description>Wavelength-shifting (WLS) techniques enable particle detectors based on noble gases, whose scintillation light is predominantly emitted in the vacuum-ultraviolet. We investigate WLS fibers coated with tetraphenyl butadiene (TPB) for scintillation light detection in gaseous xenon and argon at pressures up to 8.5 bar, motivated by future high-pressure xenon time-projection chambers of the NEXT program. Two detector configurations are studied: an elongated high-pressure vessel with four PTFE panels equipped with WLS fibers read by temperature-stabilized SiPMs, and a compact box-shaped detector operated at 1 bar Xe with WLS fibers read out by PMTs. Both operate with continuous gas purification. The detector response is characterized using cosmic muons and alpha particles from a ^241 Am source. With the SiPM setup, we measure a light collection efficiency (LCE) of 1.18 ± 0.01~mathrm (sta.)~^+0.07_-0.09~mathrm (sys.)~% for xenon and 1.07 ± 0.01~mathrm (sta.)~^+0.06_-0.08~mathrm (sys.)~% for </description>
+      <source url="https://doi.org/10.1140/epjc/s10052-026-16638-4">European Physical Journal C</source>
+      <author>et al.</author>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-16638-4</guid>
+    </item><item>
+      <title>Conformally invariant corrections to the anomaly-induced effective action and black hole evaporation in four dimensions</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)066</link>
+      <description>When matter fields are integrated out in a large N approximation, the conformal anomaly induces an effective action up to conformally invariant correction terms. In the present work, we consider the implications on black hole evaporation of such a term involving a conformal invariant found by Fefferman and Graham. Working in an approximation where the spacetime is static, we compute the induced stress tensor around a Schwarzschild black hole. The boundary conditions select an Unruh-like asymptotic sector, but not a unique stress tensor. A new one-parameter family of quantum hair emerges which changes the stress tensor in the near-horizon region. This suggests a new semiclassical mechanism by which information about black hole formation could be encoded outside the horizon.</description>
+      <source url="https://doi.org/10.1007/JHEP12(2026)066">Journal of High Energy Physics</source>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)066</guid>
+    </item><item>
+      <title>The algebraic structure of gravitational scrambling</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)078</link>
+      <description>We introduce a new algebraic framework to describe gravitational scrambling, including the semiclassical limit of any out-of-time-order correlation function that is built out of operator insertions separated by approximately the scrambling time. In two dimensions, the scrambling algebra, which we call a modular-twisted product, is defined in terms of two copies of the Leutheusser-Liu half-sided modular inclusion of von Neumann algebras; these describe early-and late-time operators respectively. In limits where the separation between insertions is taken to be either significantly greater or smaller than the scrambling time, the modular-twisted product reduces, respectively, to free-and tensor-product algebras that were previously studied in [1]. In a sense, the modular-twisted product interpolates between these two products. Including the Hamiltonian in the scrambling algebra leads to a Type II von Neumann algebra with finite renormalized entropies that interpolate between single-QES an</description>
+      <source url="https://doi.org/10.1007/JHEP12(2026)078">Journal of High Energy Physics</source>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)078</guid>
+    </item><item>
+      <title>Performance and efficiency of a transformer-based quark/gluon jet tagger in the ATLAS experiment</title>
+      <link>https://doi.org/10.1140/epjc/s10052-026-15797-8</link>
+      <description>A deep-learning approach based on the transformer architecture is developed to distinguish between jets originating from quarks and gluons. The algorithm operates on jets with transverse momentum p_text T &gt; 20 GeV and pseudorapidity |eta | &lt; 4.5 and takes as input several properties derived from the jet constituents, using information from the ATLAS detector’s tracker and calorimeter. The algorithm’s performance is evaluated by analyzing dijet data events from proton–proton collisions at sqrts = 13 and 13.6 TeV during Run 2 and Run 3 of the Large Hadron Collider. Two methods are used to obtain distributions from quark-or gluon-initiated jets in data: a matrix method fully based on Monte Carlo simulation and a new approach named ‘jet topics’ which has less dependence on the modelling of the physics process under study. The quark and gluon identification efficiencies measured in data for the 50% quark-identification-efficiency working point vary from the simulated ones for quark-initiate</description>
+      <source url="https://doi.org/10.1140/epjc/s10052-026-15797-8">European Physical Journal C</source>
+      <author>et al.</author>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-15797-8</guid>
+    </item><item>
       <title>Universality of dissipation across holographic interfaces</title>
       <link>https://doi.org/10.1007/JHEP12(2026)046</link>
       <description>Motivated by recent results in spin chains, we study the projected spectral response of a two-dimensional holographic interface conformal field theory (ICFT) coupled to an external bath on one side of the interface. In the bulk description we couple a supersymmetric Janus geometry to a BTZ endpoint bath through a renormalized double-trace boundary condition. The massless endpoint quantization produces a logarithmic boundary kernel and requires care in its physical interpretation. We focus on a fixed AdS descendant channel at large radial frequency and define c /c as the ratio of projected damping parameters with and without the interface. We find c /c = 1/κ, independently of the double-trace coupling, bath temperature, and finite subtraction constants within this projection. For the half-BPS Janus family, this equals c /c. We emphasize that the endpoint theory contains an instability and that the projected quantity should not be interpreted as a Liouvillian relaxation rate without an a</description>
@@ -60,55 +151,6 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/wtd6-4pdf</guid>
     </item><item>
-      <title>The two-dimensional disordered O(N) sigma model</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)033</link>
-      <description>We introduce a two-dimensional O(N) nonlinear sigma model with random Gaussian p-body interactions. The model combines the structure of a two-dimensional bosonic SYK-type quantum field theory with the stabilizing spherical constraint of the nonlinear sigma model. At large N we derive the Schwinger-Dyson equations on a torus and analyze the solutions using both analytical approximations and numerical methods. We find a phase diagram qualitatively similar to that of the one-dimensional quantum spherical p-spin model, including a low-temperature transition to a spin glass phase. This phase is characterized by a finite Edwards-Anderson order parameter, while the dynamical part of the two-point function displays an approximate scaling regime. These results provide a tractable setting for studying approximate conformal behavior and glassy physics in a two-dimensional relativistic field theory with disorder.</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)033">Journal of High Energy Physics</source>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)033</guid>
-    </item><item>
-      <title>Anomalous triple gauge couplings in the light of dimension-8 operators in W + W −</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)026</link>
-      <description>We compare the size of dimension-8 effects on W W production at the LHC arising from the qoverlineq and γγ initial states. In particular, we consider bosonic operators in a Warsaw-like basis (the Warsaw basis at dimension-6 and the Murphy basis at dimension-8), which contribute to the anomalous triple gauge couplings. The relevant dimension-6 and dimension-8 operators are matched to the anomalous triple gauge couplings that contribute to the qoverlineq channel, allowing for the resummation of large logarithmic contributions arising in the presence of a jet-veto through the program MCFM-RE. For the γγ channel, which receives contributions from both triple and quadruple gauge couplings, such resummation can be performed through the program MadGraph, by simply setting the factorisation scale to the jet-veto scale. We find that, when neglecting fermionic dimension-8 operators, the γγ channel has a dominant bosonic dimension-8 contribution and this channel can be used to understand the rang</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)026">Journal of High Energy Physics</source>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)026</guid>
-    </item><item>
-      <title>Sommerfeld enhancement in spin-1 electroweak dark matter</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)038</link>
-      <description>We study a renormalizable spin-1 electroweakly interacting dark matter (DM) model in which the DM particle is the neutral component of a Z-odd SU(2) triplet vector boson. The model predicts an additional Z-even heavy vector triplet, W′ and Z′, which is generically heavier than the DM particle and whose mass is closely related to the DM mass. Taking into account the Sommerfeld enhancement due to long-range electroweak interactions, we evaluate the thermal relic abundance of the spin-1 DM. We find that the observed relic abundance is reproduced through the freeze-out mechanism for DM masses (m ) in the range 3.7 TeV ≲ m ≲ 9.2 TeV within a perturbative regime. A heavier DM mass is favored when the heavy vector boson mass approaches the DM mass, since annihilation processes into a heavy vector boson and a Standard Model particle significantly enhance the effective annihilation cross section. This behavior is distinctive from spin-0 and spin-1/2 electroweak DM scenarios, which typically pre</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)038">Journal of High Energy Physics</source>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)038</guid>
-    </item><item>
-      <title>Following the state of an evaporating charged black hole into the quantum gravity regime</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)037</link>
-      <description>We study the energy probability density function of an evaporating near-extremal charged black hole. At sufficiently low energies, such black holes experience large quantum metric fluctuations in the AdS throat which are governed by a Schwarzian action. These fluctuations modify Hawking evaporation rates, and therefore also affect how the black hole state evolves over time. In previous work on Schwarzian-corrected Hawking radiation, the black hole was taken to be in the microcanonical or canonical ensemble [ (2026) 109 ] However, we find that an initially fixed-energy or fixed-temperature state does not remain so in the regime where Schwarzian corrections are important. We consider three decay channels: the emission of massless scalars, photons, and entangled pairs of photons in angular momentum singlet states. In each of the three cases, we find that in the very low energy, quantum dominated regime, the probability distribution of the black hole energy level occupation tends toward a </description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)037">Journal of High Energy Physics</source>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)037</guid>
-    </item><item>
-      <title>Conserved charges and L ∞ algebras</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)034</link>
-      <description>We give a formula for conserved charges in an arbitrary Lagrangian field theory expressed in the framework of L algebras. The formula is determined by the theory’s L data alone, without reference to the derivative structure of the Lagrangian. Therefore conserved charges can be computed in nonlocal models, such as string field theory, where conventional methods break down. The formula also gives the correct expression for the Hamiltonian of general relativity as a surface integral of the Brown-York stress tensor. Related computations in Yang-Mills theory suggest that spatial boundaries are dealt with in a natural fashion.</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)034">Journal of High Energy Physics</source>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)034</guid>
-    </item><item>
-      <title>Three-Reggeon exchange in mathcalN = 4 SYM to leading logarithmic accuracy</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)036</link>
-      <description>We study eight-point amplitudes in the planar mathcalN = 4 Super Yang-Mills theory in multi-Regge kinematics in the Mandelstam region that receives contributions from both two-and three-Reggeon exchange. We use an effective field theory approach to compute the leading contribution from three-Reggeon exchange, and we explicitly evaluate the relevant diagrams up to four loops. We also propose a compact Fourier-Mellin representation for the contribution from two-Reggeon exchange in this region which involves the same ingredients as in other Mandelstam regions and can in principle be evaluated to any desired order in perturbation theory. To validate our proposal, we show that we can reproduce the multi-Regge limit of the known results for octagons up to three loops. We then combine the contributions from two-and three-Reggeon exchange to obtain novel results for octagons in MRK up to next-to-leading-logarithmic accuracy at four loops for the maximally helicity violating (MHV) configuration</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)036">Journal of High Energy Physics</source>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)036</guid>
-    </item><item>
-      <title>Erratum to: Baryogenesis in SU(2) L multiplet models</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)039</link>
-      <description>A correction to this paper has been published: https://doi.org/10.1007/JHEP06(2026)161</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)039">Journal of High Energy Physics</source>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)039</guid>
-    </item><item>
       <title>Search for active-sterile neutrino transitions using Pierre Auger Observatory data</title>
       <link>https://doi.org/10.1103/l3r3-mqqg</link>
       <description>We investigate the sensitivity of the Pierre Auger Observatory to physics beyond the Standard Model arising from magnetic-moment-induced transitions between active and heavy sterile neutrinos. Such dipole portal interactions can enhance neutrino-nucleon cross sections above a kinematic threshold set by the sterile neutrino mass, leading to observable modifications of neutrino detection rates at ultrahigh energies (UHE). We estimate the impact of these interactions on both down-going and Earth-skimming neutrino detection channels, the contrasting responses of which enable discrimination between an enhanced neutrino flux and a modified interaction cross section. Using the nonobservation of UHE neutrino candidates, we derive neutrino-flux-dependent constraints with 90% confidence level on the transition magnetic moment for sterile neutrino masses in the range 1–100 TeV. Under the assumed flux scenarios, the resulting flavor-independent limits extend existing bounds into previously unexplo</description>
@@ -116,36 +158,6 @@
       <author>et al.</author>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/l3r3-mqqg</guid>
-    </item><item>
-      <title>Suppressing extra-dimensional axion isocurvature dynamically</title>
-      <link>https://doi.org/10.1103/pbs4-gg4r</link>
-      <description>Extra-dimensional QCD axion is well motivated by string compactifications and enjoys enhanced protection against quality-violating effects. If present during inflation, however, its quantum fluctuations generate isocurvature perturbations that strongly constrain the inflationary scale. We propose a dynamical suppression mechanism in warped five-dimensional models, where a radion-inflaton coupling sets the radion minimum at small interbrane separation during inflation, temporarily enhancing the effective four-dimensional axion decay constant. After inflation, the radion minimum shifts to larger separation, restoring the standard QCD axion window. In a warped orbifold grand unified theory (GUT) with Goldberger-Wise stabilization, this mechanism can satisfy cosmic microwave background isocurvature bounds while allowing substantially higher inflationary scales (up to Hinf∼1012 GeV for fa≲2×1011 GeV) compared to conventional preinflationary axion cosmology.</description>
-      <source url="https://doi.org/10.1103/pbs4-gg4r">Physical Review D</source>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/pbs4-gg4r</guid>
-    </item><item>
-      <title>Constraints on sub-MeV dark matter from solar reflection with DAMIC-M</title>
-      <link>https://doi.org/10.1103/1h93-cx4x</link>
-      <description>The Sun acts as a natural dark matter accelerator. Galactic halo particles scattering in the solar plasma emerge with velocities well beyond the Galactic escape speed, providing a boosted flux that extends the kinematic reach of direct detection experiments into the sub-MeV mass regime. We present constraints on solar-reflected dark matter (SRDM) from the DAMIC-M prototype detector using ∼1.3 kg−day of data acquired with silicon skipper charge-coupled devices (CCDs) at the Modane Underground Laboratory. Exploiting the spatial diffusion signature of low-energy electron recoils, we derive 90% CL upper limits on the DM-electron scattering cross section for both heavy-and ultralight-mediator benchmarks, reaching σ¯e∼10−36 cm2 at 0.1 MeV. For the ultralight mediator, our limits are competitive with the world-leading constraints. These results probe the parameter space between stellar-cooling bounds and terrestrial limits from standard halo searches, a region inaccessible to direct detection</description>
-      <source url="https://doi.org/10.1103/1h93-cx4x">Physical Review D</source>
-      <author>et al.</author>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/1h93-cx4x</guid>
-    </item><item>
-      <title>Learning the Generating Functional for Variance Reduction in Lattice QCD</title>
-      <link>https://doi.org/10.1103/kbxl-ppgc</link>
-      <description>The generating functional in quantum field theory provides the natural framework for constructing correlation functions as derivatives with respect to source operators. We present a methodology that leverages machine-learned normalizing flows to reduce the variance of arbitrary N-point correlation functions of bosonic operators in lattice gauge field theory calculations by encoding a representation of the generating functional. We show that it is possible to systematically approach noiseless estimators of correlation functions in this framework. We demonstrate this methodology with applications to calculations of glueball correlation functions and Wilson loops in quantum chromodynamics and Yang-Mills theory. The results show up to 3 orders of magnitude variance reduction.</description>
-      <source url="https://doi.org/10.1103/kbxl-ppgc">Physical Review Letters</source>
-      <author>et al.</author>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/kbxl-ppgc</guid>
-    </item><item>
-      <title>Crossover or first-order? Regularization effects in a contact interaction treatment * Supported by the Natural Science Foundation of Jiangsu Province (BK20220122); the National Natural Science Foundation of China (12233002), and the Program of China Scholarship Council (202606190076)</title>
-      <link>https://doi.org/10.1088/1674-1137/aea287</link>
-      <description>The equation of state of hot and dense, strongly interacting quark matter plays a fundamental role in many areas. However, owing to the nonperturbative nature of strong interactions, a reliable treatment remains under debate. We use a symmetry-preserving treatment of a vector otimes vector contact interaction to study related issues at nonzero temperature or quark chemical potential, and we carefully compare a three-momentum cutoff with a proper-time regularization scheme. The numerical results show that the character of the phase transition in the present model depends sensitively on the regularization scheme and parameter choices.</description>
-      <source url="https://doi.org/10.1088/1674-1137/aea287">Chinese Physics C</source>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1088/1674-1137/aea287</guid>
     </item>
   </channel>
 </rss>
