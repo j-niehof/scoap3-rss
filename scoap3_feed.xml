@@ -5,22 +5,44 @@
     <link>https://repo.scoap3.org/</link>
     <description>20 most recent open-access high-energy physics articles from SCOAP3 with CERN or United States affiliations.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 21:41:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:31:01 +0000</lastBuildDate>
     <item>
-      <title>Complementarity between Neutrino Neutral-Current and Charged-Current Events in the Search for New Physics</title>
-      <link>https://doi.org/10.1103/j57s-pp4y</link>
-      <description>At long-baseline neutrino experiments, neutral-current (NC) events accumulate in large numbers but are seldom exploited for new physics searches. We demonstrate their potential using nonstandard neutrino interactions (NSIs) with quarks as a case study. Charged-current analyses constrain NSIs through matter effects on neutrino propagation, which probe almost exclusively the isoscalar combination of up-and down-quark couplings; the orthogonal isovector combination is suppressed by a factor of ∼100. Because NSIs also modify NC cross sections in a flavor-dependent way, NC events become sensitive to oscillations: the far-to-near detector ratio acquires a dependence on the beam’s flavor composition that probes both isoscalar and isovector couplings with comparable weight. Using existing NOvA data and DUNE projections, we derive the first bounded constraints on isovector NSIs from a long-baseline experiment and show that combining charged-current and NC measurements resolves the individual qu</description>
-      <source url="https://doi.org/10.1103/j57s-pp4y">Physical Review Letters</source>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/j57s-pp4y</guid>
-    </item><item>
-      <title>Inclusive P-Wave Quarkonium Decay Widths from Lattice QCD and Potential Nonrelativistic QCD</title>
-      <link>https://doi.org/10.1103/y942-mxtx</link>
-      <description>Inclusive hadronic decay widths remain a long-standing challenge for first-principles QCD. We present a framework combining lattice QCD with strongly coupled potential nonrelativistic QCD to compute inclusive P-wave heavy quarkonium decays to light hadrons. At leading order in the velocity expansion, all nonperturbative effects, apart from the square of the derivative of the wave function at the origin, are encoded in a single universal moment of the two-point chromoelectric correlator, which we determine for the first time from a quenched lattice QCD calculation matched to MS¯ via the gradient flow. Combined with perturbative short-distance coefficients and the square of the derivative of the wave function at the origin, our result reproduces the observed χcJ(1P) widths and, at the same time, provides predictions for the unmeasured χbJ(nP) widths. The framework extends naturally to inclusive decays and production of ordinary and exotic hadrons.</description>
-      <source url="https://doi.org/10.1103/y942-mxtx">Physical Review Letters</source>
+      <title>Off-shell Higgs boson measurements: Yukawa couplings, self-coupling, compositeness, and width</title>
+      <link>https://doi.org/10.1103/bpgj-ddf9</link>
+      <description>Measurements of Higgs boson production in the off-shell region are presented, using the four-lepton decay channel. Data from proton-proton collisions at the CERN LHC, collected by the CMS experiment and corresponding to an integrated luminosity of 138 fb−1 at a center-of-mass energy of 13 TeV, are utilized. The first direct test of composite Higgs boson models is performed, with a lower limit on the compositeness scale ΛH set at 870 GeV at the 95% confidence level. Tests of gluon-fusion production within the standard model effective field theory framework are performed. The first constraint on the Higgs boson self-coupling in the off-shell region is obtained. By combining on-and off-shell measurements, the analysis sets the tightest constraints to date on light-quark Yukawa couplings, while relaxing assumptions such as the bound on the Higgs boson coupling to vector bosons, thereby providing more model-independent results. Constraints on the Higgs boson width are provided while account</description>
+      <source url="https://doi.org/10.1103/bpgj-ddf9">Physical Review D</source>
       <author>et al.</author>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/y942-mxtx</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/bpgj-ddf9</guid>
+    </item><item>
+      <title>A search for the dark photon in the OKA experiment</title>
+      <link>https://doi.org/10.1140/epjc/s10052-026-16554-7</link>
+      <description>A search for the massless dark photon in the decay K^+→ π ^+π ^0 overline γ is performed with the OKA detector exposed to a 17.7 GeV/c RF-separated secondary beam of the [U-70] Proton Synchrotron. A high-statistics data sample of the K^+ decays is used for a missing mass search of the stable massless invisible dark photon ( overlineγ ) in the final state. In the absence of a signal, the upper limit on the branching ratio of the decay Br&lt;2.5× 10^-6 is obtained at the 90% confidence level based on a realistic matrix element of the process. Currently, it is the best upper limit on this hypothetical decay channel.</description>
+      <source url="https://doi.org/10.1140/epjc/s10052-026-16554-7">European Physical Journal C</source>
+      <author>et al.</author>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-16554-7</guid>
+    </item><item>
+      <title>Hadron spectra and thermodynamics for all quark flavors from a universal Hagedorn temperature</title>
+      <link>https://doi.org/10.1103/tbhf-z4jf</link>
+      <description>Hadron spectroscopy and finite-temperature lattice simulations of quantum chromodynamics (QCD) probe the density of hadronic states. We show that the lattice-QCD thermodynamics of charmed hadrons and the cumulative meson and baryon spectra from the light sector through bottom are described by a four-dimensional string density of states with the Hagedorn temperature TH≃300 MeV fixed independently from light-hadron thermodynamics and consistent with the QCD string tension. This simultaneous agreement across quark flavors, together with the corresponding glueball results, provides evidence for a universal string-based density of states in the confined phase of QCD.</description>
+      <source url="https://doi.org/10.1103/tbhf-z4jf">Physical Review D</source>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/tbhf-z4jf</guid>
+    </item><item>
+      <title>Dark energy and neutrino flavor from the weak axion</title>
+      <link>https://doi.org/10.1103/hrhd-4fx4</link>
+      <description>Dynamical dark energy offers an alternative to a cosmological constant with distinct observational signatures. However, the small energy density scale, Hubble-sized mass, and Planckian excursions make simple models fine-tuned and unnatural. In this work, we show that a weak version of the axion, identified with the phase field of the anomalous U(1)B+L of the Standard Model, can generate the scale hierarchies expected for dark energy. The axion potential is controlled by sources of explicit baryon and lepton number violation and is radiatively stable. We show that the leading contribution comes from two inequivalent Weinberg operators, one B+L-conserving and one B+L-violating, which generate the axion potential. We propose a flavor selection rule in the lepton sector that simultaneously removes the quadratic divergence and dominant temperature-dependent contributions to the effective potential. The resulting potential first appears at quartic order in the axion-dependent neutrino masses</description>
+      <source url="https://doi.org/10.1103/hrhd-4fx4">Physical Review D</source>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/hrhd-4fx4</guid>
+    </item><item>
+      <title>Dark energy and neutrino flavor from the weak axion</title>
+      <link>https://doi.org/10.1103/hrhd-4fx4</link>
+      <description>Dynamical dark energy offers an alternative to a cosmological constant with distinct observational signatures. However, the small energy density scale, Hubble-sized mass, and Planckian excursions make simple models fine-tuned and unnatural. In this work, we show that a weak version of the axion, identified with the phase field of the anomalous U(1)B+L of the Standard Model, can generate the scale hierarchies expected for dark energy. The axion potential is controlled by sources of explicit baryon and lepton number violation and is radiatively stable. We show that the leading contribution comes from two inequivalent Weinberg operators, one B+L-conserving and one B+L-violating, which generate the axion potential. We propose a flavor selection rule in the lepton sector that simultaneously removes the quadratic divergence and dominant temperature-dependent contributions to the effective potential. The resulting potential first appears at quartic order in the axion-dependent neutrino masses</description>
+      <source url="https://doi.org/10.1103/hrhd-4fx4">Physical Review D</source>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/hrhd-4fx4</guid>
     </item><item>
       <title>The CROSS experiment: detector construction, background projection, and sensitivity to ^100 Mo 0ν 2β decay</title>
       <link>https://doi.org/10.1140/epjc/s10052-026-16605-z</link>
@@ -30,6 +52,36 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-16605-z</guid>
     </item><item>
+      <title>Complementarity between Neutrino Neutral-Current and Charged-Current Events in the Search for New Physics</title>
+      <link>https://doi.org/10.1103/j57s-pp4y</link>
+      <description>At long-baseline neutrino experiments, neutral-current (NC) events accumulate in large numbers but are seldom exploited for new physics searches. We demonstrate their potential using nonstandard neutrino interactions (NSIs) with quarks as a case study. Charged-current analyses constrain NSIs through matter effects on neutrino propagation, which probe almost exclusively the isoscalar combination of up-and down-quark couplings; the orthogonal isovector combination is suppressed by a factor of ∼100. Because NSIs also modify NC cross sections in a flavor-dependent way, NC events become sensitive to oscillations: the far-to-near detector ratio acquires a dependence on the beam’s flavor composition that probes both isoscalar and isovector couplings with comparable weight. Using existing NOvA data and DUNE projections, we derive the first bounded constraints on isovector NSIs from a long-baseline experiment and show that combining charged-current and NC measurements resolves the individual qu</description>
+      <source url="https://doi.org/10.1103/j57s-pp4y">Physical Review Letters</source>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/j57s-pp4y</guid>
+    </item><item>
+      <title>The CROSS experiment: detector construction, background projection, and sensitivity to ^100 Mo 0ν 2β decay</title>
+      <link>https://doi.org/10.1140/epjc/s10052-026-16605-z</link>
+      <description>The CROSS experiment to search for neutrinoless double-beta ( 0ν 2β ) decay in ^100 Mo with the help of an array of scintillating cryogenic calorimeters, containing 4.9 kg of ^100 Mo, has been ongoing in a low-background setup at the Canfranc underground laboratory (Spain) since mid-November 2025. In this paper, we present the construction of the CROSS detector and the description of Geant4-based Monte Carlo simulations of expected background in the region of interest. The simulations predict the background index in a 100-keV-wide interval centered at the Q-value of ^100 Mo (3034 keV) on the level of 3.2(5) × 10 ^-3 cnts/keV/kg/year. Taking into account an 18% deadtime induced by the muon veto cut and a typical 90% duty cycle of the facility, such background level would allow to reach the world-leading sensitivity to ^100 Mo 0ν 2β decay (lim T₁/2 sim 4 × 10^24 years) in 1 year of data taking. Considering conservatively a factor 3 (15) worse background index due to the difficulty of acc</description>
+      <source url="https://doi.org/10.1140/epjc/s10052-026-16605-z">European Physical Journal C</source>
+      <author>et al.</author>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-16605-z</guid>
+    </item><item>
+      <title>Inclusive P-Wave Quarkonium Decay Widths from Lattice QCD and Potential Nonrelativistic QCD</title>
+      <link>https://doi.org/10.1103/y942-mxtx</link>
+      <description>Inclusive hadronic decay widths remain a long-standing challenge for first-principles QCD. We present a framework combining lattice QCD with strongly coupled potential nonrelativistic QCD to compute inclusive P-wave heavy quarkonium decays to light hadrons. At leading order in the velocity expansion, all nonperturbative effects, apart from the square of the derivative of the wave function at the origin, are encoded in a single universal moment of the two-point chromoelectric correlator, which we determine for the first time from a quenched lattice QCD calculation matched to MS¯ via the gradient flow. Combined with perturbative short-distance coefficients and the square of the derivative of the wave function at the origin, our result reproduces the observed χcJ(1P) widths and, at the same time, provides predictions for the unmeasured χbJ(nP) widths. The framework extends naturally to inclusive decays and production of ordinary and exotic hadrons.</description>
+      <source url="https://doi.org/10.1103/y942-mxtx">Physical Review Letters</source>
+      <author>et al.</author>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/y942-mxtx</guid>
+    </item><item>
+      <title>Complementarity between Neutrino Neutral-Current and Charged-Current Events in the Search for New Physics</title>
+      <link>https://doi.org/10.1103/j57s-pp4y</link>
+      <description>At long-baseline neutrino experiments, neutral-current (NC) events accumulate in large numbers but are seldom exploited for new physics searches. We demonstrate their potential using nonstandard neutrino interactions (NSIs) with quarks as a case study. Charged-current analyses constrain NSIs through matter effects on neutrino propagation, which probe almost exclusively the isoscalar combination of up-and down-quark couplings; the orthogonal isovector combination is suppressed by a factor of ∼100. Because NSIs also modify NC cross sections in a flavor-dependent way, NC events become sensitive to oscillations: the far-to-near detector ratio acquires a dependence on the beam’s flavor composition that probes both isoscalar and isovector couplings with comparable weight. Using existing NOvA data and DUNE projections, we derive the first bounded constraints on isovector NSIs from a long-baseline experiment and show that combining charged-current and NC measurements resolves the individual qu</description>
+      <source url="https://doi.org/10.1103/j57s-pp4y">Physical Review Letters</source>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/j57s-pp4y</guid>
+    </item><item>
       <title>Search for H→cc¯ and Measurement of H→bb¯ in Vector-Boson Fusion Production with the ATLAS Detector</title>
       <link>https://doi.org/10.1103/6jm3-jyrl</link>
       <description>The first search for standard model (SM) Higgs bosons decaying into a charm quark-antiquark pair (H→cc¯) via vector-boson fusion (VBF) production at the Large Hadron Collider is presented. The datasets used correspond to integrated luminosities of 37.5 and 51.5 fb−1 and were collected by the ATLAS detector from proton-proton collisions at s=13 and 13.6 TeV, respectively. The observed (expected) upper limit on the H→cc¯ production cross section times branching ratio is 41 (28) times the SM prediction at 95% confidence level (CL). Combining this search with a previous H→cc¯ search in associated production with a W or Z boson yields an observed (expected) limit on the Higgs-charm Yukawa coupling modifier of |κc|4.7(3.9). Higgs boson decay into a bottom quark-antiquark pair (H→bb¯) is measured simultaneously using the 51.5 fb−1 dataset at s=13.6 TeV, with an observed signal strength of 0.97−0.50+0.57 relative to the SM expectation. When combined with previous H→bb¯ results at 13 TeV, the o</description>
@@ -37,20 +89,6 @@
       <author>et al.</author>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/6jm3-jyrl</guid>
-    </item><item>
-      <title>Extra-dimensional origins of chemical potentials at the cosmological collider</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)062</link>
-      <description>We study the realization of the chemical potential mechanism in cosmological collider physics in a robust class of inflationary models arising from multiple higher-dimensional gauge fields. The rolling inflaton background corresponds to an electric field in the extra dimension in which charged particles are produced analogously to the Schwinger mechanism, while neutral particles can be produced through non-minimal interactions. We show that particles heavier than the inflationary Hubble scale can be created without Boltzmann suppression in both cases. In particular, charged Kaluza-Klein excitations can be created through minimal gauge interactions. We construct realistic models along these lines consistent with both theoretical and experimental constraints.</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)062">Journal of High Energy Physics</source>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)062</guid>
-    </item><item>
-      <title>Love at first loop: quantum deformability of near-extremal black holes</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)076</link>
-      <description>The static Love numbers of black holes vanish in classical, four-dimensional, asymptotically flat General Relativity. We study how this changes for the response of near-extremal Reissner-Nordström black holes to a minimally coupled massless scalar, at energies where the Schwarzian mode of the near-horizon throat fluctuates strongly. The black hole then responds as a quantum system with a spectrum of states. Its static response is a polarizability, given by virtual transitions between them. For ℓ = 0 the static Love number vanishes, by the shift symmetry of the scalar, but for multipoles ℓ ≥ 1 the static Love numbers are nonzero: the finite rotational energy of the spin-ℓ intermediate states spoils the cancellation responsible for the classical result. Since the throat no longer has a classical geometry from which to read off a tidal response, we define it through the retarded Green’s function, and compute its full frequency dependence at leading order in r ω. Its conservative part requ</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)076">Journal of High Energy Physics</source>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)076</guid>
     </item><item>
       <title>Detection of scintillation light in noble gases with wavelength-shifting optical fibers</title>
       <link>https://doi.org/10.1140/epjc/s10052-026-16638-4</link>
@@ -92,29 +130,12 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-16213-x</guid>
     </item><item>
-      <title>Performance and efficiency of a transformer-based quark/gluon jet tagger in the ATLAS experiment</title>
-      <link>https://doi.org/10.1140/epjc/s10052-026-15797-8</link>
-      <description>A deep-learning approach based on the transformer architecture is developed to distinguish between jets originating from quarks and gluons. The algorithm operates on jets with transverse momentum p_text T &gt; 20 GeV and pseudorapidity |eta | &lt; 4.5 and takes as input several properties derived from the jet constituents, using information from the ATLAS detector’s tracker and calorimeter. The algorithm’s performance is evaluated by analyzing dijet data events from proton–proton collisions at sqrts = 13 and 13.6 TeV during Run 2 and Run 3 of the Large Hadron Collider. Two methods are used to obtain distributions from quark-or gluon-initiated jets in data: a matrix method fully based on Monte Carlo simulation and a new approach named ‘jet topics’ which has less dependence on the modelling of the physics process under study. The quark and gluon identification efficiencies measured in data for the 50% quark-identification-efficiency working point vary from the simulated ones for quark-initiate</description>
-      <source url="https://doi.org/10.1140/epjc/s10052-026-15797-8">European Physical Journal C</source>
-      <author>et al.</author>
+      <title>Cluster Algebras, Cube Roots, and Energy Correlators in N=4 Super Yang-Mills Theory</title>
+      <link>https://doi.org/10.1103/clwl-p79q</link>
+      <description>We provide a cluster algebraic construction of the cube root factors in the symbol letters that appear at leading order in the near-collinear expansion of the four-point energy correlator in N=4 SYM theory.</description>
+      <source url="https://doi.org/10.1103/clwl-p79q">Physical Review Letters</source>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-15797-8</guid>
-    </item><item>
-      <title>Measurement of the Ωb− baryon lifetime</title>
-      <link>https://doi.org/10.1103/93lm-npwl</link>
-      <description>The lifetime ratio rτ≡τΩb−/τΞb− between the Ωb− and Ξb− baryons is measured using a sample of pp collision data corresponding to an integrated luminosity of 6 fb−1 and collected by the LHCb experiment during LHC Run 2 (2015–2018). The ratio rτ is measured in two sets of decay modes, (Ωb−,Ξb−)→(Ωc0π−,Ξc0π−) and (Ωb−,Ξb−)→(J/ψΩ−,J/ψΞ−), with (Ωc0,Ξc0)→pK−K−π+, (Ω−,Ξ−)→(ΛK−,Λπ−), Λ→pπ− and J/ψ→μ+μ−. The measured rτ values are averaged and combined with Run 1 (2011–2012) measurements in the same decay modes to obtain rτ=1.095±0.055±0.009. Multiplying by the known Ξb− lifetime results in the Ωb− lifetime τΩb−=1.729±0.089±0.019 ps, where the uncertainties are statistical and systematic. This measurement improves on the precision of the Ωb− lifetime by about a factor of 2 over the previous world average. The value of rτ is in agreement with the most recent theoretical predictions from the heavy quark expansion framework.</description>
-      <source url="https://doi.org/10.1103/93lm-npwl">Physical Review D</source>
-      <author>et al.</author>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/93lm-npwl</guid>
-    </item><item>
-      <title>First Measurement of Energy-Energy Correlators in D0-Tagged Jets From Proton-Proton Collisions at s=13 TeV</title>
-      <link>https://doi.org/10.1103/y4fg-ltwl</link>
-      <description>In this Letter, we present the first measurement of energy-energy correlators (EECs) in D0-tagged jets from proton-proton collisions at s=13 TeV. EECs probe the structure of QCD radiation, providing a unique test of mass-dependent effects in parton showers involving a charm quark and offering a distinct view into nonperturbative phenomena, including the hadronization process. The EEC is measured for D0-tagged jets and flavor-untagged (inclusive) jets with transverse momenta of 10pT30 GeV/c, where charm-quark mass effects are significant. We observe a significant suppression of the EEC amplitude in charm jets compared to inclusive ones, consistent with the expected suppression of radiation from massive quarks—a fundamental prediction of QCD. Despite the significant amplitude difference, the observed peak positions of the charm and inclusive-jet EECs are similar, indicating a complex interplay between Casimir factor (differentiating quark and gluon jets), and quark-mass (dead-cone) effec</description>
-      <source url="https://doi.org/10.1103/y4fg-ltwl">Physical Review Letters</source>
-      <author>et al.</author>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/y4fg-ltwl</guid>
+      <guid isPermaLink="false">https://doi.org/10.1103/clwl-p79q</guid>
     </item><item>
       <title>Cluster Algebras, Cube Roots, and Energy Correlators in N=4 Super Yang-Mills Theory</title>
       <link>https://doi.org/10.1103/clwl-p79q</link>
@@ -136,27 +157,6 @@
       <source url="https://doi.org/10.1007/JHEP12(2026)078">Journal of High Energy Physics</source>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)078</guid>
-    </item><item>
-      <title>Impact of parity-violating deep-inelastic scattering on the weak mixing angle and high-x parton distributions</title>
-      <link>https://doi.org/10.1103/12x5-nwrh</link>
-      <description>We discuss the impact of neutral current parity-violating deep-inelastic scattering (PVDIS) of electrons from protons and deuterons on the determination of the weak mixing angle, sin2θW, and parton distribution functions (PDFs) at large parton momentum fractions x. Using the JAM global QCD analysis framework, we study the effect of incorporating pseudodata simulated for 11 and 22 GeV Jefferson Lab kinematics, accounting for radiative corrections in a factorized QED+QCD approach and uncertainties from higher twist corrections in γZ exchange. We find that including future PVDIS pseudodata could yield important constraints on the value of sin2θW at low Q2 and on the high-x behavior of the strange quark and d/u PDF ratio. The strong correlation between sin2θW and the x dependence of the PDFs demonstrates the necessity for simultaneous analysis of QCD and electroweak quantities to ensure an unbiased determination of the weak mixing angle from PVDIS data.</description>
-      <source url="https://doi.org/10.1103/12x5-nwrh">Physical Review D</source>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/12x5-nwrh</guid>
-    </item><item>
-      <title>Nonstabilizerness and universality in topological quantum field theory</title>
-      <link>https://doi.org/10.1103/7kzl-hy6w</link>
-      <description>Non-Clifford gates, used to generate nonstabilizer resources, are essential for universal quantum computation. Topological quantum field theories provide a natural setting for the stabilizer formalism, yet the nonstabilizer content of gates prepared by path integration in these theories has not been systematically characterized. We show how specific non-Clifford gates are realized by such path integrals, with their nonstabilizer generating properties determined by the algebraic data of the underlying theory. In Chern-Simons theory, we construct the ising interaction gate from a generator prepared by path integration over simple three-boundary manifolds, and show that it produces nonlocal nonstabilizerness away from discrete Clifford points. The toffoli gate is obstructed in SU(2)1 by the Z2 fusion structure, while SU(2)3 is the minimal level combining the branching fusion required for conditional logic with a mapping class group representation dense in the projective unitary group of t</description>
-      <source url="https://doi.org/10.1103/7kzl-hy6w">Physical Review D</source>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/7kzl-hy6w</guid>
-    </item><item>
-      <title>Crossover or first-order? Regularization effects in a contact interaction treatment * Supported by the Natural Science Foundation of Jiangsu Province (BK20220122); the National Natural Science Foundation of China (12233002), and the Program of China Scholarship Council (202606190076)</title>
-      <link>https://doi.org/10.1088/1674-1137/aea287</link>
-      <description>The equation of state of hot and dense, strongly interacting quark matter plays a fundamental role in many areas. However, owing to the nonperturbative nature of strong interactions, a reliable treatment remains under debate. We use a symmetry-preserving treatment of a vector otimes vector contact interaction to study related issues at nonzero temperature or quark chemical potential, and we carefully compare a three-momentum cutoff with a proper-time regularization scheme. The numerical results show that the character of the phase transition in the present model depends sensitively on the regularization scheme and parameter choices.</description>
-      <source url="https://doi.org/10.1088/1674-1137/aea287">Chinese Physics C</source>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1088/1674-1137/aea287</guid>
     </item>
   </channel>
 </rss>
