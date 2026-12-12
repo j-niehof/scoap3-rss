@@ -5,8 +5,58 @@
     <link>https://repo.scoap3.org/</link>
     <description>20 most recent open-access high-energy physics articles from SCOAP3 with CERN or United States affiliations.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 02:59:24 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 02:59:35 +0000</lastBuildDate>
     <item>
+      <title>Primordial black holes and gravitational waves as multimessenger signals of first-order phase transitions</title>
+      <link>https://doi.org/10.1103/gvqt-96ks</link>
+      <description>The collapse of false-vacuum domains during first-order phase transitions in the early Universe may lead to primordial black hole (PBH) formation whose signatures form a multimessenger complement to gravitational wave (GW) production. We focus on PBH formation through the gravitational collapse of false-vacuum domains, described using a junction condition formalism. This formalism develops the Schwarzschild collapse criterion dynamically, avoiding the usage of critical overdensity thresholds in a postinflationary universe, and is driven solely by the vacuum energy enclosed within shrinking false-vacuum domains without the assistance of particle or domain wall interactions in the false vacuum. We study the parameter space of phase transitions and identify regions producing observable GWs, observable PBHs, or both simultaneously. We investigate this phenomenology in polynomial and classically conformal scalar field potentials as model benchmarks. We find that the scalar fields with vacuu</description>
+      <source url="https://doi.org/10.1103/gvqt-96ks">Physical Review D</source>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/gvqt-96ks</guid>
+    </item><item>
+      <title>Dijet invariant mass of charged-particle jets in pp and p–Pb collisions at mathbf sqrts_textrmNN=5.02 TeV</title>
+      <link>https://doi.org/10.1140/epjc/s10052-026-16419-z</link>
+      <description>The ALICE collaboration presents the first measurement of the dijet invariant mass spectra of charged-particle jets in pp and p–Pb collisions at sqrts_textrmNN=5.02 TeV. Charged particles in the mid-pseudorapidity region, | eta | 20 GeV/c and to be contained within | eta _textrmjet| &lt;0.5 . The dijet invariant mass spectrum and the nuclear modification factor R_textrmpA are presented in the low-mass region of 75–150 GeV/ c^2 . The nuclear modification factor for charged-particle dijet invariant mass is consistent with unity. This is in line with previous small-system jet studies. Comparisons with Monte Carlo simulations suggest that the low-mass region is sensitive to anti-shadowing effects on parton densities in the nucleus, however, the expected signal is subtle and below the present experimental sensitivity.</description>
+      <source url="https://doi.org/10.1140/epjc/s10052-026-16419-z">European Physical Journal C</source>
+      <author>et al.</author>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-16419-z</guid>
+    </item><item>
+      <title>Third-Order Mixed Electroweak-QCD Corrections to the W-Boson Mass Prediction from the Muon Lifetime</title>
+      <link>https://doi.org/10.1103/crzt-ss4w</link>
+      <description>We present the calculation of the so far missing O(α2αs) corrections to the quantity Δr, which relates the Fermi constant to the W-boson mass and enables precision predictions of the latter. While the O(α2αs) corrections from diagrams with two closed fermion loops are already known, we here focus on the subset with one closed fermion loop, which is a substantially more complex problem. The calculation has been carried out through a combination of analytical and numerical techniques for the three-loop integrals and the on-shell renormalization. The impact of the new corrections is numerically significant, raising the standard model prediction for the W-boson mass by more than 3 MeV.</description>
+      <source url="https://doi.org/10.1103/crzt-ss4w">Physical Review Letters</source>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/crzt-ss4w</guid>
+    </item><item>
+      <title>Axions create singularities on extremal horizons</title>
+      <link>https://doi.org/10.1103/9zsr-h4yl</link>
+      <description>We show that axions cause extremal black holes to have singular horizons. This is true for almost all values of the axion mass and coupling provided the black hole is rotating and has some arbitrarily small nonzero charge. When the axion mass becomes large, these singularities are related to the recently discovered singularities induced by higher-derivative corrections to the Einstein-Maxwell equations. Away from extremality, this effect produces anomalously large tidal forces in the vicinity of near-extremal horizons, causing breakdown of the effective theory.</description>
+      <source url="https://doi.org/10.1103/9zsr-h4yl">Physical Review D</source>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/9zsr-h4yl</guid>
+    </item><item>
+      <title>Cosmic neutrino background is within reach of future neutrino telescopes</title>
+      <link>https://doi.org/10.1103/smzy-dwp5</link>
+      <description>The cosmic neutrino background (CνB) can be boosted to high energies due to scatterings with energetic cosmic rays (CRs) across cosmological scales. Previous calculations focused on neutral current incoherent and coherent elastic scatterings of cosmic-ray protons off relic neutrinos. However, charged current interactions and deep inelastic scatterings are also expected to occur, which enhance the boosted relic neutrino fluxes on Earth. Here, we compute the total diffuse boosted cosmic neutrino background (DBCνB) arising from CRs at all redshifts in the Universe, accounting for neutral-and charged-current quasielastic scatterings and neutral-current deep inelastic scatterings. We find that a joint likelihood analysis of current neutrino telescopes already places an upper limit on the cosmic neutrino background overdensity on cosmological scales of O(102–103), for a lightest neutrino mass of mν≳0.1 eV. We further show that a joint analysis of the proposed ultra-high-energy neutrino teles</description>
+      <source url="https://doi.org/10.1103/smzy-dwp5">Physical Review D</source>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/smzy-dwp5</guid>
+    </item><item>
+      <title>Axions create singularities on extremal horizons</title>
+      <link>https://doi.org/10.1103/9zsr-h4yl</link>
+      <description>We show that axions cause extremal black holes to have singular horizons. This is true for almost all values of the axion mass and coupling provided the black hole is rotating and has some arbitrarily small nonzero charge. When the axion mass becomes large, these singularities are related to the recently discovered singularities induced by higher-derivative corrections to the Einstein-Maxwell equations. Away from extremality, this effect produces anomalously large tidal forces in the vicinity of near-extremal horizons, causing breakdown of the effective theory.</description>
+      <source url="https://doi.org/10.1103/9zsr-h4yl">Physical Review D</source>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/9zsr-h4yl</guid>
+    </item><item>
+      <title>Cosmic neutrino background is within reach of future neutrino telescopes</title>
+      <link>https://doi.org/10.1103/smzy-dwp5</link>
+      <description>The cosmic neutrino background (CνB) can be boosted to high energies due to scatterings with energetic cosmic rays (CRs) across cosmological scales. Previous calculations focused on neutral current incoherent and coherent elastic scatterings of cosmic-ray protons off relic neutrinos. However, charged current interactions and deep inelastic scatterings are also expected to occur, which enhance the boosted relic neutrino fluxes on Earth. Here, we compute the total diffuse boosted cosmic neutrino background (DBCνB) arising from CRs at all redshifts in the Universe, accounting for neutral-and charged-current quasielastic scatterings and neutral-current deep inelastic scatterings. We find that a joint likelihood analysis of current neutrino telescopes already places an upper limit on the cosmic neutrino background overdensity on cosmological scales of O(102–103), for a lightest neutrino mass of mν≳0.1 eV. We further show that a joint analysis of the proposed ultra-high-energy neutrino teles</description>
+      <source url="https://doi.org/10.1103/smzy-dwp5">Physical Review D</source>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/smzy-dwp5</guid>
+    </item><item>
       <title>Measurement of the CKM angle γ in B±→D(→KS0h′+h′−)h± decays with a novel approach</title>
       <link>https://doi.org/10.1103/h3yk-g2sf</link>
       <description>A measurement of the Cabibbo-Kobayashi-Maskawa (CKM) angle γ and related strong-phase parameters is performed using a novel, model-independent approach in B±→D(→KS0h′+h′−)h± decays, where h(′)≡π, K. The analysis uses a joint data sample of electron-positron collisions collected by the BESIII experiment at the Beijing Electron-Positron Collider II during 2010–2011 and 2021–2022, corresponding to an integrated luminosity of 8 fb−1, and proton-proton collisions collected by the LHCb experiment at the Large Hadron Collider during 2011–2018, corresponding to an integrated luminosity of 9 fb−1. The two datasets are analyzed simultaneously by applying per-event weights based on the amplitude variation over the D-decay phase space to enhance the sensitivity to CP-violating observables. The CKM angle γ is determined to be γ=(71.3±5.0)°, which constitutes the most precise single measurement to date.</description>
@@ -14,6 +64,14 @@
       <author>et al.</author>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/h3yk-g2sf</guid>
+    </item><item>
+      <title>Precise Measurement of the CKM Angle γ with a Novel Approach</title>
+      <link>https://doi.org/10.1103/bb61-xw2f</link>
+      <description>A measurement of the Cabibbo-Kobayashi-Maskawa angle γ is performed by applying a novel, unbinned, model-independent approach to datasets of electron-positron collisions collected by the BESIII experiment and proton-proton collisions by the LHCb experiment, corresponding to integrated luminosities of 8 fb−1 and 9 fb−1, respectively. The CP-violating phase γ is determined from B±→D(→KS0h′+h′−)h± decays in LHCb data, where h(′) is either a pion or kaon, while the corresponding strong-phase parameters are measured using doubly tagged D→KS/L0h′+h′− decays in the quantum-correlated DD¯ system present in BESIII data. A joint fit to both datasets, which allows for a simultaneous determination of the associated CP-violating observables and strong-phase parameters, yields γ=(71.3±5.0)°. The result is the most precise to date and consistent with previous measurements and world averages.</description>
+      <source url="https://doi.org/10.1103/bb61-xw2f">Physical Review Letters</source>
+      <author>et al.</author>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/bb61-xw2f</guid>
     </item><item>
       <title>Measurement of Born cross sections for e+e−→pp¯ at s=3.510–4.946 GeV</title>
       <link>https://doi.org/10.1103/yqzw-8mgq</link>
@@ -38,19 +96,19 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/28jd-hyxw</guid>
     </item><item>
-      <title>Analytic decomposition of two-body electroweak processes with left-hand cuts</title>
-      <link>https://doi.org/10.1103/p6sm-g6z3</link>
-      <description>We derive an on-shell representation for electroweak 2+J→2 transition amplitudes involving two hadrons in both the initial and final state for systems where there are left-hand singularities generated by light-particle exchange, e.g. one-pion exchange. The derivation treats the insertion of the electroweak current perturbatively, keeping only the leading-order contribution in the external field, while the hadronic interactions are treated to all orders, including one-particle exchange effects. We find that, in such processes, the amplitude can have logarithmic singularities, as well as one-particle pole singularities, due to these exchanges. We isolate those contributions, as well as previously identified triangle singularities. The result is expressed in terms of the purely hadronic amplitude, exchange-current kernels, triangle functions, and a class of short-distance transition functions that are real and smooth below unaccounted-for thresholds. While we consider only transitions wit</description>
-      <source url="https://doi.org/10.1103/p6sm-g6z3">Physical Review D</source>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/p6sm-g6z3</guid>
-    </item><item>
       <title>Mass and force relations for extremal Einstein-two-Maxwell-dilaton black holes</title>
       <link>https://doi.org/10.1103/l9fk-n787</link>
       <description>We study static extremal black holes in Einstein gravity coupled to a dilaton and two Maxwell fields with independent dilaton couplings a and b. When b=−1/a in four dimensions, a time-symmetric initial-value construction allows us to determine the masses and interaction energies of multi-black-hole configurations. On this special locus, the long-range force between any two extremal black holes vanishes. For arbitrary a and b, a constant dilaton-shift symmetry, together with homogeneity and the extremality condition, yields a first-order ordinary differential equation that determines the extremal mass as a function of the two electric charges. This equation allows us to analyze the force between nonidentical extremal black holes without having to know the explicit black-hole geometry. In all analytically controlled regimes that we examine, the locus b=−1/a separates attractive behavior for b&gt;−1/a from repulsive behavior for b−1/a. We extend the analysis to arbitrary spacetime dimensions</description>
       <source url="https://doi.org/10.1103/l9fk-n787">Physical Review D</source>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/l9fk-n787</guid>
+    </item><item>
+      <title>Analytic decomposition of two-body electroweak processes with left-hand cuts</title>
+      <link>https://doi.org/10.1103/p6sm-g6z3</link>
+      <description>We derive an on-shell representation for electroweak 2+J→2 transition amplitudes involving two hadrons in both the initial and final state for systems where there are left-hand singularities generated by light-particle exchange, e.g. one-pion exchange. The derivation treats the insertion of the electroweak current perturbatively, keeping only the leading-order contribution in the external field, while the hadronic interactions are treated to all orders, including one-particle exchange effects. We find that, in such processes, the amplitude can have logarithmic singularities, as well as one-particle pole singularities, due to these exchanges. We isolate those contributions, as well as previously identified triangle singularities. The result is expressed in terms of the purely hadronic amplitude, exchange-current kernels, triangle functions, and a class of short-distance transition functions that are real and smooth below unaccounted-for thresholds. While we consider only transitions wit</description>
+      <source url="https://doi.org/10.1103/p6sm-g6z3">Physical Review D</source>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/p6sm-g6z3</guid>
     </item><item>
       <title>Shear viscosity of quark-gluon matter calculated with parton transport and comparisons with the Chapman-Enskog results</title>
       <link>https://doi.org/10.1103/tjby-v64v</link>
@@ -67,20 +125,13 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-16642-8</guid>
     </item><item>
-      <title>Precise Measurement of the CKM Angle γ with a Novel Approach</title>
-      <link>https://doi.org/10.1103/bb61-xw2f</link>
-      <description>A measurement of the Cabibbo-Kobayashi-Maskawa angle γ is performed by applying a novel, unbinned, model-independent approach to datasets of electron-positron collisions collected by the BESIII experiment and proton-proton collisions by the LHCb experiment, corresponding to integrated luminosities of 8 fb−1 and 9 fb−1, respectively. The CP-violating phase γ is determined from B±→D(→KS0h′+h′−)h± decays in LHCb data, where h(′) is either a pion or kaon, while the corresponding strong-phase parameters are measured using doubly tagged D→KS/L0h′+h′− decays in the quantum-correlated DD¯ system present in BESIII data. A joint fit to both datasets, which allows for a simultaneous determination of the associated CP-violating observables and strong-phase parameters, yields γ=(71.3±5.0)°. The result is the most precise to date and consistent with previous measurements and world averages.</description>
-      <source url="https://doi.org/10.1103/bb61-xw2f">Physical Review Letters</source>
+      <title>Off-shell Higgs boson measurements: Yukawa couplings, self-coupling, compositeness, and width</title>
+      <link>https://doi.org/10.1103/bpgj-ddf9</link>
+      <description>Measurements of Higgs boson production in the off-shell region are presented, using the four-lepton decay channel. Data from proton-proton collisions at the CERN LHC, collected by the CMS experiment and corresponding to an integrated luminosity of 138 fb−1 at a center-of-mass energy of 13 TeV, are utilized. The first direct test of composite Higgs boson models is performed, with a lower limit on the compositeness scale ΛH set at 870 GeV at the 95% confidence level. Tests of gluon-fusion production within the standard model effective field theory framework are performed. The first constraint on the Higgs boson self-coupling in the off-shell region is obtained. By combining on-and off-shell measurements, the analysis sets the tightest constraints to date on light-quark Yukawa couplings, while relaxing assumptions such as the bound on the Higgs boson coupling to vector bosons, thereby providing more model-independent results. Constraints on the Higgs boson width are provided while account</description>
+      <source url="https://doi.org/10.1103/bpgj-ddf9">Physical Review D</source>
       <author>et al.</author>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/bb61-xw2f</guid>
-    </item><item>
-      <title>Strongly-coupled black holes (are not) at weak coupling</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)081</link>
-      <description>We prove sharp bounds on the moduli space excursion that is possible outside the event horizon of a spherically symmetric charged black hole. In regions where the black hole charge Q(ϕ) is no less than its asymptotic value, we prove that the total moduli space excursion is less than fracπ 2sqrtk_N where k is the rationalized Newton constant. We also show that the moduli space excursion in a specified direction in which Q(ϕ) is non-decreasing satisfies the same bound. Applying our bound to electrically charged black holes, we rule out a potential loophole in a recent proof [ ] of the Weak Gravity Conjecture in perturbative bosonic string theory.</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)081">Journal of High Energy Physics</source>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)081</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/bpgj-ddf9</guid>
     </item><item>
       <title>A search for the dark photon in the OKA experiment</title>
       <link>https://doi.org/10.1140/epjc/s10052-026-16554-7</link>
@@ -104,58 +155,6 @@
       <source url="https://doi.org/10.1103/snzw-76xl">Physical Review D</source>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/snzw-76xl</guid>
-    </item><item>
-      <title>Hadron spectra and thermodynamics for all quark flavors from a universal Hagedorn temperature</title>
-      <link>https://doi.org/10.1103/tbhf-z4jf</link>
-      <description>Hadron spectroscopy and finite-temperature lattice simulations of quantum chromodynamics (QCD) probe the density of hadronic states. We show that the lattice-QCD thermodynamics of charmed hadrons and the cumulative meson and baryon spectra from the light sector through bottom are described by a four-dimensional string density of states with the Hagedorn temperature TH≃300 MeV fixed independently from light-hadron thermodynamics and consistent with the QCD string tension. This simultaneous agreement across quark flavors, together with the corresponding glueball results, provides evidence for a universal string-based density of states in the confined phase of QCD.</description>
-      <source url="https://doi.org/10.1103/tbhf-z4jf">Physical Review D</source>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/tbhf-z4jf</guid>
-    </item><item>
-      <title>Dark energy and neutrino flavor from the weak axion</title>
-      <link>https://doi.org/10.1103/hrhd-4fx4</link>
-      <description>Dynamical dark energy offers an alternative to a cosmological constant with distinct observational signatures. However, the small energy density scale, Hubble-sized mass, and Planckian excursions make simple models fine-tuned and unnatural. In this work, we show that a weak version of the axion, identified with the phase field of the anomalous U(1)B+L of the Standard Model, can generate the scale hierarchies expected for dark energy. The axion potential is controlled by sources of explicit baryon and lepton number violation and is radiatively stable. We show that the leading contribution comes from two inequivalent Weinberg operators, one B+L-conserving and one B+L-violating, which generate the axion potential. We propose a flavor selection rule in the lepton sector that simultaneously removes the quadratic divergence and dominant temperature-dependent contributions to the effective potential. The resulting potential first appears at quartic order in the axion-dependent neutrino masses</description>
-      <source url="https://doi.org/10.1103/hrhd-4fx4">Physical Review D</source>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/hrhd-4fx4</guid>
-    </item><item>
-      <title>The CROSS experiment: detector construction, background projection, and sensitivity to ^100 Mo 0ν 2β decay</title>
-      <link>https://doi.org/10.1140/epjc/s10052-026-16605-z</link>
-      <description>The CROSS experiment to search for neutrinoless double-beta ( 0ν 2β ) decay in ^100 Mo with the help of an array of scintillating cryogenic calorimeters, containing 4.9 kg of ^100 Mo, has been ongoing in a low-background setup at the Canfranc underground laboratory (Spain) since mid-November 2025. In this paper, we present the construction of the CROSS detector and the description of Geant4-based Monte Carlo simulations of expected background in the region of interest. The simulations predict the background index in a 100-keV-wide interval centered at the Q-value of ^100 Mo (3034 keV) on the level of 3.2(5) × 10 ^-3 cnts/keV/kg/year. Taking into account an 18% deadtime induced by the muon veto cut and a typical 90% duty cycle of the facility, such background level would allow to reach the world-leading sensitivity to ^100 Mo 0ν 2β decay (lim T₁/2 sim 4 × 10^24 years) in 1 year of data taking. Considering conservatively a factor 3 (15) worse background index due to the difficulty of acc</description>
-      <source url="https://doi.org/10.1140/epjc/s10052-026-16605-z">European Physical Journal C</source>
-      <author>et al.</author>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-16605-z</guid>
-    </item><item>
-      <title>Complementarity between Neutrino Neutral-Current and Charged-Current Events in the Search for New Physics</title>
-      <link>https://doi.org/10.1103/j57s-pp4y</link>
-      <description>At long-baseline neutrino experiments, neutral-current (NC) events accumulate in large numbers but are seldom exploited for new physics searches. We demonstrate their potential using nonstandard neutrino interactions (NSIs) with quarks as a case study. Charged-current analyses constrain NSIs through matter effects on neutrino propagation, which probe almost exclusively the isoscalar combination of up-and down-quark couplings; the orthogonal isovector combination is suppressed by a factor of ∼100. Because NSIs also modify NC cross sections in a flavor-dependent way, NC events become sensitive to oscillations: the far-to-near detector ratio acquires a dependence on the beam’s flavor composition that probes both isoscalar and isovector couplings with comparable weight. Using existing NOvA data and DUNE projections, we derive the first bounded constraints on isovector NSIs from a long-baseline experiment and show that combining charged-current and NC measurements resolves the individual qu</description>
-      <source url="https://doi.org/10.1103/j57s-pp4y">Physical Review Letters</source>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/j57s-pp4y</guid>
-    </item><item>
-      <title>The CROSS experiment: detector construction, background projection, and sensitivity to ^100 Mo 0ν 2β decay</title>
-      <link>https://doi.org/10.1140/epjc/s10052-026-16605-z</link>
-      <description>The CROSS experiment to search for neutrinoless double-beta ( 0ν 2β ) decay in ^100 Mo with the help of an array of scintillating cryogenic calorimeters, containing 4.9 kg of ^100 Mo, has been ongoing in a low-background setup at the Canfranc underground laboratory (Spain) since mid-November 2025. In this paper, we present the construction of the CROSS detector and the description of Geant4-based Monte Carlo simulations of expected background in the region of interest. The simulations predict the background index in a 100-keV-wide interval centered at the Q-value of ^100 Mo (3034 keV) on the level of 3.2(5) × 10 ^-3 cnts/keV/kg/year. Taking into account an 18% deadtime induced by the muon veto cut and a typical 90% duty cycle of the facility, such background level would allow to reach the world-leading sensitivity to ^100 Mo 0ν 2β decay (lim T₁/2 sim 4 × 10^24 years) in 1 year of data taking. Considering conservatively a factor 3 (15) worse background index due to the difficulty of acc</description>
-      <source url="https://doi.org/10.1140/epjc/s10052-026-16605-z">European Physical Journal C</source>
-      <author>et al.</author>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-16605-z</guid>
-    </item><item>
-      <title>Inclusive P-Wave Quarkonium Decay Widths from Lattice QCD and Potential Nonrelativistic QCD</title>
-      <link>https://doi.org/10.1103/y942-mxtx</link>
-      <description>Inclusive hadronic decay widths remain a long-standing challenge for first-principles QCD. We present a framework combining lattice QCD with strongly coupled potential nonrelativistic QCD to compute inclusive P-wave heavy quarkonium decays to light hadrons. At leading order in the velocity expansion, all nonperturbative effects, apart from the square of the derivative of the wave function at the origin, are encoded in a single universal moment of the two-point chromoelectric correlator, which we determine for the first time from a quenched lattice QCD calculation matched to MS¯ via the gradient flow. Combined with perturbative short-distance coefficients and the square of the derivative of the wave function at the origin, our result reproduces the observed χcJ(1P) widths and, at the same time, provides predictions for the unmeasured χbJ(nP) widths. The framework extends naturally to inclusive decays and production of ordinary and exotic hadrons.</description>
-      <source url="https://doi.org/10.1103/y942-mxtx">Physical Review Letters</source>
-      <author>et al.</author>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/y942-mxtx</guid>
-    </item><item>
-      <title>Complementarity between Neutrino Neutral-Current and Charged-Current Events in the Search for New Physics</title>
-      <link>https://doi.org/10.1103/j57s-pp4y</link>
-      <description>At long-baseline neutrino experiments, neutral-current (NC) events accumulate in large numbers but are seldom exploited for new physics searches. We demonstrate their potential using nonstandard neutrino interactions (NSIs) with quarks as a case study. Charged-current analyses constrain NSIs through matter effects on neutrino propagation, which probe almost exclusively the isoscalar combination of up-and down-quark couplings; the orthogonal isovector combination is suppressed by a factor of ∼100. Because NSIs also modify NC cross sections in a flavor-dependent way, NC events become sensitive to oscillations: the far-to-near detector ratio acquires a dependence on the beam’s flavor composition that probes both isoscalar and isovector couplings with comparable weight. Using existing NOvA data and DUNE projections, we derive the first bounded constraints on isovector NSIs from a long-baseline experiment and show that combining charged-current and NC measurements resolves the individual qu</description>
-      <source url="https://doi.org/10.1103/j57s-pp4y">Physical Review Letters</source>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/j57s-pp4y</guid>
     </item>
   </channel>
 </rss>
