@@ -5,7 +5,7 @@
     <link>https://repo.scoap3.org/</link>
     <description>20 most recent open-access high-energy physics articles from SCOAP3 with CERN or United States affiliations.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 02:59:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 01:44:44 +0000</lastBuildDate>
     <item>
       <title>Primordial black holes and gravitational waves as multimessenger signals of first-order phase transitions</title>
       <link>https://doi.org/10.1103/gvqt-96ks</link>
@@ -29,33 +29,26 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/crzt-ss4w</guid>
     </item><item>
-      <title>Axions create singularities on extremal horizons</title>
-      <link>https://doi.org/10.1103/9zsr-h4yl</link>
-      <description>We show that axions cause extremal black holes to have singular horizons. This is true for almost all values of the axion mass and coupling provided the black hole is rotating and has some arbitrarily small nonzero charge. When the axion mass becomes large, these singularities are related to the recently discovered singularities induced by higher-derivative corrections to the Einstein-Maxwell equations. Away from extremality, this effect produces anomalously large tidal forces in the vicinity of near-extremal horizons, causing breakdown of the effective theory.</description>
-      <source url="https://doi.org/10.1103/9zsr-h4yl">Physical Review D</source>
+      <title>How to tame your (black hole) saddles: lessons from the Lorentzian gravitational path integral</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)087</link>
+      <description>We resolve a puzzle associated with the spherically-symmetric sector of the AdS Einstein-Maxwell partition function with inverse temperature β. Since charge is quantized, the semiclassical limit of the partition function is expected to be given by a sum over complex black hole solutions obtained by shifting the associated chemical potential μ by frac2π ineβ in terms of the relevant charge quantum e. However, the sum over all such saddles turns out to diverge at any finite value of β. We therefore consider a definition of this partition function as an integral over a space of metrics that are real and of Lorentz-signature up to the presence of certain conical singularities. A Picard-Lefschetz analysis shows that only a finite subset of the above saddles contribute to our integral at finite β, and thus that the sum over such saddles converges. The low temperature limit is nonetheless associated with a convergent sum over all saddles that (as β → ∞) approach the usual large real Euclidean</description>
+      <source url="https://doi.org/10.1007/JHEP12(2026)087">Journal of High Energy Physics</source>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/9zsr-h4yl</guid>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)087</guid>
     </item><item>
-      <title>Cosmic neutrino background is within reach of future neutrino telescopes</title>
-      <link>https://doi.org/10.1103/smzy-dwp5</link>
-      <description>The cosmic neutrino background (CνB) can be boosted to high energies due to scatterings with energetic cosmic rays (CRs) across cosmological scales. Previous calculations focused on neutral current incoherent and coherent elastic scatterings of cosmic-ray protons off relic neutrinos. However, charged current interactions and deep inelastic scatterings are also expected to occur, which enhance the boosted relic neutrino fluxes on Earth. Here, we compute the total diffuse boosted cosmic neutrino background (DBCνB) arising from CRs at all redshifts in the Universe, accounting for neutral-and charged-current quasielastic scatterings and neutral-current deep inelastic scatterings. We find that a joint likelihood analysis of current neutrino telescopes already places an upper limit on the cosmic neutrino background overdensity on cosmological scales of O(102–103), for a lightest neutrino mass of mν≳0.1 eV. We further show that a joint analysis of the proposed ultra-high-energy neutrino teles</description>
-      <source url="https://doi.org/10.1103/smzy-dwp5">Physical Review D</source>
+      <title>Dirichlet walls and the end of time</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)088</link>
+      <description>We study evolution in Einstein-Hilbert gravity with Dirichlet boundary conditions imposed on a finite surface. We argue that there are open sets of initial data where such evolutions terminate at finite times due to singularities that reach the boundary. In any dimension, the simplest such examples occur in cosmologies. However, in 2+1 dimensions we also show that Dirichlet walls initially outside a BTZ black hole can fall through the horizon, and that this also leads to generic singularities. A similar construction in higher dimensions leads to trapped surfaces that reach the wall, though the end result of such evolutions is more difficult to study.</description>
+      <source url="https://doi.org/10.1007/JHEP12(2026)088">Journal of High Energy Physics</source>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/smzy-dwp5</guid>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)088</guid>
     </item><item>
-      <title>Axions create singularities on extremal horizons</title>
-      <link>https://doi.org/10.1103/9zsr-h4yl</link>
-      <description>We show that axions cause extremal black holes to have singular horizons. This is true for almost all values of the axion mass and coupling provided the black hole is rotating and has some arbitrarily small nonzero charge. When the axion mass becomes large, these singularities are related to the recently discovered singularities induced by higher-derivative corrections to the Einstein-Maxwell equations. Away from extremality, this effect produces anomalously large tidal forces in the vicinity of near-extremal horizons, causing breakdown of the effective theory.</description>
-      <source url="https://doi.org/10.1103/9zsr-h4yl">Physical Review D</source>
+      <title>Erratum: Fermionic electroweak two-loop corrections to Drell-Yan and related processes</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)086</link>
+      <description />
+      <source url="https://doi.org/10.1007/JHEP12(2026)086">Journal of High Energy Physics</source>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/9zsr-h4yl</guid>
-    </item><item>
-      <title>Cosmic neutrino background is within reach of future neutrino telescopes</title>
-      <link>https://doi.org/10.1103/smzy-dwp5</link>
-      <description>The cosmic neutrino background (CνB) can be boosted to high energies due to scatterings with energetic cosmic rays (CRs) across cosmological scales. Previous calculations focused on neutral current incoherent and coherent elastic scatterings of cosmic-ray protons off relic neutrinos. However, charged current interactions and deep inelastic scatterings are also expected to occur, which enhance the boosted relic neutrino fluxes on Earth. Here, we compute the total diffuse boosted cosmic neutrino background (DBCνB) arising from CRs at all redshifts in the Universe, accounting for neutral-and charged-current quasielastic scatterings and neutral-current deep inelastic scatterings. We find that a joint likelihood analysis of current neutrino telescopes already places an upper limit on the cosmic neutrino background overdensity on cosmological scales of O(102–103), for a lightest neutrino mass of mν≳0.1 eV. We further show that a joint analysis of the proposed ultra-high-energy neutrino teles</description>
-      <source url="https://doi.org/10.1103/smzy-dwp5">Physical Review D</source>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/smzy-dwp5</guid>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)086</guid>
     </item><item>
       <title>Measurement of the CKM angle γ in B±→D(→KS0h′+h′−)h± decays with a novel approach</title>
       <link>https://doi.org/10.1103/h3yk-g2sf</link>
@@ -64,14 +57,6 @@
       <author>et al.</author>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/h3yk-g2sf</guid>
-    </item><item>
-      <title>Precise Measurement of the CKM Angle γ with a Novel Approach</title>
-      <link>https://doi.org/10.1103/bb61-xw2f</link>
-      <description>A measurement of the Cabibbo-Kobayashi-Maskawa angle γ is performed by applying a novel, unbinned, model-independent approach to datasets of electron-positron collisions collected by the BESIII experiment and proton-proton collisions by the LHCb experiment, corresponding to integrated luminosities of 8 fb−1 and 9 fb−1, respectively. The CP-violating phase γ is determined from B±→D(→KS0h′+h′−)h± decays in LHCb data, where h(′) is either a pion or kaon, while the corresponding strong-phase parameters are measured using doubly tagged D→KS/L0h′+h′− decays in the quantum-correlated DD¯ system present in BESIII data. A joint fit to both datasets, which allows for a simultaneous determination of the associated CP-violating observables and strong-phase parameters, yields γ=(71.3±5.0)°. The result is the most precise to date and consistent with previous measurements and world averages.</description>
-      <source url="https://doi.org/10.1103/bb61-xw2f">Physical Review Letters</source>
-      <author>et al.</author>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/bb61-xw2f</guid>
     </item><item>
       <title>Measurement of Born cross sections for e+e−→pp¯ at s=3.510–4.946 GeV</title>
       <link>https://doi.org/10.1103/yqzw-8mgq</link>
@@ -125,6 +110,13 @@
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-16642-8</guid>
     </item><item>
+      <title>Strongly-coupled black holes (are not) at weak coupling</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)081</link>
+      <description>We prove sharp bounds on the moduli space excursion that is possible outside the event horizon of a spherically symmetric charged black hole. In regions where the black hole charge Q(ϕ) is no less than its asymptotic value, we prove that the total moduli space excursion is less than fracπ 2sqrtk_N where k is the rationalized Newton constant. We also show that the moduli space excursion in a specified direction in which Q(ϕ) is non-decreasing satisfies the same bound. Applying our bound to electrically charged black holes, we rule out a potential loophole in a recent proof [ ] of the Weak Gravity Conjecture in perturbative bosonic string theory.</description>
+      <source url="https://doi.org/10.1007/JHEP12(2026)081">Journal of High Energy Physics</source>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)081</guid>
+    </item><item>
       <title>Off-shell Higgs boson measurements: Yukawa couplings, self-coupling, compositeness, and width</title>
       <link>https://doi.org/10.1103/bpgj-ddf9</link>
       <description>Measurements of Higgs boson production in the off-shell region are presented, using the four-lepton decay channel. Data from proton-proton collisions at the CERN LHC, collected by the CMS experiment and corresponding to an integrated luminosity of 138 fb−1 at a center-of-mass energy of 13 TeV, are utilized. The first direct test of composite Higgs boson models is performed, with a lower limit on the compositeness scale ΛH set at 870 GeV at the 95% confidence level. Tests of gluon-fusion production within the standard model effective field theory framework are performed. The first constraint on the Higgs boson self-coupling in the off-shell region is obtained. By combining on-and off-shell measurements, the analysis sets the tightest constraints to date on light-quark Yukawa couplings, while relaxing assumptions such as the bound on the Higgs boson coupling to vector bosons, thereby providing more model-independent results. Constraints on the Higgs boson width are provided while account</description>
@@ -155,6 +147,13 @@
       <source url="https://doi.org/10.1103/snzw-76xl">Physical Review D</source>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/snzw-76xl</guid>
+    </item><item>
+      <title>Hadron spectra and thermodynamics for all quark flavors from a universal Hagedorn temperature</title>
+      <link>https://doi.org/10.1103/tbhf-z4jf</link>
+      <description>Hadron spectroscopy and finite-temperature lattice simulations of quantum chromodynamics (QCD) probe the density of hadronic states. We show that the lattice-QCD thermodynamics of charmed hadrons and the cumulative meson and baryon spectra from the light sector through bottom are described by a four-dimensional string density of states with the Hagedorn temperature TH≃300 MeV fixed independently from light-hadron thermodynamics and consistent with the QCD string tension. This simultaneous agreement across quark flavors, together with the corresponding glueball results, provides evidence for a universal string-based density of states in the confined phase of QCD.</description>
+      <source url="https://doi.org/10.1103/tbhf-z4jf">Physical Review D</source>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/tbhf-z4jf</guid>
     </item>
   </channel>
 </rss>
