@@ -5,7 +5,7 @@
     <link>https://repo.scoap3.org/</link>
     <description>20 most recent open-access high-energy physics articles from SCOAP3 with CERN or United States affiliations.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 01:44:44 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 01:30:47 +0000</lastBuildDate>
     <item>
       <title>Primordial black holes and gravitational waves as multimessenger signals of first-order phase transitions</title>
       <link>https://doi.org/10.1103/gvqt-96ks</link>
@@ -29,6 +29,20 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/crzt-ss4w</guid>
     </item><item>
+      <title>Axions create singularities on extremal horizons</title>
+      <link>https://doi.org/10.1103/9zsr-h4yl</link>
+      <description>We show that axions cause extremal black holes to have singular horizons. This is true for almost all values of the axion mass and coupling provided the black hole is rotating and has some arbitrarily small nonzero charge. When the axion mass becomes large, these singularities are related to the recently discovered singularities induced by higher-derivative corrections to the Einstein-Maxwell equations. Away from extremality, this effect produces anomalously large tidal forces in the vicinity of near-extremal horizons, causing breakdown of the effective theory.</description>
+      <source url="https://doi.org/10.1103/9zsr-h4yl">Physical Review D</source>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/9zsr-h4yl</guid>
+    </item><item>
+      <title>Cosmic neutrino background is within reach of future neutrino telescopes</title>
+      <link>https://doi.org/10.1103/smzy-dwp5</link>
+      <description>The cosmic neutrino background (CνB) can be boosted to high energies due to scatterings with energetic cosmic rays (CRs) across cosmological scales. Previous calculations focused on neutral current incoherent and coherent elastic scatterings of cosmic-ray protons off relic neutrinos. However, charged current interactions and deep inelastic scatterings are also expected to occur, which enhance the boosted relic neutrino fluxes on Earth. Here, we compute the total diffuse boosted cosmic neutrino background (DBCνB) arising from CRs at all redshifts in the Universe, accounting for neutral-and charged-current quasielastic scatterings and neutral-current deep inelastic scatterings. We find that a joint likelihood analysis of current neutrino telescopes already places an upper limit on the cosmic neutrino background overdensity on cosmological scales of O(102–103), for a lightest neutrino mass of mν≳0.1 eV. We further show that a joint analysis of the proposed ultra-high-energy neutrino teles</description>
+      <source url="https://doi.org/10.1103/smzy-dwp5">Physical Review D</source>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/smzy-dwp5</guid>
+    </item><item>
       <title>How to tame your (black hole) saddles: lessons from the Lorentzian gravitational path integral</title>
       <link>https://doi.org/10.1007/JHEP12(2026)087</link>
       <description>We resolve a puzzle associated with the spherically-symmetric sector of the AdS Einstein-Maxwell partition function with inverse temperature β. Since charge is quantized, the semiclassical limit of the partition function is expected to be given by a sum over complex black hole solutions obtained by shifting the associated chemical potential μ by frac2π ineβ in terms of the relevant charge quantum e. However, the sum over all such saddles turns out to diverge at any finite value of β. We therefore consider a definition of this partition function as an integral over a space of metrics that are real and of Lorentz-signature up to the presence of certain conical singularities. A Picard-Lefschetz analysis shows that only a finite subset of the above saddles contribute to our integral at finite β, and thus that the sum over such saddles converges. The low temperature limit is nonetheless associated with a convergent sum over all saddles that (as β → ∞) approach the usual large real Euclidean</description>
@@ -43,12 +57,12 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)088</guid>
     </item><item>
-      <title>Erratum: Fermionic electroweak two-loop corrections to Drell-Yan and related processes</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)086</link>
-      <description />
-      <source url="https://doi.org/10.1007/JHEP12(2026)086">Journal of High Energy Physics</source>
+      <title>Quantum vacuum inversion and multi-kink unbinding in the non-degenerate double sine-Gordon model</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)089</link>
+      <description>Quantum fluctuations can unbind a composite soliton while the correction to its mass stays small. We show this beyond perturbation theory for the multi-kinks of the non-degenerate double sine-Gordon model. At one loop the vacuum at the centre of the multi-kink becomes the true vacuum at a coupling of order the classical lifting of the vacua. Tensor-network calculations of the lattice theory show that this inversion survives beyond one loop and has a continuum limit, and that the Gaussian effective potential captures it. On finite chains the multi-kink unbinds when the tension of the string of central vacuum between its two halves falls through zero.</description>
+      <source url="https://doi.org/10.1007/JHEP12(2026)089">Journal of High Energy Physics</source>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)086</guid>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)089</guid>
     </item><item>
       <title>Measurement of the CKM angle γ in B±→D(→KS0h′+h′−)h± decays with a novel approach</title>
       <link>https://doi.org/10.1103/h3yk-g2sf</link>
@@ -132,21 +146,6 @@
       <author>et al.</author>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-16554-7</guid>
-    </item><item>
-      <title>Off-shell Higgs boson measurements: Yukawa couplings, self-coupling, compositeness, and width</title>
-      <link>https://doi.org/10.1103/bpgj-ddf9</link>
-      <description>Measurements of Higgs boson production in the off-shell region are presented, using the four-lepton decay channel. Data from proton-proton collisions at the CERN LHC, collected by the CMS experiment and corresponding to an integrated luminosity of 138 fb−1 at a center-of-mass energy of 13 TeV, are utilized. The first direct test of composite Higgs boson models is performed, with a lower limit on the compositeness scale ΛH set at 870 GeV at the 95% confidence level. Tests of gluon-fusion production within the standard model effective field theory framework are performed. The first constraint on the Higgs boson self-coupling in the off-shell region is obtained. By combining on-and off-shell measurements, the analysis sets the tightest constraints to date on light-quark Yukawa couplings, while relaxing assumptions such as the bound on the Higgs boson coupling to vector bosons, thereby providing more model-independent results. Constraints on the Higgs boson width are provided while account</description>
-      <source url="https://doi.org/10.1103/bpgj-ddf9">Physical Review D</source>
-      <author>et al.</author>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/bpgj-ddf9</guid>
-    </item><item>
-      <title>When CPT violation hides in plain sight: How CP measurements are compromised and how to fix them</title>
-      <link>https://doi.org/10.1103/snzw-76xl</link>
-      <description>The extraction of the leptonic charge-parity (CP)-violating phase δCP from long-baseline neutrino oscillation experiments rests on the assumption of charge-parity-time (CPT) conservation. We show that CPT violation, parametrized as an asymmetry δΔm312≡Δ¯m312−Δm312 between neutrino and antineutrino mass splittings, induces an effective, energy-dependent phase shift ϕeff(E) that is functionally degenerate with δCP in the appearance asymmetry ⟨ΔP⟩. This has a profound implication for long-baseline experiments, where the tension between T2K and NOνA CPT-conserving best-fit δCP values can be significantly alleviated by a CPT-violating truth; and a CPT-conserving fit can miss the true CP phase entirely for |δΔm312|≳0.3×10−3 eV2 for DUNE. We then demonstrate that atmospheric neutrino telescopes provide the natural tool to resolve this degeneracy; using existing data from IceCube-DeepCore (7.74 yr) and KM3NeT/ORCA-6 (433 kt−yr), we derive a world-leading constraint on CPT violation at |δΔm312|</description>
-      <source url="https://doi.org/10.1103/snzw-76xl">Physical Review D</source>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/snzw-76xl</guid>
     </item><item>
       <title>Hadron spectra and thermodynamics for all quark flavors from a universal Hagedorn temperature</title>
       <link>https://doi.org/10.1103/tbhf-z4jf</link>
