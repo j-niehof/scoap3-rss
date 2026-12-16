@@ -5,8 +5,22 @@
     <link>https://repo.scoap3.org/</link>
     <description>20 most recent open-access high-energy physics articles from SCOAP3 with CERN or United States affiliations.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 07:15:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:38:00 +0000</lastBuildDate>
     <item>
+      <title>Indices of M5 and M2 branes at finite N from equivariant volumes, and a new duality</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)139</link>
+      <description>We study supersymmetric indices of the 6d (2, 0) theory of N M5-branes on toric Sasaki-Einstein five-manifolds. Embedding the background into a local toric Calabi-Yau four-fold and equivariantly integrating the anomaly polynomial yields the N and N terms of a Cardy-limit formula in terms of equivariant characteristic classes. Separately, using equivariant constant maps in topological string theory and higher-derivative supergravity, we propose a perturbative large-N expression for the superconformal, twisted, and spindle indices of N M2-branes probing arbitrary toric Calabi-Yau four-folds. The M2-brane partition functions depend on the same combination of equivariant classes as the M5 result. Motivated by this match, we generalize the M2/M5 duality recently discussed in [JHEP (2026) 025] to an infinite class of M2-brane theories by exchanging the worldvolume and transverse geometries of the two brane systems.</description>
+      <source url="https://doi.org/10.1007/JHEP12(2026)139">Journal of High Energy Physics</source>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)139</guid>
+    </item><item>
+      <title>Global fixed point potentials in the Abelian Higgs model with N flavors</title>
+      <link>https://doi.org/10.1103/1m5s-hpnb</link>
+      <description>The existence of charged fixed points in the Abelian Higgs model with N flavors in d dimensions is studied using the functional renormalization group. We numerically solve the coupled fixed point equations for the scale dependent charge and the nonperturbative effective potential for the scalar field. We show that the ε=4−d expansion, famously successful in theories with O(N) symmetry, fails to produce reliable results when taking the ε→1 limit. By determining global fixed point potentials, it is shown that the critical flavor number at which charged fixed points appear is modified significantly compared to the perturbative treatment. In d=3, signs of a richer fixed point structure with presumably multicritical fixed points are also found. Discussions include subtleties of the gauge fixing and the corresponding modified Ward-Takahashi identities, including the possibility of a nonzero dimensionless photon mass at the infrared fixed point.</description>
+      <source url="https://doi.org/10.1103/1m5s-hpnb">Physical Review D</source>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/1m5s-hpnb</guid>
+    </item><item>
       <title>Operator Structure of Power Corrections and Anomalous Scaling in Energy Correlators</title>
       <link>https://doi.org/10.1103/xk1x-3jmg</link>
       <description>Energy correlators offer a clean probe of quantum chromodynamics, serving as an ideal laboratory to rigorously investigate nonperturbative power corrections. The recent discovery that linear corrections exhibit a universal anomalous scaling points to a deep, underlying theoretical structure. We uncover the quantum field-theoretic origin of this phenomenon in the energy-energy correlator using light-ray operators. Through an explicit loop calculation, we derive the one-loop anomalous dimension, revealing that the dijet operator must be combined with a specific triple-jet component. This provides a first-principles framework that connects operator theory with high-precision collider phenomenology.</description>
@@ -21,6 +35,13 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)132</guid>
     </item><item>
+      <title>A universality theorem for the quantum thermodynamics of near-extremal black holes</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)127</link>
+      <description>We establish sufficient conditions for a universal one-loop tensor-mode contribution to the thermodynamic entropy of near-extremal black holes in dimensions four, five and six. We consider Einstein gravity coupled to Abelian gauge fields and neutral scalars with an arbitrary potential. For families satisfying the stated near-horizon and small-temperature assumptions, we construct the tensor zero modes, identify their relation to Schwarzian reparameterizations, and prove the cancellation of the explicit matter-dependent terms in their leading eigenvalue shifts. With the stated nonvanishing condition on these shifts, the tensor contribution contains the logarithmic term frac3 2log (T_Hawking/T_q) . The framework accommodates spherical and axial symmetry and flat, Anti-de-Sitter and de-Sitter asymptotics under these conditions. We also discuss the extension to planar black branes and apply the theorem to near-cold Kerr-de-Sitter black holes.</description>
+      <source url="https://doi.org/10.1007/JHEP12(2026)127">Journal of High Energy Physics</source>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)127</guid>
+    </item><item>
       <title>Search for new scalars via X→SH→bb¯bb¯ in proton-proton collisions at s=13 TeV with the ATLAS detector</title>
       <link>https://doi.org/10.1103/6c4r-w7g2</link>
       <description>A search is performed for a scalar resonance X decaying into a Standard Model Higgs boson H and an additional scalar S, each decaying into a bottom-antibottom-quark pair, giving a bb¯bb¯ final state. Two event topologies are considered, depending on whether the Higgs boson is reconstructed from a single large-radius jet or from a pair of small-radius jets. The analysis uses proton-proton collision data at s=13 TeV, collected by the ATLAS experiment at the LHC during Run 2, corresponding to an integrated luminosity of 126–136 fb−1 depending on the topology and the associated triggers. The search covers masses of 300 GeV–6 TeV for X and 70 GeV–5 TeV for S. The dominant multijet and tt¯ backgrounds are estimated with a hierarchical model using Gaussian processes and normalizing flows. No significant excess over the Standard Model background expectation is observed. Upper limits at 95% confidence level are set on the production cross section times branching ratio, ranging from 0.7 fb to 2.</description>
@@ -29,13 +50,12 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/6c4r-w7g2</guid>
     </item><item>
-      <title>Lattice QCD Determination of the γZ Box Contribution to the Proton Weak Charge</title>
-      <link>https://doi.org/10.1103/zk63-p5q3</link>
-      <description>We present the first lattice QCD determination of the γZ box contribution to parity-violating electron-proton scattering, □γZ, a key ingredient for the precise tests of the standard model via the proton weak charge. Our calculation covers the electron beam energies up to E=155 MeV. At E=0, the vector contribution is known analytically and excluded by convention; for the remaining axial-vector component we obtain □γZ(0)=0.00411(9). Incorporating this result implies a value for weak charge of QWp=0.06987(50). The calculated energy dependence of □γZ is directly relevant to the upcoming P2 experiment at Mainz, which will operate at the optimized beam energy of 155 MeV to extract QWp. Although the systematic error budget in this exploratory study is not yet complete, this work establishes a lattice-QCD framework for computing the γZ box contribution and demonstrates the feasibility of a first-principles approach, providing a foundation for future calculations with improved systematic contro</description>
-      <source url="https://doi.org/10.1103/zk63-p5q3">Physical Review Letters</source>
-      <author>et al.</author>
+      <title>Renormalon subtracted nonrelativistic QCD for heavy hadron systems</title>
+      <link>https://doi.org/10.1103/n6pm-nxzm</link>
+      <description>We present a renormalon-subtracted formulation of potential nonrelativistic quantum chromodynamics (pNRQCD) for precision spectroscopy of heavy hadron systems, combining variational and Green’s function Monte Carlo (VMC/GFMC) methods with static two-and three-body potentials through next-to-next-to-leading order (NNLO) in αs (leading order in 1/mQ). Minimal renormalon subtraction (MRS) systematically sums leading factorially growing terms, thereby stabilizing perturbative convergence and reducing renormalization-scale dependence. We tune charm and bottom quark masses to spin-averaged 1S quarkonium states and predict Ωccc, Ωccb, Ωcbb, and Ωbbb baryon masses, as well as QCD-stable baryons containing top quarks. NNLO MRS results undershoot lattice QCD by 125–175 MeV, a difference we attribute to contributions beyond the static perturbative potentials, including 1/mQ corrections. Applying these methods to unequal-mass fully heavy tetraquarks, we determine the critical heavy-to-light mass r</description>
+      <source url="https://doi.org/10.1103/n6pm-nxzm">Physical Review D</source>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/zk63-p5q3</guid>
+      <guid isPermaLink="false">https://doi.org/10.1103/n6pm-nxzm</guid>
     </item><item>
       <title>Renormalon subtracted nonrelativistic QCD for heavy hadron systems</title>
       <link>https://doi.org/10.1103/n6pm-nxzm</link>
@@ -52,12 +72,13 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/ym82-2n13</guid>
     </item><item>
-      <title>TeV-scale leptogenesis in a parity symmetric neutrino mass model</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)106</link>
-      <description>We study leptogenesis via out-of-equilibrium decays of right-handed neutrinos in a parity symmetric extension of the Standard Model with gauge group SU(3) × SU(2) × SU(2) × U(1) , spontaneously broken to the Standard Model gauge group at a scale v . We focus on the minimal Higgs realization, in which the strong CP problem is resolved without invoking additional symmetries. In this framework, lepton number is violated through Yukawa interactions, while neutrino masses arise only at higher loop order, a feature that permits the CP-violating quantum corrections to right-handed neutrino decays to be parametrically large. For thermal production of right-handed neutrinos, we find that successful leptogenesis requires v ≳ 6 × 10 GeV. Non-thermal production, however, relaxes this bound dramatically, requiring only v ≳ 10 TeV, a scale accessible to collider searches for new particles and searches for rare processes.</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)106">Journal of High Energy Physics</source>
+      <title>Anisotropic response in bilayer graphene for light dark matter detection</title>
+      <link>https://doi.org/10.1103/87vq-rn6f</link>
+      <description>Novel target materials with anisotropic response will play a key role in detecting low-mass dark matter in upcoming experiments. Bilayer graphene is one such material that has been proposed for the detection of sub-MeV mass dark matter particles via electronic excitations. In this work, we calculate scattering rate via a massive mediator in bilayer graphene. With an exposure as small as ∼0.5 mg-year, bilayer graphene can probe new regions of the parameter space. The anisotropic response function of bilayer graphene leads to a sidereal-day modulation in the scattering rate, depending on its orientation with respect to the Galactic dark matter wind. We find significant modulation in the scattering rate for sub-MeV mass dark matter, demonstrating bilayer graphene’s promise for a future experiment. We hope that our work will motivate the community to investigate bilayer graphene as a novel target material, and that it may lead us to discover the particle nature of dark matter.</description>
+      <source url="https://doi.org/10.1103/87vq-rn6f">Physical Review D</source>
+      <author>et al.</author>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)106</guid>
+      <guid isPermaLink="false">https://doi.org/10.1103/87vq-rn6f</guid>
     </item><item>
       <title>Flat space physics from AdS actions</title>
       <link>https://doi.org/10.1007/JHEP12(2026)114</link>
@@ -108,44 +129,6 @@
       <source url="https://doi.org/10.1103/smzy-dwp5">Physical Review D</source>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/smzy-dwp5</guid>
-    </item><item>
-      <title>Measurement of the CKM angle γ in B±→D(→KS0h′+h′−)h± decays with a novel approach</title>
-      <link>https://doi.org/10.1103/h3yk-g2sf</link>
-      <description>A measurement of the Cabibbo-Kobayashi-Maskawa (CKM) angle γ and related strong-phase parameters is performed using a novel, model-independent approach in B±→D(→KS0h′+h′−)h± decays, where h(′)≡π, K. The analysis uses a joint data sample of electron-positron collisions collected by the BESIII experiment at the Beijing Electron-Positron Collider II during 2010–2011 and 2021–2022, corresponding to an integrated luminosity of 8 fb−1, and proton-proton collisions collected by the LHCb experiment at the Large Hadron Collider during 2011–2018, corresponding to an integrated luminosity of 9 fb−1. The two datasets are analyzed simultaneously by applying per-event weights based on the amplitude variation over the D-decay phase space to enhance the sensitivity to CP-violating observables. The CKM angle γ is determined to be γ=(71.3±5.0)°, which constitutes the most precise single measurement to date.</description>
-      <source url="https://doi.org/10.1103/h3yk-g2sf">Physical Review D</source>
-      <author>et al.</author>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/h3yk-g2sf</guid>
-    </item><item>
-      <title>Measurement of Born cross sections for e+e−→pp¯ at s=3.510–4.946 GeV</title>
-      <link>https://doi.org/10.1103/yqzw-8mgq</link>
-      <description>We report the measurements of the Born cross section and the effective form factor for the process e+e−→pp¯ at 47 center-of-mass energies spanning from 3.510 GeV to 4.946 GeV. The measurements are performed using the energy-scan technique and utilize data corresponding to an integrated luminosity of 26 fb−1 collected with the BESIII detector at the BEPCII collider. For the first time, the moduli of the electromagnetic form factor ratio |GE/GM| and the magnetic form factor |GM| are determined with high precision by analyzing the distribution of the polar angle of the proton at a large timelike momentum transfer. These results provide essential insights into the nature of charmonium(like) states above the open-charm threshold and the underlying dynamics of the proton electromagnetic form factors.</description>
-      <source url="https://doi.org/10.1103/yqzw-8mgq">Physical Review D</source>
-      <author>et al.</author>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/yqzw-8mgq</guid>
-    </item><item>
-      <title>Observation of ψ(3770)→pp¯ and Measurement of Electromagnetic Form Factors of Proton at s=3.510–4.946 GeV</title>
-      <link>https://doi.org/10.1103/tzt1-khk6</link>
-      <description>We search for possible charmonium(like) states decaying into the pp¯ final state by studying the Born cross sections of the e+e−→pp¯ reaction, and we determine the proton electromagnetic form factors by analyzing the proton angular distribution. The measurement is performed using a sample of e+e− collision data collected at 47 center-of-mass energies from 3.510 to 4.946 GeV, corresponding to an integrated luminosity of 26 fb−1, recorded by the BESIII detector at the BEPCII collider. The decay ψ(3770)→pp¯ is observed with a significance of 6.6σ, including systematic uncertainties. Furthermore, a structure near 4.2 GeV is observed with significances of 4.6σ and 4.8σ under the ψ(4160) and Y(4230) hypotheses, respectively, including systematic uncertainties; these interpretations cannot presently be distinguished. In addition, the moduli of the form factor ratios |GE/GM| and of the magnetic form factors |GM| are extracted by analyzing the proton polar angle distribution with higher precisi</description>
-      <source url="https://doi.org/10.1103/tzt1-khk6">Physical Review Letters</source>
-      <author>et al.</author>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/tzt1-khk6</guid>
-    </item><item>
-      <title>Fast method for correlated updates of proton PDFs and the strong coupling αs</title>
-      <link>https://doi.org/10.1103/28jd-hyxw</link>
-      <description>We present an extended version of the ePump framework that enables the simultaneous profiling of proton parton distribution functions (PDFs) and the strong coupling αs using new experimental data. By promoting αs to a fit parameter within the Hessian updating formalism, the method performs coherent updates of PDFs,αs while preserving parameter correlations and the full covariance structure. Validation studies based on CTEQ-TEA analyses with collider data demonstrate that the upgraded ePump accurately reproduces the shifts in PDFs, the preferred αs(mZ), and the associated uncertainty reductions obtained in full global fits, including those inferred from Lagrange-multiplier scans; small deviations arise only for datasets whose χ2 profiles exhibit nonlinear behavior. Applications to representative collider measurements illustrate the impact on the gluon distribution and on precision observables such as the Higgs boson production cross section via gluon fusion. This enhanced framework prov</description>
-      <source url="https://doi.org/10.1103/28jd-hyxw">Physical Review D</source>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/28jd-hyxw</guid>
-    </item><item>
-      <title>Analytic decomposition of two-body electroweak processes with left-hand cuts</title>
-      <link>https://doi.org/10.1103/p6sm-g6z3</link>
-      <description>We derive an on-shell representation for electroweak 2+J→2 transition amplitudes involving two hadrons in both the initial and final state for systems where there are left-hand singularities generated by light-particle exchange, e.g. one-pion exchange. The derivation treats the insertion of the electroweak current perturbatively, keeping only the leading-order contribution in the external field, while the hadronic interactions are treated to all orders, including one-particle exchange effects. We find that, in such processes, the amplitude can have logarithmic singularities, as well as one-particle pole singularities, due to these exchanges. We isolate those contributions, as well as previously identified triangle singularities. The result is expressed in terms of the purely hadronic amplitude, exchange-current kernels, triangle functions, and a class of short-distance transition functions that are real and smooth below unaccounted-for thresholds. While we consider only transitions wit</description>
-      <source url="https://doi.org/10.1103/p6sm-g6z3">Physical Review D</source>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/p6sm-g6z3</guid>
     </item><item>
       <title>Crossover or first-order? Regularization effects in a contact interaction treatment * Supported by the Natural Science Foundation of Jiangsu Province (BK20220122); the National Natural Science Foundation of China (12233002), and the Program of China Scholarship Council (202606190076)</title>
       <link>https://doi.org/10.1088/1674-1137/aea287</link>
