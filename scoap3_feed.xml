@@ -5,8 +5,39 @@
     <link>https://repo.scoap3.org/</link>
     <description>20 most recent open-access high-energy physics articles from SCOAP3 with CERN or United States affiliations.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:38:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:45:09 +0000</lastBuildDate>
     <item>
+      <title>Pionic Gluons from Global QCD Analysis of Experimental and Lattice Data</title>
+      <link>https://doi.org/10.1103/dgc1-f2pz</link>
+      <description>We perform the first global QCD analysis of parton distribution functions (PDFs) in the pion, with lattice QCD data on gluonic pseudo-Ioffe-time distributions fitted simultaneously with experimental Drell-Yan and leading neutron electroproduction data. Inclusion of the lattice results with parametrized systematic corrections significantly reduces the uncertainties on the gluon PDF at parton momentum fractions x≳0.2, revealing a higher gluon density in the pion at large x than in the proton. The similar gluon momentum fractions in the pion and proton further suggest a relative suppression of the pion gluon density at small x.</description>
+      <source url="https://doi.org/10.1103/dgc1-f2pz">Physical Review Letters</source>
+      <author>et al.</author>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/dgc1-f2pz</guid>
+    </item><item>
+      <title>Measurement of Inclusive Charged-Current ν¯μ Scattering on C, CH, Fe, and Pb at ⟨Eν¯⟩∼6 GeV with MINERvA</title>
+      <link>https://doi.org/10.1103/n7s9-8btb</link>
+      <description>We report MINERvA’s first measurement of inclusive charged-current ν¯μ cross sections on carbon, hydrocarbon, iron, and lead, and their ratios to the cross section on hydrocarbon, as functions of the antimuon transverse momentum pT. Using a wideband ν¯μ beam with mean energy ∼6 GeV, these measurements probe all interaction modes, including the transition from resonance production to deep-inelastic scattering. The total uncertainties are typically 5%–10% for the absolute cross sections and 2%–5% for the ratios. Comparisons with multiple neutrino interaction models reveal significant discrepancies in the pT dependence, particularly for heavier nuclei. The disagreements are most pronounced at low pT but extend across the full pT range, indicating missing or mismodeled nuclear effects.</description>
+      <source url="https://doi.org/10.1103/n7s9-8btb">Physical Review Letters</source>
+      <author>et al.</author>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/n7s9-8btb</guid>
+    </item><item>
+      <title>Automatic detection of fast oscillations of dark matter scalar field and updated cosmological constraints on QCDM</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)155</link>
+      <description>It is well known that a scalar field dark matter with a quadratic potential undergoes fast oscillations when the time period represented by the mass scale in the Klein-Gordon equation becomes much smaller than that set by the Hubble parameter. This makes a solution to the equation numerically intractable. Many works in the literature have addressed the problem by either switching between solving the Klein-Gordon equation in the well-behaved regime to solving the fluid equations at the onset of oscillations, or by introducing a new set of variables that can absorb these oscillations. Despite being successful, these techniques rely on an estimate of when the oscillations start. For large scale scans of a model’s parameter space, this can become cumbersome. Furthermore, the techniques have been used mainly for non-interacting dark matter models. In this work, we introduce an averaging technique with an automatic detection of the onset of oscillations, capable of capturing the non-interact</description>
+      <source url="https://doi.org/10.1007/JHEP12(2026)155">Journal of High Energy Physics</source>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)155</guid>
+    </item><item>
+      <title>De Sitter wavefunction from quadrangular polylogarithms: chain graphs</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)147</link>
+      <description>We present an explicit formula for the n-site chain graph contribution to the cosmological wavefunction for conformally coupled ϕ theory in de Sitter space. Our result relies on the recent finding that the symbol of this function satisfies total compatibility with respect to the A cluster algebra, and that the quadrangular polylogarithms of Matveiakin and Rudenko provide, by construction, a complete basis for such functions. We prove our formula by directly relating a recursive set of differential equations satisfied by these wavefunction coefficients to a recursive coproduct formula for quadrangular polylogarithms.</description>
+      <source url="https://doi.org/10.1007/JHEP12(2026)147">Journal of High Energy Physics</source>
+      <author>et al.</author>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)147</guid>
+    </item><item>
       <title>Indices of M5 and M2 branes at finite N from equivariant volumes, and a new duality</title>
       <link>https://doi.org/10.1007/JHEP12(2026)139</link>
       <description>We study supersymmetric indices of the 6d (2, 0) theory of N M5-branes on toric Sasaki-Einstein five-manifolds. Embedding the background into a local toric Calabi-Yau four-fold and equivariantly integrating the anomaly polynomial yields the N and N terms of a Cardy-limit formula in terms of equivariant characteristic classes. Separately, using equivariant constant maps in topological string theory and higher-derivative supergravity, we propose a perturbative large-N expression for the superconformal, twisted, and spindle indices of N M2-branes probing arbitrary toric Calabi-Yau four-folds. The M2-brane partition functions depend on the same combination of equivariant classes as the M5 result. Motivated by this match, we generalize the M2/M5 duality recently discussed in [JHEP (2026) 025] to an infinite class of M2-brane theories by exchanging the worldvolume and transverse geometries of the two brane systems.</description>
@@ -50,12 +81,13 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/6c4r-w7g2</guid>
     </item><item>
-      <title>Renormalon subtracted nonrelativistic QCD for heavy hadron systems</title>
-      <link>https://doi.org/10.1103/n6pm-nxzm</link>
-      <description>We present a renormalon-subtracted formulation of potential nonrelativistic quantum chromodynamics (pNRQCD) for precision spectroscopy of heavy hadron systems, combining variational and Green’s function Monte Carlo (VMC/GFMC) methods with static two-and three-body potentials through next-to-next-to-leading order (NNLO) in αs (leading order in 1/mQ). Minimal renormalon subtraction (MRS) systematically sums leading factorially growing terms, thereby stabilizing perturbative convergence and reducing renormalization-scale dependence. We tune charm and bottom quark masses to spin-averaged 1S quarkonium states and predict Ωccc, Ωccb, Ωcbb, and Ωbbb baryon masses, as well as QCD-stable baryons containing top quarks. NNLO MRS results undershoot lattice QCD by 125–175 MeV, a difference we attribute to contributions beyond the static perturbative potentials, including 1/mQ corrections. Applying these methods to unequal-mass fully heavy tetraquarks, we determine the critical heavy-to-light mass r</description>
-      <source url="https://doi.org/10.1103/n6pm-nxzm">Physical Review D</source>
+      <title>Lattice QCD Determination of the γZ Box Contribution to the Proton Weak Charge</title>
+      <link>https://doi.org/10.1103/zk63-p5q3</link>
+      <description>We present the first lattice QCD determination of the γZ box contribution to parity-violating electron-proton scattering, □γZ, a key ingredient for the precise tests of the standard model via the proton weak charge. Our calculation covers the electron beam energies up to E=155 MeV. At E=0, the vector contribution is known analytically and excluded by convention; for the remaining axial-vector component we obtain □γZ(0)=0.00411(9). Incorporating this result implies a value for weak charge of QWp=0.06987(50). The calculated energy dependence of □γZ is directly relevant to the upcoming P2 experiment at Mainz, which will operate at the optimized beam energy of 155 MeV to extract QWp. Although the systematic error budget in this exploratory study is not yet complete, this work establishes a lattice-QCD framework for computing the γZ box contribution and demonstrates the feasibility of a first-principles approach, providing a foundation for future calculations with improved systematic contro</description>
+      <source url="https://doi.org/10.1103/zk63-p5q3">Physical Review Letters</source>
+      <author>et al.</author>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/n6pm-nxzm</guid>
+      <guid isPermaLink="false">https://doi.org/10.1103/zk63-p5q3</guid>
     </item><item>
       <title>Renormalon subtracted nonrelativistic QCD for heavy hadron systems</title>
       <link>https://doi.org/10.1103/n6pm-nxzm</link>
@@ -80,55 +112,13 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/87vq-rn6f</guid>
     </item><item>
-      <title>Flat space physics from AdS actions</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)114</link>
-      <description>Flat spacetimes are foliated by hyperbolic slices that are geometrically three-dimensional de Sitter or anti-de Sitter spaces. As such, it is possible to construct flat space holographic dualities by applying the AdS/CFT bulk-to-boundary dictionary slice by slice. In this work, we reduce 4D actions for massless scalars in both Minkowski space and Klein space and massive scalars in Minkowski space to actions on these 3D dS and AdS slices. In both Minkowski and Klein space, the reduced theories have a continuous spectrum of fields originating from the reduction over the noncompact x direction. These actions are linked by boundary terms arising from field configurations discontinuous across the lightcone. In the massless case, different asymptotic limits of the reduced field near the boundary of the unit hyperbolic slice replicate either lightcone or null infinity limits of the field; in the massive case, only one boundary mode of the reduced field has a simple geometric interpretation.</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)114">Journal of High Energy Physics</source>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)114</guid>
-    </item><item>
-      <title>Cosmological correlators at finite coupling</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)101</link>
-      <description>We study finite-coupling effects of QFT on a rigid de Sitter (dS) background taking the O(N) vector model at large N as a solvable example. Extending standard large N techniques to the dS background, we analyze the phase structure and late-time four-point functions. Explicit computations reveal that the spontaneous breaking of continuous symmetries is prohibited due to strong IR effects, akin to flat two-dimensional space. Resumming loop diagrams, we compute the late-time four-point functions of vector fields at large N, demonstrating that their spectral density is meromorphic in the spectral plane and positive along the principal series. These results offer highly nontrivial checks of unitarity and analyticity for cosmological correlators.</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)101">Journal of High Energy Physics</source>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)101</guid>
-    </item><item>
-      <title>Primordial black holes and gravitational waves as multimessenger signals of first-order phase transitions</title>
-      <link>https://doi.org/10.1103/gvqt-96ks</link>
-      <description>The collapse of false-vacuum domains during first-order phase transitions in the early Universe may lead to primordial black hole (PBH) formation whose signatures form a multimessenger complement to gravitational wave (GW) production. We focus on PBH formation through the gravitational collapse of false-vacuum domains, described using a junction condition formalism. This formalism develops the Schwarzschild collapse criterion dynamically, avoiding the usage of critical overdensity thresholds in a postinflationary universe, and is driven solely by the vacuum energy enclosed within shrinking false-vacuum domains without the assistance of particle or domain wall interactions in the false vacuum. We study the parameter space of phase transitions and identify regions producing observable GWs, observable PBHs, or both simultaneously. We investigate this phenomenology in polynomial and classically conformal scalar field potentials as model benchmarks. We find that the scalar fields with vacuu</description>
-      <source url="https://doi.org/10.1103/gvqt-96ks">Physical Review D</source>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/gvqt-96ks</guid>
-    </item><item>
-      <title>Dijet invariant mass of charged-particle jets in pp and p–Pb collisions at mathbf sqrts_textrmNN=5.02 TeV</title>
-      <link>https://doi.org/10.1140/epjc/s10052-026-16419-z</link>
-      <description>The ALICE collaboration presents the first measurement of the dijet invariant mass spectra of charged-particle jets in pp and p–Pb collisions at sqrts_textrmNN=5.02 TeV. Charged particles in the mid-pseudorapidity region, | eta | 20 GeV/c and to be contained within | eta _textrmjet| &lt;0.5 . The dijet invariant mass spectrum and the nuclear modification factor R_textrmpA are presented in the low-mass region of 75–150 GeV/ c^2 . The nuclear modification factor for charged-particle dijet invariant mass is consistent with unity. This is in line with previous small-system jet studies. Comparisons with Monte Carlo simulations suggest that the low-mass region is sensitive to anti-shadowing effects on parton densities in the nucleus, however, the expected signal is subtle and below the present experimental sensitivity.</description>
-      <source url="https://doi.org/10.1140/epjc/s10052-026-16419-z">European Physical Journal C</source>
+      <title>Anisotropic response in bilayer graphene for light dark matter detection</title>
+      <link>https://doi.org/10.1103/87vq-rn6f</link>
+      <description>Novel target materials with anisotropic response will play a key role in detecting low-mass dark matter in upcoming experiments. Bilayer graphene is one such material that has been proposed for the detection of sub-MeV mass dark matter particles via electronic excitations. In this work, we calculate scattering rate via a massive mediator in bilayer graphene. With an exposure as small as ∼0.5 mg-year, bilayer graphene can probe new regions of the parameter space. The anisotropic response function of bilayer graphene leads to a sidereal-day modulation in the scattering rate, depending on its orientation with respect to the Galactic dark matter wind. We find significant modulation in the scattering rate for sub-MeV mass dark matter, demonstrating bilayer graphene’s promise for a future experiment. We hope that our work will motivate the community to investigate bilayer graphene as a novel target material, and that it may lead us to discover the particle nature of dark matter.</description>
+      <source url="https://doi.org/10.1103/87vq-rn6f">Physical Review D</source>
       <author>et al.</author>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-16419-z</guid>
-    </item><item>
-      <title>Third-Order Mixed Electroweak-QCD Corrections to the W-Boson Mass Prediction from the Muon Lifetime</title>
-      <link>https://doi.org/10.1103/crzt-ss4w</link>
-      <description>We present the calculation of the so far missing O(α2αs) corrections to the quantity Δr, which relates the Fermi constant to the W-boson mass and enables precision predictions of the latter. While the O(α2αs) corrections from diagrams with two closed fermion loops are already known, we here focus on the subset with one closed fermion loop, which is a substantially more complex problem. The calculation has been carried out through a combination of analytical and numerical techniques for the three-loop integrals and the on-shell renormalization. The impact of the new corrections is numerically significant, raising the standard model prediction for the W-boson mass by more than 3 MeV.</description>
-      <source url="https://doi.org/10.1103/crzt-ss4w">Physical Review Letters</source>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/crzt-ss4w</guid>
-    </item><item>
-      <title>Axions create singularities on extremal horizons</title>
-      <link>https://doi.org/10.1103/9zsr-h4yl</link>
-      <description>We show that axions cause extremal black holes to have singular horizons. This is true for almost all values of the axion mass and coupling provided the black hole is rotating and has some arbitrarily small nonzero charge. When the axion mass becomes large, these singularities are related to the recently discovered singularities induced by higher-derivative corrections to the Einstein-Maxwell equations. Away from extremality, this effect produces anomalously large tidal forces in the vicinity of near-extremal horizons, causing breakdown of the effective theory.</description>
-      <source url="https://doi.org/10.1103/9zsr-h4yl">Physical Review D</source>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/9zsr-h4yl</guid>
-    </item><item>
-      <title>Cosmic neutrino background is within reach of future neutrino telescopes</title>
-      <link>https://doi.org/10.1103/smzy-dwp5</link>
-      <description>The cosmic neutrino background (CνB) can be boosted to high energies due to scatterings with energetic cosmic rays (CRs) across cosmological scales. Previous calculations focused on neutral current incoherent and coherent elastic scatterings of cosmic-ray protons off relic neutrinos. However, charged current interactions and deep inelastic scatterings are also expected to occur, which enhance the boosted relic neutrino fluxes on Earth. Here, we compute the total diffuse boosted cosmic neutrino background (DBCνB) arising from CRs at all redshifts in the Universe, accounting for neutral-and charged-current quasielastic scatterings and neutral-current deep inelastic scatterings. We find that a joint likelihood analysis of current neutrino telescopes already places an upper limit on the cosmic neutrino background overdensity on cosmological scales of O(102–103), for a lightest neutrino mass of mν≳0.1 eV. We further show that a joint analysis of the proposed ultra-high-energy neutrino teles</description>
-      <source url="https://doi.org/10.1103/smzy-dwp5">Physical Review D</source>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/smzy-dwp5</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/87vq-rn6f</guid>
     </item><item>
       <title>Crossover or first-order? Regularization effects in a contact interaction treatment * Supported by the Natural Science Foundation of Jiangsu Province (BK20220122); the National Natural Science Foundation of China (12233002), and the Program of China Scholarship Council (202606190076)</title>
       <link>https://doi.org/10.1088/1674-1137/aea287</link>
