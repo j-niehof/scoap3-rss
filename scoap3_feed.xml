@@ -5,15 +5,35 @@
     <link>https://repo.scoap3.org/</link>
     <description>20 most recent open-access high-energy physics articles from SCOAP3 with CERN or United States affiliations.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:45:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:12:41 +0000</lastBuildDate>
     <item>
-      <title>Pionic Gluons from Global QCD Analysis of Experimental and Lattice Data</title>
-      <link>https://doi.org/10.1103/dgc1-f2pz</link>
-      <description>We perform the first global QCD analysis of parton distribution functions (PDFs) in the pion, with lattice QCD data on gluonic pseudo-Ioffe-time distributions fitted simultaneously with experimental Drell-Yan and leading neutron electroproduction data. Inclusion of the lattice results with parametrized systematic corrections significantly reduces the uncertainties on the gluon PDF at parton momentum fractions x≳0.2, revealing a higher gluon density in the pion at large x than in the proton. The similar gluon momentum fractions in the pion and proton further suggest a relative suppression of the pion gluon density at small x.</description>
-      <source url="https://doi.org/10.1103/dgc1-f2pz">Physical Review Letters</source>
-      <author>et al.</author>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/dgc1-f2pz</guid>
+      <title>Acceleration in 3D Einstein-Gauss-Bonnet gravity</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)165</link>
+      <description>We present a new class of exact solutions in Einstein-Gauss-Bonnet gravity in 2+1 dimensions that generalize the C-metric. This set of metrics equals the C-metric multiplied by a factor which, along with the massless scalar field, depends on a single variable whose value governs the structure of the spacetime. As in Einstein gravity, there are three classes of metrics, but within each class we find six distinct subclasses of solutions. After discussing their basic structure, we concentrate only on one subclass that is locally AdS. In the zero-coupling limit, this subclass of solutions not only remains well-defined and recovers the C-metric but also encompasses two previously unknown representations of the AdS spacetime. Furthermore, we establish the existence of a domain wall and delineate its energy conditions. We also find new classes of solutions of non-constant curvature, whose interpretation remains to be understood.</description>
+      <source url="https://doi.org/10.1007/JHEP12(2026)165">Journal of High Energy Physics</source>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)165</guid>
+    </item><item>
+      <title>Isolated critical points for Scherk-Schwarz compactifications of M-theory</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)172</link>
+      <description>We consider Scherk-Schwarz compactifications of M-theory (toroidal compactifications with a non-trivial spin structure) in various dimensions and find isolated critical points of the potential on the moduli space. We demonstrate this by identifying the unbroken duality group and finding isolated points on the moduli spaces which are fixed by elements of the unbroken duality group. We work out concrete examples involving compactifications down to d = 8, 6, 5 and 4 spacetime dimensions. We also conjecture a duality covariant anomaly cancellation condition for M-theory on T orbifolded by discrete ℤ symmetries acting as phases on the charge lattice. This anomaly cancellation condition generalizes the level matching requirement for perturbative string orbifolds.</description>
+      <source url="https://doi.org/10.1007/JHEP12(2026)172">Journal of High Energy Physics</source>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)172</guid>
+    </item><item>
+      <title>Crystal melting, triality and partition functions for toric Calabi-Yau fourfolds</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)161</link>
+      <description>We extend the study of the recently introduced crystal melting models associated to toric Calabi-Yau 4-folds in several directions. In particular, we investigate in greater detail the structure of these models for general toric CY 4-folds and framing configurations, using the explicit example of Q to illustrate our ideas. To this end, we develop an efficient algorithm for constructing crystals based on periodic quivers. A central goal of this work is to understand the behavior of crystals and their partition functions under triality. We analyze the evolution of crystals along periodic triality cascades and generate detailed data for these systems, including Hasse diagrams, partition functions, and the multiplicities of melting configurations. We introduce the notion of stable variables and show that they lead to the stabilization of the partition functions along cascades. Finally, we define the profile of the crystal partition function and observe that, when expressed in terms of stabl</description>
+      <source url="https://doi.org/10.1007/JHEP12(2026)161">Journal of High Energy Physics</source>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)161</guid>
+    </item><item>
+      <title>Flux vacua near the boundary of large complex structure</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)163</link>
+      <description>Three-form fluxes generate a potential for the complex structure moduli in type IIB string compactifications on Calabi-Yau threefolds. In the large complex structure patch, the potential consists of a perturbative contribution and a convergent series of instanton corrections. We present examples of vacua near the boundary of large complex structure, where the minimum of the potential is essentially determined by the perturbative contribution and the first instanton correction, while the effect of all higher instantons is negligible. This phenomenon occurs when fluxes are such that the magnitude of the perturbative potential in certain directions in moduli space is of the same size as the first instanton contribution. Analysing an ensemble of flux vacua, we find that this phenomenon is statistically quite common. We also discover more subtle phenomena where instanton terms affect the multiplicity of the solutions and induce monodromy shifts.</description>
+      <source url="https://doi.org/10.1007/JHEP12(2026)163">Journal of High Energy Physics</source>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)163</guid>
     </item><item>
       <title>Measurement of Inclusive Charged-Current ν¯μ Scattering on C, CH, Fe, and Pb at ⟨Eν¯⟩∼6 GeV with MINERvA</title>
       <link>https://doi.org/10.1103/n7s9-8btb</link>
@@ -22,6 +42,14 @@
       <author>et al.</author>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/n7s9-8btb</guid>
+    </item><item>
+      <title>Pionic Gluons from Global QCD Analysis of Experimental and Lattice Data</title>
+      <link>https://doi.org/10.1103/dgc1-f2pz</link>
+      <description>We perform the first global QCD analysis of parton distribution functions (PDFs) in the pion, with lattice QCD data on gluonic pseudo-Ioffe-time distributions fitted simultaneously with experimental Drell-Yan and leading neutron electroproduction data. Inclusion of the lattice results with parametrized systematic corrections significantly reduces the uncertainties on the gluon PDF at parton momentum fractions x≳0.2, revealing a higher gluon density in the pion at large x than in the proton. The similar gluon momentum fractions in the pion and proton further suggest a relative suppression of the pion gluon density at small x.</description>
+      <source url="https://doi.org/10.1103/dgc1-f2pz">Physical Review Letters</source>
+      <author>et al.</author>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/dgc1-f2pz</guid>
     </item><item>
       <title>Automatic detection of fast oscillations of dark matter scalar field and updated cosmological constraints on QCDM</title>
       <link>https://doi.org/10.1007/JHEP12(2026)155</link>
@@ -38,13 +66,6 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)147</guid>
     </item><item>
-      <title>Indices of M5 and M2 branes at finite N from equivariant volumes, and a new duality</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)139</link>
-      <description>We study supersymmetric indices of the 6d (2, 0) theory of N M5-branes on toric Sasaki-Einstein five-manifolds. Embedding the background into a local toric Calabi-Yau four-fold and equivariantly integrating the anomaly polynomial yields the N and N terms of a Cardy-limit formula in terms of equivariant characteristic classes. Separately, using equivariant constant maps in topological string theory and higher-derivative supergravity, we propose a perturbative large-N expression for the superconformal, twisted, and spindle indices of N M2-branes probing arbitrary toric Calabi-Yau four-folds. The M2-brane partition functions depend on the same combination of equivariant classes as the M5 result. Motivated by this match, we generalize the M2/M5 duality recently discussed in [JHEP (2026) 025] to an infinite class of M2-brane theories by exchanging the worldvolume and transverse geometries of the two brane systems.</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)139">Journal of High Energy Physics</source>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)139</guid>
-    </item><item>
       <title>Global fixed point potentials in the Abelian Higgs model with N flavors</title>
       <link>https://doi.org/10.1103/1m5s-hpnb</link>
       <description>The existence of charged fixed points in the Abelian Higgs model with N flavors in d dimensions is studied using the functional renormalization group. We numerically solve the coupled fixed point equations for the scale dependent charge and the nonperturbative effective potential for the scalar field. We show that the ε=4−d expansion, famously successful in theories with O(N) symmetry, fails to produce reliable results when taking the ε→1 limit. By determining global fixed point potentials, it is shown that the critical flavor number at which charged fixed points appear is modified significantly compared to the perturbative treatment. In d=3, signs of a richer fixed point structure with presumably multicritical fixed points are also found. Discussions include subtleties of the gauge fixing and the corresponding modified Ward-Takahashi identities, including the possibility of a nonzero dimensionless photon mass at the infrared fixed point.</description>
@@ -59,27 +80,12 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/xk1x-3jmg</guid>
     </item><item>
-      <title>Holograms and standard models</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)132</link>
-      <description>Despite riddles, mysteries, and enigmas the theory of elementary particles has not changed for 50 years. We argue that the current paradigm — Wilsonian quantum field theory — is inadequate for resolving the puzzles, and should be replaced by a new paradigm based on the Holographic Principle. We show how a simplified but still very rich standard model emerges from de Sitter holography in the flat-space limit and explain why the puzzle of huge quantum corrections to the cosmological constant simply does not occur in the holographic paradigm.</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)132">Journal of High Energy Physics</source>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)132</guid>
-    </item><item>
-      <title>A universality theorem for the quantum thermodynamics of near-extremal black holes</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)127</link>
-      <description>We establish sufficient conditions for a universal one-loop tensor-mode contribution to the thermodynamic entropy of near-extremal black holes in dimensions four, five and six. We consider Einstein gravity coupled to Abelian gauge fields and neutral scalars with an arbitrary potential. For families satisfying the stated near-horizon and small-temperature assumptions, we construct the tensor zero modes, identify their relation to Schwarzian reparameterizations, and prove the cancellation of the explicit matter-dependent terms in their leading eigenvalue shifts. With the stated nonvanishing condition on these shifts, the tensor contribution contains the logarithmic term frac3 2log (T_Hawking/T_q) . The framework accommodates spherical and axial symmetry and flat, Anti-de-Sitter and de-Sitter asymptotics under these conditions. We also discuss the extension to planar black branes and apply the theorem to near-cold Kerr-de-Sitter black holes.</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)127">Journal of High Energy Physics</source>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)127</guid>
-    </item><item>
-      <title>Search for new scalars via X→SH→bb¯bb¯ in proton-proton collisions at s=13 TeV with the ATLAS detector</title>
-      <link>https://doi.org/10.1103/6c4r-w7g2</link>
-      <description>A search is performed for a scalar resonance X decaying into a Standard Model Higgs boson H and an additional scalar S, each decaying into a bottom-antibottom-quark pair, giving a bb¯bb¯ final state. Two event topologies are considered, depending on whether the Higgs boson is reconstructed from a single large-radius jet or from a pair of small-radius jets. The analysis uses proton-proton collision data at s=13 TeV, collected by the ATLAS experiment at the LHC during Run 2, corresponding to an integrated luminosity of 126–136 fb−1 depending on the topology and the associated triggers. The search covers masses of 300 GeV–6 TeV for X and 70 GeV–5 TeV for S. The dominant multijet and tt¯ backgrounds are estimated with a hierarchical model using Gaussian processes and normalizing flows. No significant excess over the Standard Model background expectation is observed. Upper limits at 95% confidence level are set on the production cross section times branching ratio, ranging from 0.7 fb to 2.</description>
-      <source url="https://doi.org/10.1103/6c4r-w7g2">Physical Review D</source>
-      <author>et al.</author>
+      <title>Renormalon subtracted nonrelativistic QCD for heavy hadron systems</title>
+      <link>https://doi.org/10.1103/n6pm-nxzm</link>
+      <description>We present a renormalon-subtracted formulation of potential nonrelativistic quantum chromodynamics (pNRQCD) for precision spectroscopy of heavy hadron systems, combining variational and Green’s function Monte Carlo (VMC/GFMC) methods with static two-and three-body potentials through next-to-next-to-leading order (NNLO) in αs (leading order in 1/mQ). Minimal renormalon subtraction (MRS) systematically sums leading factorially growing terms, thereby stabilizing perturbative convergence and reducing renormalization-scale dependence. We tune charm and bottom quark masses to spin-averaged 1S quarkonium states and predict Ωccc, Ωccb, Ωcbb, and Ωbbb baryon masses, as well as QCD-stable baryons containing top quarks. NNLO MRS results undershoot lattice QCD by 125–175 MeV, a difference we attribute to contributions beyond the static perturbative potentials, including 1/mQ corrections. Applying these methods to unequal-mass fully heavy tetraquarks, we determine the critical heavy-to-light mass r</description>
+      <source url="https://doi.org/10.1103/n6pm-nxzm">Physical Review D</source>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/6c4r-w7g2</guid>
+      <guid isPermaLink="false">https://doi.org/10.1103/n6pm-nxzm</guid>
     </item><item>
       <title>Lattice QCD Determination of the γZ Box Contribution to the Proton Weak Charge</title>
       <link>https://doi.org/10.1103/zk63-p5q3</link>
@@ -89,13 +95,6 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/zk63-p5q3</guid>
     </item><item>
-      <title>Renormalon subtracted nonrelativistic QCD for heavy hadron systems</title>
-      <link>https://doi.org/10.1103/n6pm-nxzm</link>
-      <description>We present a renormalon-subtracted formulation of potential nonrelativistic quantum chromodynamics (pNRQCD) for precision spectroscopy of heavy hadron systems, combining variational and Green’s function Monte Carlo (VMC/GFMC) methods with static two-and three-body potentials through next-to-next-to-leading order (NNLO) in αs (leading order in 1/mQ). Minimal renormalon subtraction (MRS) systematically sums leading factorially growing terms, thereby stabilizing perturbative convergence and reducing renormalization-scale dependence. We tune charm and bottom quark masses to spin-averaged 1S quarkonium states and predict Ωccc, Ωccb, Ωcbb, and Ωbbb baryon masses, as well as QCD-stable baryons containing top quarks. NNLO MRS results undershoot lattice QCD by 125–175 MeV, a difference we attribute to contributions beyond the static perturbative potentials, including 1/mQ corrections. Applying these methods to unequal-mass fully heavy tetraquarks, we determine the critical heavy-to-light mass r</description>
-      <source url="https://doi.org/10.1103/n6pm-nxzm">Physical Review D</source>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/n6pm-nxzm</guid>
-    </item><item>
       <title>Design of ALPHA Phase I: A plasma haloscope for 10–20 GHz postinflation axions</title>
       <link>https://doi.org/10.1103/ym82-2n13</link>
       <description>The axion is a well-motivated hypothetical particle capable of resolving both the strong CP problem and the dark matter mystery, with recent postinflationary cosmological simulations favoring masses above 40 μeV. Plasma haloscopes serve as a promising experimental approach to reach theoretically preferred sensitivities in this mass range. ALPHA, hosted at Yale Wright Laboratory, is an international collaboration developing plasma haloscopes to search for QCD dark matter axions. In this article, we present the detailed design and sensitivity projection for the first phase of the ALPHA experiment, which will search the mass range from 10 to 20 GHz (∼40–80 μeV). This search will make use of wire-array plasma resonators to decouple the physical size from the resonant frequency, a limitation typically faced by traditional microwave cavities, allowing broadband sensitivity approaching KSVZ coupling strengths.</description>
@@ -103,14 +102,6 @@
       <author>et al.</author>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/ym82-2n13</guid>
-    </item><item>
-      <title>Anisotropic response in bilayer graphene for light dark matter detection</title>
-      <link>https://doi.org/10.1103/87vq-rn6f</link>
-      <description>Novel target materials with anisotropic response will play a key role in detecting low-mass dark matter in upcoming experiments. Bilayer graphene is one such material that has been proposed for the detection of sub-MeV mass dark matter particles via electronic excitations. In this work, we calculate scattering rate via a massive mediator in bilayer graphene. With an exposure as small as ∼0.5 mg-year, bilayer graphene can probe new regions of the parameter space. The anisotropic response function of bilayer graphene leads to a sidereal-day modulation in the scattering rate, depending on its orientation with respect to the Galactic dark matter wind. We find significant modulation in the scattering rate for sub-MeV mass dark matter, demonstrating bilayer graphene’s promise for a future experiment. We hope that our work will motivate the community to investigate bilayer graphene as a novel target material, and that it may lead us to discover the particle nature of dark matter.</description>
-      <source url="https://doi.org/10.1103/87vq-rn6f">Physical Review D</source>
-      <author>et al.</author>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/87vq-rn6f</guid>
     </item><item>
       <title>Anisotropic response in bilayer graphene for light dark matter detection</title>
       <link>https://doi.org/10.1103/87vq-rn6f</link>
