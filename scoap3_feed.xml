@@ -5,8 +5,29 @@
     <link>https://repo.scoap3.org/</link>
     <description>20 most recent open-access high-energy physics articles from SCOAP3 with CERN or United States affiliations.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 16:12:41 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:01:14 +0000</lastBuildDate>
     <item>
+      <title>Constraints on neutron-electron quantum dark forces</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)198</link>
+      <description>Interactions induced by dark matter particles which couple bilinearly to standard model particles through quantum fluctuations were termed quantum dark forces by Brax, Fichet, and Pignol, who constrained the mass and couplings of dark scalar, dark vector, and dark fermion bilinear exchange between nucleons. We extend their results to derive new constraints on quantum dark forces from bilinear scalar exchange between neutrons and electrons, using the neutron-electron scattering lengths entering the Particle Data Group average of the neutron charge radius. We specify the effective-field-theory power counting, use the complete one-loop amplitude, show that momentum-independent local interactions are absorbed by the fitted scattering lengths up to a residual from the scalar electron density, which changes the result in the reference fit by less than 0.5% for masses up to 100 eV, and treat the momentum-dependent local interactions of the neutron-electron and of the accompanying neutron-nucl</description>
+      <source url="https://doi.org/10.1007/JHEP12(2026)198">Journal of High Energy Physics</source>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)198</guid>
+    </item><item>
+      <title>Electromagnetic Dirac cogenesis</title>
+      <link>https://doi.org/10.1016/j.physletb.2026.141273</link>
+      <description>We propose a novel cogenesis mechanism by utilising the two-body decay of heavy vector-like fermions to dark matter (DM) χ and right chiral part of light Dirac neutrino νR via the electromagnetic dipole operator. This leads to generation of asymmetry in dark fermion χ as well as νR with the latter getting transferred to left-handed lepton doublets via Yukawa interactions with a neutrinophilic Higgs doublet. While lepton asymmetry is converted into baryon asymmetry of the Universe via electroweak sphalerons, the dark fermion asymmetry results in asymmetric dark matter. Since CP asymmetries in lepton and dark sectors are equal and opposite due to net lepton number conservation, DM mass is restricted to ∼O(1) GeV in the simplest realization of the idea. Long-lived nature of DM keeps indirect detection prospects at gamma-ray telescopes alive while thermalised light Dirac neutrinos lead to observable dark radiation at cosmic microwave background (CMB) experiments. For resonantly enhanced CP</description>
+      <source url="https://doi.org/10.1016/j.physletb.2026.141273">Physics Letters B</source>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1016/j.physletb.2026.141273</guid>
+    </item><item>
+      <title>Spinning the large-charge bootstrap: parity-even operators</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)175</link>
+      <description>We study the large-charge bootstrap in three-dimensional CFTs with a global U (1) symmetry using scalar, current, and stress-tensor probes, restricting to parity-even exchanged operators. Under minimal assumptions, the bootstrap requires at least one Regge trajectory with the dispersion relation of the standard Goldstone mode of the conformal superfluid. With additional assumptions, this trajectory is unique, while all non-Goldstone trajectories contribute only to the scalar-scalar channel at this order.</description>
+      <source url="https://doi.org/10.1007/JHEP12(2026)175">Journal of High Energy Physics</source>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)175</guid>
+    </item><item>
       <title>Acceleration in 3D Einstein-Gauss-Bonnet gravity</title>
       <link>https://doi.org/10.1007/JHEP12(2026)165</link>
       <description>We present a new class of exact solutions in Einstein-Gauss-Bonnet gravity in 2+1 dimensions that generalize the C-metric. This set of metrics equals the C-metric multiplied by a factor which, along with the massless scalar field, depends on a single variable whose value governs the structure of the spacetime. As in Einstein gravity, there are three classes of metrics, but within each class we find six distinct subclasses of solutions. After discussing their basic structure, we concentrate only on one subclass that is locally AdS. In the zero-coupling limit, this subclass of solutions not only remains well-defined and recovers the C-metric but also encompasses two previously unknown representations of the AdS spacetime. Furthermore, we establish the existence of a domain wall and delineate its energy conditions. We also find new classes of solutions of non-constant curvature, whose interpretation remains to be understood.</description>
@@ -73,19 +94,13 @@
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/1m5s-hpnb</guid>
     </item><item>
-      <title>Operator Structure of Power Corrections and Anomalous Scaling in Energy Correlators</title>
-      <link>https://doi.org/10.1103/xk1x-3jmg</link>
-      <description>Energy correlators offer a clean probe of quantum chromodynamics, serving as an ideal laboratory to rigorously investigate nonperturbative power corrections. The recent discovery that linear corrections exhibit a universal anomalous scaling points to a deep, underlying theoretical structure. We uncover the quantum field-theoretic origin of this phenomenon in the energy-energy correlator using light-ray operators. Through an explicit loop calculation, we derive the one-loop anomalous dimension, revealing that the dijet operator must be combined with a specific triple-jet component. This provides a first-principles framework that connects operator theory with high-precision collider phenomenology.</description>
-      <source url="https://doi.org/10.1103/xk1x-3jmg">Physical Review Letters</source>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/xk1x-3jmg</guid>
-    </item><item>
-      <title>Renormalon subtracted nonrelativistic QCD for heavy hadron systems</title>
-      <link>https://doi.org/10.1103/n6pm-nxzm</link>
-      <description>We present a renormalon-subtracted formulation of potential nonrelativistic quantum chromodynamics (pNRQCD) for precision spectroscopy of heavy hadron systems, combining variational and Green’s function Monte Carlo (VMC/GFMC) methods with static two-and three-body potentials through next-to-next-to-leading order (NNLO) in αs (leading order in 1/mQ). Minimal renormalon subtraction (MRS) systematically sums leading factorially growing terms, thereby stabilizing perturbative convergence and reducing renormalization-scale dependence. We tune charm and bottom quark masses to spin-averaged 1S quarkonium states and predict Ωccc, Ωccb, Ωcbb, and Ωbbb baryon masses, as well as QCD-stable baryons containing top quarks. NNLO MRS results undershoot lattice QCD by 125–175 MeV, a difference we attribute to contributions beyond the static perturbative potentials, including 1/mQ corrections. Applying these methods to unequal-mass fully heavy tetraquarks, we determine the critical heavy-to-light mass r</description>
-      <source url="https://doi.org/10.1103/n6pm-nxzm">Physical Review D</source>
+      <title>Search for new scalars via X→SH→bb¯bb¯ in proton-proton collisions at s=13 TeV with the ATLAS detector</title>
+      <link>https://doi.org/10.1103/6c4r-w7g2</link>
+      <description>A search is performed for a scalar resonance X decaying into a Standard Model Higgs boson H and an additional scalar S, each decaying into a bottom-antibottom-quark pair, giving a bb¯bb¯ final state. Two event topologies are considered, depending on whether the Higgs boson is reconstructed from a single large-radius jet or from a pair of small-radius jets. The analysis uses proton-proton collision data at s=13 TeV, collected by the ATLAS experiment at the LHC during Run 2, corresponding to an integrated luminosity of 126–136 fb−1 depending on the topology and the associated triggers. The search covers masses of 300 GeV–6 TeV for X and 70 GeV–5 TeV for S. The dominant multijet and tt¯ backgrounds are estimated with a hierarchical model using Gaussian processes and normalizing flows. No significant excess over the Standard Model background expectation is observed. Upper limits at 95% confidence level are set on the production cross section times branching ratio, ranging from 0.7 fb to 2.</description>
+      <source url="https://doi.org/10.1103/6c4r-w7g2">Physical Review D</source>
+      <author>et al.</author>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/n6pm-nxzm</guid>
+      <guid isPermaLink="false">https://doi.org/10.1103/6c4r-w7g2</guid>
     </item><item>
       <title>Lattice QCD Determination of the γZ Box Contribution to the Proton Weak Charge</title>
       <link>https://doi.org/10.1103/zk63-p5q3</link>
@@ -95,6 +110,13 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/zk63-p5q3</guid>
     </item><item>
+      <title>Renormalon subtracted nonrelativistic QCD for heavy hadron systems</title>
+      <link>https://doi.org/10.1103/n6pm-nxzm</link>
+      <description>We present a renormalon-subtracted formulation of potential nonrelativistic quantum chromodynamics (pNRQCD) for precision spectroscopy of heavy hadron systems, combining variational and Green’s function Monte Carlo (VMC/GFMC) methods with static two-and three-body potentials through next-to-next-to-leading order (NNLO) in αs (leading order in 1/mQ). Minimal renormalon subtraction (MRS) systematically sums leading factorially growing terms, thereby stabilizing perturbative convergence and reducing renormalization-scale dependence. We tune charm and bottom quark masses to spin-averaged 1S quarkonium states and predict Ωccc, Ωccb, Ωcbb, and Ωbbb baryon masses, as well as QCD-stable baryons containing top quarks. NNLO MRS results undershoot lattice QCD by 125–175 MeV, a difference we attribute to contributions beyond the static perturbative potentials, including 1/mQ corrections. Applying these methods to unequal-mass fully heavy tetraquarks, we determine the critical heavy-to-light mass r</description>
+      <source url="https://doi.org/10.1103/n6pm-nxzm">Physical Review D</source>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/n6pm-nxzm</guid>
+    </item><item>
       <title>Design of ALPHA Phase I: A plasma haloscope for 10–20 GHz postinflation axions</title>
       <link>https://doi.org/10.1103/ym82-2n13</link>
       <description>The axion is a well-motivated hypothetical particle capable of resolving both the strong CP problem and the dark matter mystery, with recent postinflationary cosmological simulations favoring masses above 40 μeV. Plasma haloscopes serve as a promising experimental approach to reach theoretically preferred sensitivities in this mass range. ALPHA, hosted at Yale Wright Laboratory, is an international collaboration developing plasma haloscopes to search for QCD dark matter axions. In this article, we present the detailed design and sensitivity projection for the first phase of the ALPHA experiment, which will search the mass range from 10 to 20 GHz (∼40–80 μeV). This search will make use of wire-array plasma resonators to decouple the physical size from the resonant frequency, a limitation typically faced by traditional microwave cavities, allowing broadband sensitivity approaching KSVZ coupling strengths.</description>
@@ -102,14 +124,6 @@
       <author>et al.</author>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/ym82-2n13</guid>
-    </item><item>
-      <title>Anisotropic response in bilayer graphene for light dark matter detection</title>
-      <link>https://doi.org/10.1103/87vq-rn6f</link>
-      <description>Novel target materials with anisotropic response will play a key role in detecting low-mass dark matter in upcoming experiments. Bilayer graphene is one such material that has been proposed for the detection of sub-MeV mass dark matter particles via electronic excitations. In this work, we calculate scattering rate via a massive mediator in bilayer graphene. With an exposure as small as ∼0.5 mg-year, bilayer graphene can probe new regions of the parameter space. The anisotropic response function of bilayer graphene leads to a sidereal-day modulation in the scattering rate, depending on its orientation with respect to the Galactic dark matter wind. We find significant modulation in the scattering rate for sub-MeV mass dark matter, demonstrating bilayer graphene’s promise for a future experiment. We hope that our work will motivate the community to investigate bilayer graphene as a novel target material, and that it may lead us to discover the particle nature of dark matter.</description>
-      <source url="https://doi.org/10.1103/87vq-rn6f">Physical Review D</source>
-      <author>et al.</author>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/87vq-rn6f</guid>
     </item><item>
       <title>Crossover or first-order? Regularization effects in a contact interaction treatment * Supported by the Natural Science Foundation of Jiangsu Province (BK20220122); the National Natural Science Foundation of China (12233002), and the Program of China Scholarship Council (202606190076)</title>
       <link>https://doi.org/10.1088/1674-1137/aea287</link>
