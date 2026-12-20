@@ -5,7 +5,7 @@
     <link>https://repo.scoap3.org/</link>
     <description>20 most recent open-access high-energy physics articles from SCOAP3 with CERN or United States affiliations.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 15:19:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:30:33 +0000</lastBuildDate>
     <item>
       <title>Precision renormalisation and improvement of N f = 3 lattice QCD with Wilson fermions</title>
       <link>https://doi.org/10.1007/JHEP12(2026)218</link>
@@ -57,6 +57,14 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/yqtw-j12t</guid>
     </item><item>
+      <title>Search for charmoniumlike states X in e+e−→γX→D*0D¯*0 at BESIII</title>
+      <link>https://doi.org/10.1103/r1h3-jrtt</link>
+      <description>A search is performed for a state X decaying into D*0D¯*0 produced in the process e+e−→γX using a data sample corresponding to an integrated luminosity of 1667.4 pb−1 collected at s=4.682 GeV with the BESIII detector at the BEPCII. The state X could be one of the C-even states X(4013), ηc(3S), χc0(3P), χc1(3P), or χc2(3P). No significant signal is observed in the corresponding signal region. Upper limits of σe+e−→γX·BrX→D*0D¯*0 at 90% confidence level are provided, where σe+e−→γX represents the cross section of the e+e−→γX process, and BrX→D*0D¯*0 is the branching fraction of the X→D*0D¯*0 process.</description>
+      <source url="https://doi.org/10.1103/r1h3-jrtt">Physical Review D</source>
+      <author>et al.</author>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/r1h3-jrtt</guid>
+    </item><item>
       <title>Constraints on neutron-electron quantum dark forces</title>
       <link>https://doi.org/10.1007/JHEP12(2026)198</link>
       <description>Interactions induced by dark matter particles which couple bilinearly to standard model particles through quantum fluctuations were termed quantum dark forces by Brax, Fichet, and Pignol, who constrained the mass and couplings of dark scalar, dark vector, and dark fermion bilinear exchange between nucleons. We extend their results to derive new constraints on quantum dark forces from bilinear scalar exchange between neutrons and electrons, using the neutron-electron scattering lengths entering the Particle Data Group average of the neutron charge radius. We specify the effective-field-theory power counting, use the complete one-loop amplitude, show that momentum-independent local interactions are absorbed by the fitted scattering lengths up to a residual from the scalar electron density, which changes the result in the reference fit by less than 0.5% for masses up to 100 eV, and treat the momentum-dependent local interactions of the neutron-electron and of the accompanying neutron-nucl</description>
@@ -64,19 +72,26 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)198</guid>
     </item><item>
-      <title>Acceleration in 3D Einstein-Gauss-Bonnet gravity</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)165</link>
-      <description>We present a new class of exact solutions in Einstein-Gauss-Bonnet gravity in 2+1 dimensions that generalize the C-metric. This set of metrics equals the C-metric multiplied by a factor which, along with the massless scalar field, depends on a single variable whose value governs the structure of the spacetime. As in Einstein gravity, there are three classes of metrics, but within each class we find six distinct subclasses of solutions. After discussing their basic structure, we concentrate only on one subclass that is locally AdS. In the zero-coupling limit, this subclass of solutions not only remains well-defined and recovers the C-metric but also encompasses two previously unknown representations of the AdS spacetime. Furthermore, we establish the existence of a domain wall and delineate its energy conditions. We also find new classes of solutions of non-constant curvature, whose interpretation remains to be understood.</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)165">Journal of High Energy Physics</source>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)165</guid>
-    </item><item>
       <title>Isolated critical points for Scherk-Schwarz compactifications of M-theory</title>
       <link>https://doi.org/10.1007/JHEP12(2026)172</link>
       <description>We consider Scherk-Schwarz compactifications of M-theory (toroidal compactifications with a non-trivial spin structure) in various dimensions and find isolated critical points of the potential on the moduli space. We demonstrate this by identifying the unbroken duality group and finding isolated points on the moduli spaces which are fixed by elements of the unbroken duality group. We work out concrete examples involving compactifications down to d = 8, 6, 5 and 4 spacetime dimensions. We also conjecture a duality covariant anomaly cancellation condition for M-theory on T orbifolded by discrete ℤ symmetries acting as phases on the charge lattice. This anomaly cancellation condition generalizes the level matching requirement for perturbative string orbifolds.</description>
       <source url="https://doi.org/10.1007/JHEP12(2026)172">Journal of High Energy Physics</source>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)172</guid>
+    </item><item>
+      <title>Spinning the large-charge bootstrap: parity-even operators</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)175</link>
+      <description>We study the large-charge bootstrap in three-dimensional CFTs with a global U (1) symmetry using scalar, current, and stress-tensor probes, restricting to parity-even exchanged operators. Under minimal assumptions, the bootstrap requires at least one Regge trajectory with the dispersion relation of the standard Goldstone mode of the conformal superfluid. With additional assumptions, this trajectory is unique, while all non-Goldstone trajectories contribute only to the scalar-scalar channel at this order.</description>
+      <source url="https://doi.org/10.1007/JHEP12(2026)175">Journal of High Energy Physics</source>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)175</guid>
+    </item><item>
+      <title>Acceleration in 3D Einstein-Gauss-Bonnet gravity</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)165</link>
+      <description>We present a new class of exact solutions in Einstein-Gauss-Bonnet gravity in 2+1 dimensions that generalize the C-metric. This set of metrics equals the C-metric multiplied by a factor which, along with the massless scalar field, depends on a single variable whose value governs the structure of the spacetime. As in Einstein gravity, there are three classes of metrics, but within each class we find six distinct subclasses of solutions. After discussing their basic structure, we concentrate only on one subclass that is locally AdS. In the zero-coupling limit, this subclass of solutions not only remains well-defined and recovers the C-metric but also encompasses two previously unknown representations of the AdS spacetime. Furthermore, we establish the existence of a domain wall and delineate its energy conditions. We also find new classes of solutions of non-constant curvature, whose interpretation remains to be understood.</description>
+      <source url="https://doi.org/10.1007/JHEP12(2026)165">Journal of High Energy Physics</source>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)165</guid>
     </item><item>
       <title>Crystal melting, triality and partition functions for toric Calabi-Yau fourfolds</title>
       <link>https://doi.org/10.1007/JHEP12(2026)161</link>
