@@ -5,8 +5,39 @@
     <link>https://repo.scoap3.org/</link>
     <description>20 most recent open-access high-energy physics articles from SCOAP3 with CERN or United States affiliations.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 15:30:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 19:38:40 +0000</lastBuildDate>
     <item>
+      <title>Bare effective potential and Goldstone boson antiresummation</title>
+      <link>https://doi.org/10.1103/zysw-bfk7</link>
+      <description>I discuss the evaluation of the effective potential and related quantities starting from bare perturbation theory followed by MS¯ renormalization. The advantages of this method include a simple new way of avoiding infrared problems associated with Goldstone bosons, by treating their bare squared masses as two-point interaction vertices instead of incorporating them into the propagators. Thus, only positive integer powers of the Goldstone-boson squared masses appear at every stage of calculation, avoiding the imaginary parts and singularities encountered in intermediate steps of previous resummation methods for the minimization conditions. This Goldstone boson antiresummation approach is implemented using simple rules provided through three-loop order in terms of the master vacuum integrals. Explicit results are given for the Standard Model at three-loop order. The method is shown to give effective potential minimization conditions that are consistent with previous resummation methods, </description>
+      <source url="https://doi.org/10.1103/zysw-bfk7">Physical Review D</source>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/zysw-bfk7</guid>
+    </item><item>
+      <title>Search for e+e−→π0K+K−J/ψ at s=4.26−4.95 GeV</title>
+      <link>https://doi.org/10.1103/sdyw-vq2h</link>
+      <description>Using e+e− collision data collected with the BESIII detector at 27 center-of-mass energies between 4.26 and 4.95 GeV corresponding to a total integrated luminosity of 13.0 fb−1, we report the first search for the process e+e−→π0K+K−J/ψ. We additionally probe the cross section spectra for potential charmoniumlike vector states and invariant mass distributions for intermediate Zc/Zcs state signals, and find no resonant structures consistent with these exotic candidates. Given the absence of observed resonant signals, upper limits at the 90% confidence level are determined for the Born cross sections, along with their best-fit values, as well as for the production of the intermediate states.</description>
+      <source url="https://doi.org/10.1103/sdyw-vq2h">Physical Review D</source>
+      <author>et al.</author>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/sdyw-vq2h</guid>
+    </item><item>
+      <title>Search for heavy Hγ and Zγ resonances with a bottom quark-antiquark pair in the final state in proton-proton collisions at s=13 TeV</title>
+      <link>https://doi.org/10.1103/lwf7-ysl7</link>
+      <description>A search is presented for heavy resonances decaying into a Higgs boson (H) or a Z boson and a photon (γ), with the H or Z bosons decaying to a bottom quark–antiquark pair (bb¯). The analysis is performed using proton–proton collision data at s=13 TeV collected by the CMS experiment at the CERN Large Hadron Collider, corresponding to an integrated luminosity of 138 fb−1. The analyzed events contain a photon and a massive, large-radius jet originating from a Lorentz-boosted bb¯ system. An advanced transformer-based algorithm classifies jets according to their substructure and quark flavors, forming a tagger that identifies jets as candidates for H/Z→bb¯ decays. A set of parametric functions is used to fit the photon-jet invariant mass spectrum and to extract potential signals. No significant excess is observed above the standard model expectations. The results set upper limits at 95% confidence level on the product of the cross section and the branching fraction as functions of resonance</description>
+      <source url="https://doi.org/10.1103/lwf7-ysl7">Physical Review D</source>
+      <author>et al.</author>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/lwf7-ysl7</guid>
+    </item><item>
+      <title>The Higgs boson through the lens of electroweak precision data</title>
+      <link>https://doi.org/10.1140/epjc/s10052-026-16531-0</link>
+      <description>The global electroweak fit tests the quantum structure of the Standard Model by confronting precision measurements with high-order theoretical predictions. This paper presents an updated Gfitter analysis using the latest experimental inputs, notably the new world average of the W-boson mass, and state-of-the-art theoretical calculations. The fit yields indirect determinations of precision observables, including the W and Higgs-boson masses, the top-quark mass, and the effective leptonic weak mixing angle, confirming the remarkable internal consistency of the Standard Model. The analysis is further extended to the Higgs sector by combining ATLAS and CMS signal-strength measurements with electroweak precision data in the kappa framework. The resulting electroweak constraints on the Higgs couplings to vector bosons allow a determination of the total Higgs-boson width with a precision of about 10% or better within a leading-logarithmic oblique interpretation, and provide bounds on invisibl</description>
+      <source url="https://doi.org/10.1140/epjc/s10052-026-16531-0">European Physical Journal C</source>
+      <author>et al.</author>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1140/epjc/s10052-026-16531-0</guid>
+    </item><item>
       <title>Precision renormalisation and improvement of N f = 3 lattice QCD with Wilson fermions</title>
       <link>https://doi.org/10.1007/JHEP12(2026)218</link>
       <description>We renormalise (and improve) the flavour non-singlet axial current, pseudo-scalar density, vector current and tensor current, as well as quark masses, in O(a) improved lattice QCD with three massless flavours and lattice spacings down to 0.01 fm. To this end, we tune a number of lattices with Schrödinger functional boundary conditions and resolutions 8 ≤ L/a ≤ 64 to lines of constant physics with massless quarks and fixed gradient flow coupling overlineg_GF^2(L_i) , i = 0, 1, 2, corresponding to L ≈ 0.25 fm, L = 2L and L = 4L . We further renormalise and improve the quark mass of additional heavy quarks for use in the B-physics programme of the collaboration [1]. Our results enable first-principles strategies for solving multi-scale problems involving, e.g., the b-quark mass [2] or a large temperature [3]. Comparing also to other determinations of the axial and vector current renormalisation constants Z , Z , we have a precise confirmation of how renormalisation and the restoration of </description>
@@ -57,27 +88,12 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/yqtw-j12t</guid>
     </item><item>
-      <title>Search for charmoniumlike states X in e+e−→γX→D*0D¯*0 at BESIII</title>
-      <link>https://doi.org/10.1103/r1h3-jrtt</link>
-      <description>A search is performed for a state X decaying into D*0D¯*0 produced in the process e+e−→γX using a data sample corresponding to an integrated luminosity of 1667.4 pb−1 collected at s=4.682 GeV with the BESIII detector at the BEPCII. The state X could be one of the C-even states X(4013), ηc(3S), χc0(3P), χc1(3P), or χc2(3P). No significant signal is observed in the corresponding signal region. Upper limits of σe+e−→γX·BrX→D*0D¯*0 at 90% confidence level are provided, where σe+e−→γX represents the cross section of the e+e−→γX process, and BrX→D*0D¯*0 is the branching fraction of the X→D*0D¯*0 process.</description>
-      <source url="https://doi.org/10.1103/r1h3-jrtt">Physical Review D</source>
-      <author>et al.</author>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/r1h3-jrtt</guid>
-    </item><item>
       <title>Constraints on neutron-electron quantum dark forces</title>
       <link>https://doi.org/10.1007/JHEP12(2026)198</link>
       <description>Interactions induced by dark matter particles which couple bilinearly to standard model particles through quantum fluctuations were termed quantum dark forces by Brax, Fichet, and Pignol, who constrained the mass and couplings of dark scalar, dark vector, and dark fermion bilinear exchange between nucleons. We extend their results to derive new constraints on quantum dark forces from bilinear scalar exchange between neutrons and electrons, using the neutron-electron scattering lengths entering the Particle Data Group average of the neutron charge radius. We specify the effective-field-theory power counting, use the complete one-loop amplitude, show that momentum-independent local interactions are absorbed by the fitted scattering lengths up to a residual from the scalar electron density, which changes the result in the reference fit by less than 0.5% for masses up to 100 eV, and treat the momentum-dependent local interactions of the neutron-electron and of the accompanying neutron-nucl</description>
       <source url="https://doi.org/10.1007/JHEP12(2026)198">Journal of High Energy Physics</source>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)198</guid>
-    </item><item>
-      <title>Isolated critical points for Scherk-Schwarz compactifications of M-theory</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)172</link>
-      <description>We consider Scherk-Schwarz compactifications of M-theory (toroidal compactifications with a non-trivial spin structure) in various dimensions and find isolated critical points of the potential on the moduli space. We demonstrate this by identifying the unbroken duality group and finding isolated points on the moduli spaces which are fixed by elements of the unbroken duality group. We work out concrete examples involving compactifications down to d = 8, 6, 5 and 4 spacetime dimensions. We also conjecture a duality covariant anomaly cancellation condition for M-theory on T orbifolded by discrete ℤ symmetries acting as phases on the charge lattice. This anomaly cancellation condition generalizes the level matching requirement for perturbative string orbifolds.</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)172">Journal of High Energy Physics</source>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)172</guid>
     </item><item>
       <title>Spinning the large-charge bootstrap: parity-even operators</title>
       <link>https://doi.org/10.1007/JHEP12(2026)175</link>
@@ -92,20 +108,6 @@
       <source url="https://doi.org/10.1007/JHEP12(2026)165">Journal of High Energy Physics</source>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)165</guid>
-    </item><item>
-      <title>Crystal melting, triality and partition functions for toric Calabi-Yau fourfolds</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)161</link>
-      <description>We extend the study of the recently introduced crystal melting models associated to toric Calabi-Yau 4-folds in several directions. In particular, we investigate in greater detail the structure of these models for general toric CY 4-folds and framing configurations, using the explicit example of Q to illustrate our ideas. To this end, we develop an efficient algorithm for constructing crystals based on periodic quivers. A central goal of this work is to understand the behavior of crystals and their partition functions under triality. We analyze the evolution of crystals along periodic triality cascades and generate detailed data for these systems, including Hasse diagrams, partition functions, and the multiplicities of melting configurations. We introduce the notion of stable variables and show that they lead to the stabilization of the partition functions along cascades. Finally, we define the profile of the crystal partition function and observe that, when expressed in terms of stabl</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)161">Journal of High Energy Physics</source>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)161</guid>
-    </item><item>
-      <title>Flux vacua near the boundary of large complex structure</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)163</link>
-      <description>Three-form fluxes generate a potential for the complex structure moduli in type IIB string compactifications on Calabi-Yau threefolds. In the large complex structure patch, the potential consists of a perturbative contribution and a convergent series of instanton corrections. We present examples of vacua near the boundary of large complex structure, where the minimum of the potential is essentially determined by the perturbative contribution and the first instanton correction, while the effect of all higher instantons is negligible. This phenomenon occurs when fluxes are such that the magnitude of the perturbative potential in certain directions in moduli space is of the same size as the first instanton contribution. Analysing an ensemble of flux vacua, we find that this phenomenon is statistically quite common. We also discover more subtle phenomena where instanton terms affect the multiplicity of the solutions and induce monodromy shifts.</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)163">Journal of High Energy Physics</source>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)163</guid>
     </item><item>
       <title>Measurement of Inclusive Charged-Current ν¯μ Scattering on C, CH, Fe, and Pb at ⟨Eν¯⟩∼6 GeV with MINERvA</title>
       <link>https://doi.org/10.1103/n7s9-8btb</link>
@@ -122,20 +124,6 @@
       <author>et al.</author>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/dgc1-f2pz</guid>
-    </item><item>
-      <title>Automatic detection of fast oscillations of dark matter scalar field and updated cosmological constraints on QCDM</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)155</link>
-      <description>It is well known that a scalar field dark matter with a quadratic potential undergoes fast oscillations when the time period represented by the mass scale in the Klein-Gordon equation becomes much smaller than that set by the Hubble parameter. This makes a solution to the equation numerically intractable. Many works in the literature have addressed the problem by either switching between solving the Klein-Gordon equation in the well-behaved regime to solving the fluid equations at the onset of oscillations, or by introducing a new set of variables that can absorb these oscillations. Despite being successful, these techniques rely on an estimate of when the oscillations start. For large scale scans of a model’s parameter space, this can become cumbersome. Furthermore, the techniques have been used mainly for non-interacting dark matter models. In this work, we introduce an averaging technique with an automatic detection of the onset of oscillations, capable of capturing the non-interact</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)155">Journal of High Energy Physics</source>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)155</guid>
-    </item><item>
-      <title>Global fixed point potentials in the Abelian Higgs model with N flavors</title>
-      <link>https://doi.org/10.1103/1m5s-hpnb</link>
-      <description>The existence of charged fixed points in the Abelian Higgs model with N flavors in d dimensions is studied using the functional renormalization group. We numerically solve the coupled fixed point equations for the scale dependent charge and the nonperturbative effective potential for the scalar field. We show that the ε=4−d expansion, famously successful in theories with O(N) symmetry, fails to produce reliable results when taking the ε→1 limit. By determining global fixed point potentials, it is shown that the critical flavor number at which charged fixed points appear is modified significantly compared to the perturbative treatment. In d=3, signs of a richer fixed point structure with presumably multicritical fixed points are also found. Discussions include subtleties of the gauge fixing and the corresponding modified Ward-Takahashi identities, including the possibility of a nonzero dimensionless photon mass at the infrared fixed point.</description>
-      <source url="https://doi.org/10.1103/1m5s-hpnb">Physical Review D</source>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/1m5s-hpnb</guid>
     </item><item>
       <title>Crossover or first-order? Regularization effects in a contact interaction treatment * Supported by the Natural Science Foundation of Jiangsu Province (BK20220122); the National Natural Science Foundation of China (12233002), and the Program of China Scholarship Council (202606190076)</title>
       <link>https://doi.org/10.1088/1674-1137/aea287</link>
