@@ -5,22 +5,28 @@
     <link>https://repo.scoap3.org/</link>
     <description>20 most recent open-access high-energy physics articles from SCOAP3 with CERN or United States affiliations.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 19:38:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:21:15 +0000</lastBuildDate>
     <item>
-      <title>Bare effective potential and Goldstone boson antiresummation</title>
-      <link>https://doi.org/10.1103/zysw-bfk7</link>
-      <description>I discuss the evaluation of the effective potential and related quantities starting from bare perturbation theory followed by MS¯ renormalization. The advantages of this method include a simple new way of avoiding infrared problems associated with Goldstone bosons, by treating their bare squared masses as two-point interaction vertices instead of incorporating them into the propagators. Thus, only positive integer powers of the Goldstone-boson squared masses appear at every stage of calculation, avoiding the imaginary parts and singularities encountered in intermediate steps of previous resummation methods for the minimization conditions. This Goldstone boson antiresummation approach is implemented using simple rules provided through three-loop order in terms of the master vacuum integrals. Explicit results are given for the Standard Model at three-loop order. The method is shown to give effective potential minimization conditions that are consistent with previous resummation methods, </description>
-      <source url="https://doi.org/10.1103/zysw-bfk7">Physical Review D</source>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/zysw-bfk7</guid>
+      <title>On the temperature dependence of quasinormal modes in SYK and holography</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)220</link>
+      <description>It was recently found that the quasinormal modes (or Ruelle-Pollicott resonances) of the SYK model at infinite temperature form a Christmas tree shape, reminiscent of AdS black holes. We generalise this computation to finite temperature, allowing us to continuously connect the infinite temperature results to the low temperature regime dual to JT gravity. We contrast the movement of the quasinormal modes with a few examples: various AdS black holes, dynamical phase transitions, and the large p SYK chain. We find that the relaxation rate increases monotonically with temperature only at strong coupling, corresponding to the gravitational regime. Byproducts of our investigations are new results on operator growth that may be of independent interest.</description>
+      <source url="https://doi.org/10.1007/JHEP12(2026)220">Journal of High Energy Physics</source>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)220</guid>
     </item><item>
-      <title>Search for e+e−→π0K+K−J/ψ at s=4.26−4.95 GeV</title>
-      <link>https://doi.org/10.1103/sdyw-vq2h</link>
-      <description>Using e+e− collision data collected with the BESIII detector at 27 center-of-mass energies between 4.26 and 4.95 GeV corresponding to a total integrated luminosity of 13.0 fb−1, we report the first search for the process e+e−→π0K+K−J/ψ. We additionally probe the cross section spectra for potential charmoniumlike vector states and invariant mass distributions for intermediate Zc/Zcs state signals, and find no resonant structures consistent with these exotic candidates. Given the absence of observed resonant signals, upper limits at the 90% confidence level are determined for the Born cross sections, along with their best-fit values, as well as for the production of the intermediate states.</description>
-      <source url="https://doi.org/10.1103/sdyw-vq2h">Physical Review D</source>
-      <author>et al.</author>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/sdyw-vq2h</guid>
+      <title>Bosonic contribution to parity-violating Møller scattering at NNLO</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)224</link>
+      <description>We calculate the dominant bosonic two-loop virtual electroweak corrections to parity-violating Møller scattering at low energies. The electron effective weak charge is extracted from the polarization asymmetry, retaining all contributions that are enhanced by (1−4 sin θ ) or ln^2(M_W,Z^2/Q^2) relative to the tree-level contribution. Analytical results are obtained using the expansion by regions method in the low-energy limit Q^2ll M_W,Z^2 . Within this approximation, the dominant two-loop bosonic corrections shift the electron effective weak charge (or equivalently the polarization asymmetry) by 0.3%. We examine the origin of the leading contributions to this result and assess the remaining theoretical uncertainty from purely bosonic contributions for the MOLLER experiment to about 0.1%.</description>
+      <source url="https://doi.org/10.1007/JHEP12(2026)224">Journal of High Energy Physics</source>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)224</guid>
+    </item><item>
+      <title>Erratum to: Gravitational potential and galaxy rotation curves in multi-fractional spacetimes</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)228</link>
+      <description>A correction to this paper has been published: https://doi.org/10.1007/JHEP08(2022)024</description>
+      <source url="https://doi.org/10.1007/JHEP12(2026)228">Journal of High Energy Physics</source>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)228</guid>
     </item><item>
       <title>Search for heavy Hγ and Zγ resonances with a bottom quark-antiquark pair in the final state in proton-proton collisions at s=13 TeV</title>
       <link>https://doi.org/10.1103/lwf7-ysl7</link>
@@ -29,6 +35,29 @@
       <author>et al.</author>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/lwf7-ysl7</guid>
+    </item><item>
+      <title>Bare effective potential and Goldstone boson antiresummation</title>
+      <link>https://doi.org/10.1103/zysw-bfk7</link>
+      <description>I discuss the evaluation of the effective potential and related quantities starting from bare perturbation theory followed by MS¯ renormalization. The advantages of this method include a simple new way of avoiding infrared problems associated with Goldstone bosons, by treating their bare squared masses as two-point interaction vertices instead of incorporating them into the propagators. Thus, only positive integer powers of the Goldstone-boson squared masses appear at every stage of calculation, avoiding the imaginary parts and singularities encountered in intermediate steps of previous resummation methods for the minimization conditions. This Goldstone boson antiresummation approach is implemented using simple rules provided through three-loop order in terms of the master vacuum integrals. Explicit results are given for the Standard Model at three-loop order. The method is shown to give effective potential minimization conditions that are consistent with previous resummation methods, </description>
+      <source url="https://doi.org/10.1103/zysw-bfk7">Physical Review D</source>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/zysw-bfk7</guid>
+    </item><item>
+      <title>Confinement transition to gravitational waves in the one-flavor SU(4) hyperstealth dark matter theory</title>
+      <link>https://doi.org/10.1103/x8tn-vtsl</link>
+      <description>The thermodynamics of the SU(4) gauge theory with a single flavor of fundamental quarks is analyzed on the lattice with dynamical fermion simulations, which is the low-energy sector of a realistic, strongly interacting dark matter model—hyperstealth dark matter. The gravitational wave spectrum from the first-order confinement transition in the early Universe is further calculated, where the effect of the dark sea quarks, which decrease the interface tension in the effective potential of the Polyakov loop, is shown numerically to lower the gravitational wave amplitude.</description>
+      <source url="https://doi.org/10.1103/x8tn-vtsl">Physical Review D</source>
+      <author>et al.</author>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/x8tn-vtsl</guid>
+    </item><item>
+      <title>Search for e+e−→π0K+K−J/ψ at s=4.26−4.95 GeV</title>
+      <link>https://doi.org/10.1103/sdyw-vq2h</link>
+      <description>Using e+e− collision data collected with the BESIII detector at 27 center-of-mass energies between 4.26 and 4.95 GeV corresponding to a total integrated luminosity of 13.0 fb−1, we report the first search for the process e+e−→π0K+K−J/ψ. We additionally probe the cross section spectra for potential charmoniumlike vector states and invariant mass distributions for intermediate Zc/Zcs state signals, and find no resonant structures consistent with these exotic candidates. Given the absence of observed resonant signals, upper limits at the 90% confidence level are determined for the Born cross sections, along with their best-fit values, as well as for the production of the intermediate states.</description>
+      <source url="https://doi.org/10.1103/sdyw-vq2h">Physical Review D</source>
+      <author>et al.</author>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/sdyw-vq2h</guid>
     </item><item>
       <title>The Higgs boson through the lens of electroweak precision data</title>
       <link>https://doi.org/10.1140/epjc/s10052-026-16531-0</link>
@@ -74,6 +103,14 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1088/1674-1137/aeb3f7</guid>
     </item><item>
+      <title>Search for charmoniumlike states X in e+e−→γX→D*0D¯*0 at BESIII</title>
+      <link>https://doi.org/10.1103/r1h3-jrtt</link>
+      <description>A search is performed for a state X decaying into D*0D¯*0 produced in the process e+e−→γX using a data sample corresponding to an integrated luminosity of 1667.4 pb−1 collected at s=4.682 GeV with the BESIII detector at the BEPCII. The state X could be one of the C-even states X(4013), ηc(3S), χc0(3P), χc1(3P), or χc2(3P). No significant signal is observed in the corresponding signal region. Upper limits of σe+e−→γX·BrX→D*0D¯*0 at 90% confidence level are provided, where σe+e−→γX represents the cross section of the e+e−→γX process, and BrX→D*0D¯*0 is the branching fraction of the X→D*0D¯*0 process.</description>
+      <source url="https://doi.org/10.1103/r1h3-jrtt">Physical Review D</source>
+      <author>et al.</author>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/r1h3-jrtt</guid>
+    </item><item>
       <title>Complex CFTs: Holography and interfaces</title>
       <link>https://doi.org/10.1103/k3tq-m7gc</link>
       <description>We investigate complex conformal field theories and interfaces between such theories, using methods of holography and two dimensional CFT. We use holography to prove the Im-flip property of complex conjugate CFTs. We construct a complex Janus solution and calculate some holographic observables. Complex RG-flow interfaces are obtained numerically. On the CFT side, complex interfaces are constructed for free boson CFTs with and without background charge. Boundary states are constructed, and transmission and reflection coefficients are calculated in both cases.</description>
@@ -88,6 +125,14 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/yqtw-j12t</guid>
     </item><item>
+      <title>Search for charmoniumlike states X in e+e−→γX→D*0D¯*0 at BESIII</title>
+      <link>https://doi.org/10.1103/r1h3-jrtt</link>
+      <description>A search is performed for a state X decaying into D*0D¯*0 produced in the process e+e−→γX using a data sample corresponding to an integrated luminosity of 1667.4 pb−1 collected at s=4.682 GeV with the BESIII detector at the BEPCII. The state X could be one of the C-even states X(4013), ηc(3S), χc0(3P), χc1(3P), or χc2(3P). No significant signal is observed in the corresponding signal region. Upper limits of σe+e−→γX·BrX→D*0D¯*0 at 90% confidence level are provided, where σe+e−→γX represents the cross section of the e+e−→γX process, and BrX→D*0D¯*0 is the branching fraction of the X→D*0D¯*0 process.</description>
+      <source url="https://doi.org/10.1103/r1h3-jrtt">Physical Review D</source>
+      <author>et al.</author>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/r1h3-jrtt</guid>
+    </item><item>
       <title>Constraints on neutron-electron quantum dark forces</title>
       <link>https://doi.org/10.1007/JHEP12(2026)198</link>
       <description>Interactions induced by dark matter particles which couple bilinearly to standard model particles through quantum fluctuations were termed quantum dark forces by Brax, Fichet, and Pignol, who constrained the mass and couplings of dark scalar, dark vector, and dark fermion bilinear exchange between nucleons. We extend their results to derive new constraints on quantum dark forces from bilinear scalar exchange between neutrons and electrons, using the neutron-electron scattering lengths entering the Particle Data Group average of the neutron charge radius. We specify the effective-field-theory power counting, use the complete one-loop amplitude, show that momentum-independent local interactions are absorbed by the fitted scattering lengths up to a residual from the scalar electron density, which changes the result in the reference fit by less than 0.5% for masses up to 100 eV, and treat the momentum-dependent local interactions of the neutron-electron and of the accompanying neutron-nucl</description>
@@ -95,35 +140,12 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)198</guid>
     </item><item>
-      <title>Spinning the large-charge bootstrap: parity-even operators</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)175</link>
-      <description>We study the large-charge bootstrap in three-dimensional CFTs with a global U (1) symmetry using scalar, current, and stress-tensor probes, restricting to parity-even exchanged operators. Under minimal assumptions, the bootstrap requires at least one Regge trajectory with the dispersion relation of the standard Goldstone mode of the conformal superfluid. With additional assumptions, this trajectory is unique, while all non-Goldstone trajectories contribute only to the scalar-scalar channel at this order.</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)175">Journal of High Energy Physics</source>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)175</guid>
-    </item><item>
-      <title>Acceleration in 3D Einstein-Gauss-Bonnet gravity</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)165</link>
-      <description>We present a new class of exact solutions in Einstein-Gauss-Bonnet gravity in 2+1 dimensions that generalize the C-metric. This set of metrics equals the C-metric multiplied by a factor which, along with the massless scalar field, depends on a single variable whose value governs the structure of the spacetime. As in Einstein gravity, there are three classes of metrics, but within each class we find six distinct subclasses of solutions. After discussing their basic structure, we concentrate only on one subclass that is locally AdS. In the zero-coupling limit, this subclass of solutions not only remains well-defined and recovers the C-metric but also encompasses two previously unknown representations of the AdS spacetime. Furthermore, we establish the existence of a domain wall and delineate its energy conditions. We also find new classes of solutions of non-constant curvature, whose interpretation remains to be understood.</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)165">Journal of High Energy Physics</source>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)165</guid>
-    </item><item>
-      <title>Measurement of Inclusive Charged-Current ν¯μ Scattering on C, CH, Fe, and Pb at ⟨Eν¯⟩∼6 GeV with MINERvA</title>
-      <link>https://doi.org/10.1103/n7s9-8btb</link>
-      <description>We report MINERvA’s first measurement of inclusive charged-current ν¯μ cross sections on carbon, hydrocarbon, iron, and lead, and their ratios to the cross section on hydrocarbon, as functions of the antimuon transverse momentum pT. Using a wideband ν¯μ beam with mean energy ∼6 GeV, these measurements probe all interaction modes, including the transition from resonance production to deep-inelastic scattering. The total uncertainties are typically 5%–10% for the absolute cross sections and 2%–5% for the ratios. Comparisons with multiple neutrino interaction models reveal significant discrepancies in the pT dependence, particularly for heavier nuclei. The disagreements are most pronounced at low pT but extend across the full pT range, indicating missing or mismodeled nuclear effects.</description>
-      <source url="https://doi.org/10.1103/n7s9-8btb">Physical Review Letters</source>
-      <author>et al.</author>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/n7s9-8btb</guid>
-    </item><item>
-      <title>Pionic Gluons from Global QCD Analysis of Experimental and Lattice Data</title>
-      <link>https://doi.org/10.1103/dgc1-f2pz</link>
-      <description>We perform the first global QCD analysis of parton distribution functions (PDFs) in the pion, with lattice QCD data on gluonic pseudo-Ioffe-time distributions fitted simultaneously with experimental Drell-Yan and leading neutron electroproduction data. Inclusion of the lattice results with parametrized systematic corrections significantly reduces the uncertainties on the gluon PDF at parton momentum fractions x≳0.2, revealing a higher gluon density in the pion at large x than in the proton. The similar gluon momentum fractions in the pion and proton further suggest a relative suppression of the pion gluon density at small x.</description>
-      <source url="https://doi.org/10.1103/dgc1-f2pz">Physical Review Letters</source>
-      <author>et al.</author>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/dgc1-f2pz</guid>
+      <title>Crossover or first-order? Regularization effects in a contact interaction treatment * Supported by the Natural Science Foundation of Jiangsu Province (BK20220122); the National Natural Science Foundation of China (12233002), and the Program of China Scholarship Council (202606190076)</title>
+      <link>https://doi.org/10.1088/1674-1137/aea287</link>
+      <description>The equation of state of hot and dense, strongly interacting quark matter plays a fundamental role in many areas. However, owing to the nonperturbative nature of strong interactions, a reliable treatment remains under debate. We use a symmetry-preserving treatment of a vector otimes vector contact interaction to study related issues at nonzero temperature or quark chemical potential, and we carefully compare a three-momentum cutoff with a proper-time regularization scheme. The numerical results show that the character of the phase transition in the present model depends sensitively on the regularization scheme and parameter choices.</description>
+      <source url="https://doi.org/10.1088/1674-1137/aea287">Chinese Physics C</source>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1088/1674-1137/aea287</guid>
     </item><item>
       <title>Crossover or first-order? Regularization effects in a contact interaction treatment * Supported by the Natural Science Foundation of Jiangsu Province (BK20220122); the National Natural Science Foundation of China (12233002), and the Program of China Scholarship Council (202606190076)</title>
       <link>https://doi.org/10.1088/1674-1137/aea287</link>
