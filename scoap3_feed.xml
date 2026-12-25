@@ -5,8 +5,45 @@
     <link>https://repo.scoap3.org/</link>
     <description>20 most recent open-access high-energy physics articles from SCOAP3 with CERN or United States affiliations.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 16:58:51 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 16:59:25 +0000</lastBuildDate>
     <item>
+      <title>Observation of the electromagnetic Dalitz transition J/ψ→e+e−ηc</title>
+      <link>https://doi.org/10.1103/87zn-csfc</link>
+      <description>Using (10.087±0.044)×109 J/ψ events collected with the BESIII detector at the e+e− BEPCII collider, we present the first observation of the electromagnetic Dalitz decay J/ψ→e+e−ηc. The relative branching fraction R≡Γ(J/ψ→e+e−ηc)Γ(J/ψ→γηc) is determined to be (0.65±0.02stat±0.07sys)%, where the first uncertainty is statistical and the second systematic. The q2-dependent form factors are also extracted, and no significant deviation from the theoretical prediction is seen.</description>
+      <source url="https://doi.org/10.1103/87zn-csfc">Physical Review D</source>
+      <author>et al.</author>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/87zn-csfc</guid>
+    </item><item>
+      <title>Fuzzy sphere as a black hole in the IKKT matrix model: An assessment</title>
+      <link>https://doi.org/10.1103/bcdg-cjzj</link>
+      <description>Black-hole thermodynamics has been reproduced with considerable success from the Banks-Fischler-Shenker-Susskind matrix model, but the corresponding test in the closely related Ishibashi-Kawai-Kitazawa-Tsuchiya (IKKT) matrix model has awaited its recently proposed finite-temperature formulation, within which we investigate this correspondence. Introducing a cubic Myers term, we compute the complete one-loop thermodynamics—free energy, internal energy, entropy, and heat capacity—of a fuzzy S2 background and compare against the D0 and D2 black holes as the closest available reference points, since no gravitational dual is known for this specific background. The power of N in the entropy depends on the large-N prescription: it is O(N2) at fixed physical radius, as for the D0 and D2 black holes, but not at fixed Myers coupling, where the limits N→∞ and T→0 do not commute. The power of N is, therefore, not by itself an unambiguous test of a black-hole interpretation. We further find no intr</description>
+      <source url="https://doi.org/10.1103/bcdg-cjzj">Physical Review D</source>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/bcdg-cjzj</guid>
+    </item><item>
+      <title>Lepton g−2 nonuniversality of hadronic contributions and a sub-GeV window to new physics</title>
+      <link>https://doi.org/10.1103/mbrg-yvg1</link>
+      <description>We propose the linear combination of the anomalous magnetic moments of the muon and electron, aμ−e≡aμ−(mμ/me)2ae, as a natural low-energy window quantity that may directly probe the current discrepancy between the data-driven and lattice-QCD evaluations of hadronic contributions. The rescaling ensures an exact cancellation of the leading short-range (mℓ2-scaling) effects, thereby improving the UV behavior. Because entire classes of contributions cancel identically—not merely in variance—the combination is predictable in chiral perturbation theory with no free low-energy constant, and it isolates flavor-nonuniversal new physics. The hadronic-vacuum-polarization effect in aμ−eHVP, together with its uncertainty, is reduced as compared to aμHVP by ∼85%. This is promising for tests of new physics with some degree of flavor nonuniversality, conditional on significant improvements in the measurements of ae and α.</description>
+      <source url="https://doi.org/10.1103/mbrg-yvg1">Physical Review D</source>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/mbrg-yvg1</guid>
+    </item><item>
+      <title>Unified description of color-electric and color-magnetic strings in hybrid vacua of N=2 supersymmetric QCD</title>
+      <link>https://doi.org/10.1103/ygcg-tz3v</link>
+      <description>We study non-Abelian strings supported in r vacua of 4D N=2 supersymmetric QCD with gauge group U(N) and Nf quark hypermultiplets (Nf≥N), where rN (scalar) quarks develop vacuum expectation values. At the quantum level, N−r−1 monopoles in the orthogonal sector of the gauge group also form a condensate. This leads to the formation of flux tubes (strings) that can carry either color-electric or color-magnetic fluxes and confine either quarks or monopoles, respectively. We present a unified description of the 2D effective theory living on the world sheet of this non-Abelian string. In particular, we derive the exact twisted superpotential of the world-sheet theory, which is deformed by the presence of a nonperturbative gaugino condensate in 4D hybrid vacua, using the Gaiotto-Gukov-Seiberg method of resolvents. Next, we extrapolate the 2D-4D correspondence of Bogomol’nyi-Prasad-Sommerfield spectra of the world-sheet theory and 4D supersymmetric QCD (known for quark vacua) to hybrid vacua. </description>
+      <source url="https://doi.org/10.1103/ygcg-tz3v">Physical Review D</source>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/ygcg-tz3v</guid>
+    </item><item>
+      <title>Measurement of the cross sections for e+e−→pn¯π− at center of mass energies from 3.510 to 4.946 GeV</title>
+      <link>https://doi.org/10.1103/pbx9-1wbs</link>
+      <description>Using a data sample corresponding to an integrated luminosity of 43.8 fb−1 collected with the BESIII detector at 44 center-of-mass energy points between 3.510 and 4.946 GeV, the Born cross sections for the process e+e−→pn¯π− and its charge-conjugated process are measured. The energy dependence of the dressed cross sections is investigated to search for possible contributions from vector charmonium and charmoniumlike states. No evidence for contributions from the ψ(3770), Y(4230), Y(4360), ψ(4415), Y(4500), or Y(4710) resonances is observed. The upper limits at the 90% confidence level are determined for the products of the electronic partial widths and the branching fractions for the decays of these resonances into the pn¯π−+c.c. final state.</description>
+      <source url="https://doi.org/10.1103/pbx9-1wbs">Physical Review D</source>
+      <author>et al.</author>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/pbx9-1wbs</guid>
+    </item><item>
       <title>Six-point consistency and uniqueness of the Veneziano amplitude</title>
       <link>https://doi.org/10.1007/JHEP12(2026)257</link>
       <description>We establish uniqueness of the Veneziano four-point amplitude in a meromorphic class by combining six-point consistency with a known low-order supersymmetry relation. We consider planar tree-level scattering in four dimensions with a massless maximally supersymmetric vector multiplet and an additional scalar parity condition. A difference of supersymmetry Ward identities isolates massless factorization residues and eliminates every permitted contribution regular in a common kinematic limit. The resulting functional equation holds at every derivative order and fixes all angular dependence from the forward function after subtraction of the massless poles, at fixed Yang-Mills coupling. For a jointly meromorphic amplitude with simple planar poles, a nonempty spectrum of positive mass-squared poles separated from zero by a mass gap, nonnegative coefficients in the partial-wave expansions of scalar residues, and an exact unsubtracted forward dispersion relation, only the pole positions remai</description>
@@ -20,14 +57,6 @@
       <source url="https://doi.org/10.1103/cv79-4knw">Physical Review D</source>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/cv79-4knw</guid>
-    </item><item>
-      <title>Observation and branching fraction measurements of J/ψ→pp¯KS0KS0 and ψ(3686)→pp¯KS0KS0</title>
-      <link>https://doi.org/10.1103/w2qd-6zdb</link>
-      <description>Using (10.087±0.044)×109 J/ψ events and (2.712±0.014)×109 ψ(3686) events collected by the Beijing spectrometer III detector operating at the Beijing electron-positron collider II collider, we report the first observation of the hadronic decays of J/ψ→pp¯KS0KS0 and ψ(3686)→pp¯KS0KS0, both with statistical significance greater than 10σ. Their branching fractions are determined to be B(J/ψ→pp¯KS0KS0)=(1.60±0.02±0.09)×10−5 and B(ψ(3686)→pp¯KS0KS0)=(3.93±0.24±0.34)×10−6. The ratio of their branching fractions is B(ψ(3686)→pp¯KS0KS0)/B(J/ψ→pp¯KS0KS0)=(24.6±1.5±2.1)%, which deviates from theoretical expectation by 4.6σ. Here, the first uncertainties are statistical and the second systematic. We have also examined the pp¯ invariant mass distributions in these decays, and no significant enhancement near the pp¯ near threshold is found.</description>
-      <source url="https://doi.org/10.1103/w2qd-6zdb">Physical Review D</source>
-      <author>et al.</author>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/w2qd-6zdb</guid>
     </item><item>
       <title>Infinite-Order Lattice Chiral Anomalies and CPT Symmetry</title>
       <link>https://doi.org/10.1103/9qg3-byq5</link>
@@ -43,40 +72,20 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/bl1f-hw29</guid>
     </item><item>
+      <title>Observation and branching fraction measurements of J/ψ→pp¯KS0KS0 and ψ(3686)→pp¯KS0KS0</title>
+      <link>https://doi.org/10.1103/w2qd-6zdb</link>
+      <description>Using (10.087±0.044)×109 J/ψ events and (2.712±0.014)×109 ψ(3686) events collected by the Beijing spectrometer III detector operating at the Beijing electron-positron collider II collider, we report the first observation of the hadronic decays of J/ψ→pp¯KS0KS0 and ψ(3686)→pp¯KS0KS0, both with statistical significance greater than 10σ. Their branching fractions are determined to be B(J/ψ→pp¯KS0KS0)=(1.60±0.02±0.09)×10−5 and B(ψ(3686)→pp¯KS0KS0)=(3.93±0.24±0.34)×10−6. The ratio of their branching fractions is B(ψ(3686)→pp¯KS0KS0)/B(J/ψ→pp¯KS0KS0)=(24.6±1.5±2.1)%, which deviates from theoretical expectation by 4.6σ. Here, the first uncertainties are statistical and the second systematic. We have also examined the pp¯ invariant mass distributions in these decays, and no significant enhancement near the pp¯ near threshold is found.</description>
+      <source url="https://doi.org/10.1103/w2qd-6zdb">Physical Review D</source>
+      <author>et al.</author>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/w2qd-6zdb</guid>
+    </item><item>
       <title>One-point functions in 2D and 4D Janus interfaces</title>
       <link>https://doi.org/10.1007/JHEP12(2026)241</link>
       <description>We calculate one-point functions of the marginal operators dual to the space-varying dilaton in 4D and 2D holographic Janus interfaces, extending the results of [1]. We compare the strongly coupled supergravity and weakly coupled CFT limits for 𝒩 = 0, 1, 2, 4 Janus interfaces in 4D 𝒩 = 4 SYM and for non-supersymmetric and half-BPS Janus interfaces in the 2D D1–D5 CFT. In 4D, the 𝒩 = 0, 1 results agree only to first order in the jump parameter, and the 𝒩 = 2, 4 result agrees exactly. In 2D, exact agreement holds for the half-BPS interface, whereas the non-supersymmetric interface agrees only to first order.</description>
       <source url="https://doi.org/10.1007/JHEP12(2026)241">Journal of High Energy Physics</source>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)241</guid>
-    </item><item>
-      <title>Worldsheet string theory on AdS3 × S3 × K3</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)242</link>
-      <description>The RNS formalism describing string theory on AdS × × K3 supported by pure NS-NS flux is in principle straightforward to write down. One can directly check that the worldsheet theory reproduces the correct chiral spectrum expected from supergravity by analyzing the BRST cohomology. However, when one attempts to construct the worldsheet partition function using the standard rules of the RNS formalism by appropriately summing over spin structures to ensure worldsheet modular invariance, one finds a result in tension with spacetime supersymmetry. We explain why this is the case, and, more importantly, propose a resolution. Specifically, we fix the physical state projection for the partition function uniquely by requiring spacetime supersymmetry. Perhaps surprisingly, the projected worldsheet partition function does not factorize into a bosonic and a fermionic part and involves functions that are not modular covariant. As a consistency check we show that our prescription for the worldsheet</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)242">Journal of High Energy Physics</source>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)242</guid>
-    </item><item>
-      <title>Non-invertible symmetry and vertex operator algebra outer-automorphism</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)247</link>
-      <description>We argue that the non-invertible symmetry of 𝒩 = 4 super Yang-Mills theory, obtained by combining S-duality, half-space gauging, and R-symmetry twist, is realized as an outer-automorphism of the associated vertex operator algebra. Hence, the Schur and Macdonald index of 𝒩 = 4 super Yang-Mills theory with non-invertible symmetry twist corresponds to the (refined) vacuum character of the associated vertex operator algebra with the outer-automorphism twist. We provide a few checks of our proposal from the large-N limit and by matching the fusion rules, which involve charge conjugation on local operators. The ‘charged’ Schur index indeed matches the outer-automorphism-twisted vacuum character.</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)247">Journal of High Energy Physics</source>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)247</guid>
-    </item><item>
-      <title>Excluding MeV-scale QCD axions by K L → π 0 π 0 a at KTeV</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)248</link>
-      <description>An interesting proposal suggests that a QCD axion (a) coupling to the up quark, down quark, and electron remains viable for an axion mass near 10 MeV. In this paper, this possibility is reexamined by deriving new bounds from kaon decays. In particular, we perform a detailed analysis of the K → π π e e measurement reported by the KTeV experiment, and reinterpret K decay measurements at the E949 and NA62 experiments to constrain both the diphoton decay and effectively invisible decay modes of the axion. We find that, combined with the previously known bounds, the viable window for the MeV-scale QCD axion is excluded, primarily due to the KTeV bound. Uncertainties associated with the chiral Lagrangian are further examined, and the scenario remains excluded even after accounting for these uncertainties, except for a tiny region of parameter space where higher-order corrections must finely cancel the leading-order contribution, suppressing the branching ratio of K → π π a by two orders of m</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)248">Journal of High Energy Physics</source>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)248</guid>
-    </item><item>
-      <title>On the origin of toric diagrams</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)240</link>
-      <description>Five-dimensional superconformal field theories (5d SCFTs) can be encoded by Generalized Toric Polygons (GTPs), where external legs of the dual (p, q) five-brane web correspond to T-cones. Hanany-Witten transitions act on these geometries by flipping T-cones about their apex, thereby naturally endowing the choice of origin in the polygon with physical significance. It was recently conjectured that a suitably graded Hilbert series equals the Ehrhart series of the dual polytope, which, in turn, is an invariant under such mutations. In this paper, we introduce a prescription for assigning scaling dimensions to fields in the toric gauge theory associated with the underlying toric diagram and show that the resulting Hilbert series of the coherent component of the moduli space matches the geometric Hilbert series given by the Ehrhart series of the dual polytope once an origin is specified. We validate our construction through several non-trivial examples, including cases with multiple admissi</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)240">Journal of High Energy Physics</source>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)240</guid>
     </item><item>
       <title>Mellin moments of proton unpolarized generalized parton distributions at nonzero skewness from lattice QCD with a neural-network parametrization</title>
       <link>https://doi.org/10.1103/cd4w-smby</link>
@@ -144,13 +153,6 @@
       <author>et al.</author>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1088/1674-1137/aeb3f7</guid>
-    </item><item>
-      <title>Crossover or first-order? Regularization effects in a contact interaction treatment * Supported by the Natural Science Foundation of Jiangsu Province (BK20220122); the National Natural Science Foundation of China (12233002), and the Program of China Scholarship Council (202606190076)</title>
-      <link>https://doi.org/10.1088/1674-1137/aea287</link>
-      <description>The equation of state of hot and dense, strongly interacting quark matter plays a fundamental role in many areas. However, owing to the nonperturbative nature of strong interactions, a reliable treatment remains under debate. We use a symmetry-preserving treatment of a vector otimes vector contact interaction to study related issues at nonzero temperature or quark chemical potential, and we carefully compare a three-momentum cutoff with a proper-time regularization scheme. The numerical results show that the character of the phase transition in the present model depends sensitively on the regularization scheme and parameter choices.</description>
-      <source url="https://doi.org/10.1088/1674-1137/aea287">Chinese Physics C</source>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1088/1674-1137/aea287</guid>
     </item>
   </channel>
 </rss>
