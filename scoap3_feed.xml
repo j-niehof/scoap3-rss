@@ -5,8 +5,16 @@
     <link>https://repo.scoap3.org/</link>
     <description>20 most recent open-access high-energy physics articles from SCOAP3 with CERN or United States affiliations.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 15:58:59 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 16:45:52 +0000</lastBuildDate>
     <item>
+      <title>Measurement of the cross sections for e+e−→pn¯π− at center of mass energies from 3.510 to 4.946 GeV</title>
+      <link>https://doi.org/10.1103/pbx9-1wbs</link>
+      <description>Using a data sample corresponding to an integrated luminosity of 43.8 fb−1 collected with the BESIII detector at 44 center-of-mass energy points between 3.510 and 4.946 GeV, the Born cross sections for the process e+e−→pn¯π− and its charge-conjugated process are measured. The energy dependence of the dressed cross sections is investigated to search for possible contributions from vector charmonium and charmoniumlike states. No evidence for contributions from the ψ(3770), Y(4230), Y(4360), ψ(4415), Y(4500), or Y(4710) resonances is observed. The upper limits at the 90% confidence level are determined for the products of the electronic partial widths and the branching fractions for the decays of these resonances into the pn¯π−+c.c. final state.</description>
+      <source url="https://doi.org/10.1103/pbx9-1wbs">Physical Review D</source>
+      <author>et al.</author>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/pbx9-1wbs</guid>
+    </item><item>
       <title>Observation of the electromagnetic Dalitz transition J/ψ→e+e−ηc</title>
       <link>https://doi.org/10.1103/87zn-csfc</link>
       <description>Using (10.087±0.044)×109 J/ψ events collected with the BESIII detector at the e+e− BEPCII collider, we present the first observation of the electromagnetic Dalitz decay J/ψ→e+e−ηc. The relative branching fraction R≡Γ(J/ψ→e+e−ηc)Γ(J/ψ→γηc) is determined to be (0.65±0.02stat±0.07sys)%, where the first uncertainty is statistical and the second systematic. The q2-dependent form factors are also extracted, and no significant deviation from the theoretical prediction is seen.</description>
@@ -21,6 +29,13 @@
       <source url="https://doi.org/10.1103/bcdg-cjzj">Physical Review D</source>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/bcdg-cjzj</guid>
+    </item><item>
+      <title>Lepton g−2 nonuniversality of hadronic contributions and a sub-GeV window to new physics</title>
+      <link>https://doi.org/10.1103/mbrg-yvg1</link>
+      <description>We propose the linear combination of the anomalous magnetic moments of the muon and electron, aμ−e≡aμ−(mμ/me)2ae, as a natural low-energy window quantity that may directly probe the current discrepancy between the data-driven and lattice-QCD evaluations of hadronic contributions. The rescaling ensures an exact cancellation of the leading short-range (mℓ2-scaling) effects, thereby improving the UV behavior. Because entire classes of contributions cancel identically—not merely in variance—the combination is predictable in chiral perturbation theory with no free low-energy constant, and it isolates flavor-nonuniversal new physics. The hadronic-vacuum-polarization effect in aμ−eHVP, together with its uncertainty, is reduced as compared to aμHVP by ∼85%. This is promising for tests of new physics with some degree of flavor nonuniversality, conditional on significant improvements in the measurements of ae and α.</description>
+      <source url="https://doi.org/10.1103/mbrg-yvg1">Physical Review D</source>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/mbrg-yvg1</guid>
     </item><item>
       <title>Unified description of color-electric and color-magnetic strings in hybrid vacua of N=2 supersymmetric QCD</title>
       <link>https://doi.org/10.1103/ygcg-tz3v</link>
@@ -43,6 +58,14 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/cv79-4knw</guid>
     </item><item>
+      <title>Observation and branching fraction measurements of J/ψ→pp¯KS0KS0 and ψ(3686)→pp¯KS0KS0</title>
+      <link>https://doi.org/10.1103/w2qd-6zdb</link>
+      <description>Using (10.087±0.044)×109 J/ψ events and (2.712±0.014)×109 ψ(3686) events collected by the Beijing spectrometer III detector operating at the Beijing electron-positron collider II collider, we report the first observation of the hadronic decays of J/ψ→pp¯KS0KS0 and ψ(3686)→pp¯KS0KS0, both with statistical significance greater than 10σ. Their branching fractions are determined to be B(J/ψ→pp¯KS0KS0)=(1.60±0.02±0.09)×10−5 and B(ψ(3686)→pp¯KS0KS0)=(3.93±0.24±0.34)×10−6. The ratio of their branching fractions is B(ψ(3686)→pp¯KS0KS0)/B(J/ψ→pp¯KS0KS0)=(24.6±1.5±2.1)%, which deviates from theoretical expectation by 4.6σ. Here, the first uncertainties are statistical and the second systematic. We have also examined the pp¯ invariant mass distributions in these decays, and no significant enhancement near the pp¯ near threshold is found.</description>
+      <source url="https://doi.org/10.1103/w2qd-6zdb">Physical Review D</source>
+      <author>et al.</author>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/w2qd-6zdb</guid>
+    </item><item>
       <title>Infinite-Order Lattice Chiral Anomalies and CPT Symmetry</title>
       <link>https://doi.org/10.1103/9qg3-byq5</link>
       <description>A key property of a global symmetry’s anomaly is its order: the smallest integer n for which the diagonal symmetry of the n-copy system is anomaly-free. While many familiar lattice anomalies have finite order, perturbative anomalies in the continuum—those captured by Feynman diagrams—have infinite order. In this Letter, we show that the Onsager symmetry, a lattice realization of the chiral symmetry of a 1+1d massless Dirac fermion, has an order-two anomaly. However, imposing lattice CPT symmetry enhances this anomaly from order two to infinite order, yielding a lattice chiral symmetry structure that more faithfully matches the continuum chiral anomaly.</description>
@@ -57,48 +80,12 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/bl1f-hw29</guid>
     </item><item>
-      <title>Observation and branching fraction measurements of J/ψ→pp¯KS0KS0 and ψ(3686)→pp¯KS0KS0</title>
-      <link>https://doi.org/10.1103/w2qd-6zdb</link>
-      <description>Using (10.087±0.044)×109 J/ψ events and (2.712±0.014)×109 ψ(3686) events collected by the Beijing spectrometer III detector operating at the Beijing electron-positron collider II collider, we report the first observation of the hadronic decays of J/ψ→pp¯KS0KS0 and ψ(3686)→pp¯KS0KS0, both with statistical significance greater than 10σ. Their branching fractions are determined to be B(J/ψ→pp¯KS0KS0)=(1.60±0.02±0.09)×10−5 and B(ψ(3686)→pp¯KS0KS0)=(3.93±0.24±0.34)×10−6. The ratio of their branching fractions is B(ψ(3686)→pp¯KS0KS0)/B(J/ψ→pp¯KS0KS0)=(24.6±1.5±2.1)%, which deviates from theoretical expectation by 4.6σ. Here, the first uncertainties are statistical and the second systematic. We have also examined the pp¯ invariant mass distributions in these decays, and no significant enhancement near the pp¯ near threshold is found.</description>
-      <source url="https://doi.org/10.1103/w2qd-6zdb">Physical Review D</source>
-      <author>et al.</author>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/w2qd-6zdb</guid>
-    </item><item>
       <title>One-point functions in 2D and 4D Janus interfaces</title>
       <link>https://doi.org/10.1007/JHEP12(2026)241</link>
       <description>We calculate one-point functions of the marginal operators dual to the space-varying dilaton in 4D and 2D holographic Janus interfaces, extending the results of [1]. We compare the strongly coupled supergravity and weakly coupled CFT limits for 𝒩 = 0, 1, 2, 4 Janus interfaces in 4D 𝒩 = 4 SYM and for non-supersymmetric and half-BPS Janus interfaces in the 2D D1–D5 CFT. In 4D, the 𝒩 = 0, 1 results agree only to first order in the jump parameter, and the 𝒩 = 2, 4 result agrees exactly. In 2D, exact agreement holds for the half-BPS interface, whereas the non-supersymmetric interface agrees only to first order.</description>
       <source url="https://doi.org/10.1007/JHEP12(2026)241">Journal of High Energy Physics</source>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)241</guid>
-    </item><item>
-      <title>Worldsheet string theory on AdS3 × S3 × K3</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)242</link>
-      <description>The RNS formalism describing string theory on AdS × × K3 supported by pure NS-NS flux is in principle straightforward to write down. One can directly check that the worldsheet theory reproduces the correct chiral spectrum expected from supergravity by analyzing the BRST cohomology. However, when one attempts to construct the worldsheet partition function using the standard rules of the RNS formalism by appropriately summing over spin structures to ensure worldsheet modular invariance, one finds a result in tension with spacetime supersymmetry. We explain why this is the case, and, more importantly, propose a resolution. Specifically, we fix the physical state projection for the partition function uniquely by requiring spacetime supersymmetry. Perhaps surprisingly, the projected worldsheet partition function does not factorize into a bosonic and a fermionic part and involves functions that are not modular covariant. As a consistency check we show that our prescription for the worldsheet</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)242">Journal of High Energy Physics</source>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)242</guid>
-    </item><item>
-      <title>Non-invertible symmetry and vertex operator algebra outer-automorphism</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)247</link>
-      <description>We argue that the non-invertible symmetry of 𝒩 = 4 super Yang-Mills theory, obtained by combining S-duality, half-space gauging, and R-symmetry twist, is realized as an outer-automorphism of the associated vertex operator algebra. Hence, the Schur and Macdonald index of 𝒩 = 4 super Yang-Mills theory with non-invertible symmetry twist corresponds to the (refined) vacuum character of the associated vertex operator algebra with the outer-automorphism twist. We provide a few checks of our proposal from the large-N limit and by matching the fusion rules, which involve charge conjugation on local operators. The ‘charged’ Schur index indeed matches the outer-automorphism-twisted vacuum character.</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)247">Journal of High Energy Physics</source>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)247</guid>
-    </item><item>
-      <title>Excluding MeV-scale QCD axions by K L → π 0 π 0 a at KTeV</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)248</link>
-      <description>An interesting proposal suggests that a QCD axion (a) coupling to the up quark, down quark, and electron remains viable for an axion mass near 10 MeV. In this paper, this possibility is reexamined by deriving new bounds from kaon decays. In particular, we perform a detailed analysis of the K → π π e e measurement reported by the KTeV experiment, and reinterpret K decay measurements at the E949 and NA62 experiments to constrain both the diphoton decay and effectively invisible decay modes of the axion. We find that, combined with the previously known bounds, the viable window for the MeV-scale QCD axion is excluded, primarily due to the KTeV bound. Uncertainties associated with the chiral Lagrangian are further examined, and the scenario remains excluded even after accounting for these uncertainties, except for a tiny region of parameter space where higher-order corrections must finely cancel the leading-order contribution, suppressing the branching ratio of K → π π a by two orders of m</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)248">Journal of High Energy Physics</source>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)248</guid>
-    </item><item>
-      <title>On the origin of toric diagrams</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)240</link>
-      <description>Five-dimensional superconformal field theories (5d SCFTs) can be encoded by Generalized Toric Polygons (GTPs), where external legs of the dual (p, q) five-brane web correspond to T-cones. Hanany-Witten transitions act on these geometries by flipping T-cones about their apex, thereby naturally endowing the choice of origin in the polygon with physical significance. It was recently conjectured that a suitably graded Hilbert series equals the Ehrhart series of the dual polytope, which, in turn, is an invariant under such mutations. In this paper, we introduce a prescription for assigning scaling dimensions to fields in the toric gauge theory associated with the underlying toric diagram and show that the resulting Hilbert series of the coherent component of the moduli space matches the geometric Hilbert series given by the Ehrhart series of the dual polytope once an origin is specified. We validate our construction through several non-trivial examples, including cases with multiple admissi</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)240">Journal of High Energy Physics</source>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)240</guid>
     </item><item>
       <title>Mellin moments of proton unpolarized generalized parton distributions at nonzero skewness from lattice QCD with a neural-network parametrization</title>
       <link>https://doi.org/10.1103/cd4w-smby</link>
@@ -107,6 +94,13 @@
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/cd4w-smby</guid>
     </item><item>
+      <title>Holographic codes and bulk RG flows</title>
+      <link>https://doi.org/10.1007/JHEP12(2026)235</link>
+      <description>We consider the coarse-graining of holographic quantum error correcting codes under a generalized notion of bulk renormalization-group flow. In particular, we study the renormalization under this flow of the A/4G term in the Faulkner-Lewkowycz-Maldacena formula and in its Rényi generalization. This provides a general quantum code perspective on the arguments of Susskind and Uglum. Specifically, given a ‘UV’ code with two-sided recovery and appropriately flat entanglement spectrum together with a set of ‘seed’ states in the UV code, we explicitly construct an ‘IR’ code with corresponding properties which contains the given seed states and is of minimal size in a sense we describe.</description>
+      <source url="https://doi.org/10.1007/JHEP12(2026)235">Journal of High Energy Physics</source>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)235</guid>
+    </item><item>
       <title>Model-independent ZH production cross section at FCC-ee</title>
       <link>https://doi.org/10.1007/JHEP12(2026)239</link>
       <description>This paper presents prospects for measuring the model-independent ZH production cross section at the FCC-ee using the recoil-mass method at center-of-mass energies of 240 GeV and 365 GeV. Analyses are carried out in the muon, electron, and hadronic decay modes of the associated Z boson. The event selections rely primarily on the kinematics of the reconstructed Z decay products, ensuring maximal independence from specific Higgs boson decay modes, while multivariate techniques are employed to further enhance sensitivity. The statistical interpretation of the leptonic and hadronic final states at 240 GeV, with an integrated luminosity of 10.8 ab , yields relative precisions of 0.52% for the combined leptonic channels and 0.38% for the hadronic channel. Their full statistical combination leads to uncertainties of 0.31% at 240 GeV and 0.52% at 365 GeV, the latter assuming an integrated luminosity of 3.12 ab . Dedicated statistical tests demonstrate model independence at the level of the obt</description>
@@ -114,13 +108,6 @@
       <author>et al.</author>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)239</guid>
-    </item><item>
-      <title>Modular flow and the area operator</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)236</link>
-      <description>In the context of the AdS/CFT correspondence, the Jafferis-Lewkowycz-Maldacena-Suh (JLMS) formula relates the boundary modular Hamiltonian to the HRT area operator and the corresponding bulk modular Hamiltonian. In standard discussions of a holographic code built from perturbative excitations on a fixed classical background, the A/4G term dominates over the bulk modular Hamiltonian in the limit G → 0. However, this setup is insufficient to describe the action of boundary modular flows that change the classical background. In contrast, our recent discussion of ‘large’ codes provides a useful framework to obtain a JLMS formula that relates bulk and boundary modular flows acting on appropriate states in the code. Here, one sees that the bulk modular Hamiltonian is not in fact subdominant when the modular flow defined by one state acts on another state peaked around a sufficiently different classical background. Instead, the bulk modular Hamiltonian can be of order 1/G and can dominate ove</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)236">Journal of High Energy Physics</source>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)236</guid>
     </item><item>
       <title>Mixing-suppressed inelastic dark matter: A minimal model for the LZ 248 keV event</title>
       <link>https://doi.org/10.1103/dtls-gx2m</link>
@@ -151,6 +138,21 @@
       <author>et al.</author>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/l9mn-bblh</guid>
+    </item><item>
+      <title>Endothermic Z′-portal dark matter: LZ-LHC complementarity</title>
+      <link>https://doi.org/10.1103/2zxc-4b6l</link>
+      <description>Motivated by the 2.6σ high-energy recoil event recently reported by the LUX-ZEPLIN (LZ) Collaboration, we consider an endothermic Z′-portal Majorana dark matter framework and discuss the complementarity between the LZ event and LHC searches for a Z′ resonance. As a concrete realization, we consider a gauged U(1) B−L extension of the Standard Model. The phenomenology of the framework is essentially controlled by two free parameters: the U(1) B−L gauge coupling gBL and the Z′ boson mass mZ′. For a fixed mZ′, the observed dark matter abundance requires the dark matter mass to be near the Z′ resonance, mDM∼mZ′/2, and sets a lower bound on gBL. Complementarily, LHC searches for a Z′ resonance set an upper bound on gBL. The parameter space allowed by the dark matter abundance and LHC constraints can account for the recent LZ event. The synergy between future Z′ resonance searches at the High-Luminosity LHC and the LZ experiment may provide a test of this framework.</description>
+      <source url="https://doi.org/10.1103/2zxc-4b6l">Physical Review D</source>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/2zxc-4b6l</guid>
+    </item><item>
+      <title>Low-energy threshold and multi-messenger trigger system for the JUNO experiment * We are grateful for the ongoing cooperation from the China General Nuclear Power Group and the Taishan Nuclear Power Joint Venture Co. Ltd.This work was supported in part by: the Chinese Academy of Sciences, the National Key R&amp;D Program of China, the People's Government of Guangdong Province, the New Cornerstone Science Foundation, and the Tsung--Dao Lee Institute of Shanghai Jiao Tong University in China. We appreciate the contributions from the Institut National de Physique Nucl'eaire et de Physique des Particules (IN2P3) in France, the Istituto Nazionale di Fisica Nucleare (INFN) in Italy, the Fonds de la Recherche Scientifique (F.R.S.--FNRS) and the Institut Interuniversitaire des Sciences Nucl'eaires (IISN) in Belgium, the European Structural and Investment Funds, the Czech Ministry of Education, Youth and Sports and the Charles University Research Center in Czech Republic, the Deutsche Forschungsgemeinschaft (DFG), the Helmholtz Association, and the Cluster of Excellence PRISMA++ in Germany, the Joint Institute for Nuclear Research (JINR), the Slovak Research and Development Agency in the Slovak Republic, the MOST and MOE in Taipei, the Program Management Unit for Human Resources &amp; Institutional Development, Research and Innovation, Chulalongkorn University, and Suranaree University of Technology in Thailand, the Science and Technology Facilities Council (STFC) in the United Kingdom, and the University of California at Irvine and the National Science Foundation (NSF) in the United States. We also acknowledge the computing resources provided by the Chinese Academy of Sciences, IN2P3, INFN, and JINR, which are essential for data processing and analysis within the JUNO Collaboration.</title>
+      <link>https://doi.org/10.1088/1674-1137/aeb3f7</link>
+      <description>The Jiangmen Underground Neutrino Observatory (JUNO) is a 20-kiloton liquid scintillator neutrino detector, located 650 m (1800 m.w.e.) underground in Jiangmen, Guangdong, China. JUNO is primarily designed for reactor neutrino measurements and has been taking data since 2025. With the largest mass of its kind and an excellent energy resolution, JUNO is a leading observatory for high-precision measurements of MeV neutrinos. The standard global trigger system serves as the primary trigger for JUNO. We present a newly developed multi-messenger trigger system that extends the capabilities of the global trigger by providing a lower energy threshold and an independent monitoring capability. Using simulations constrained by the trigger rate observed during the 2025 operation, the effective energy threshold is estimated to be approximately 110 ± 21 keV, providing a lower threshold configuration suitable for low-energy event analysis. The system shows the potential to further reduce the thresho</description>
+      <source url="https://doi.org/10.1088/1674-1137/aeb3f7">Chinese Physics C</source>
+      <author>et al.</author>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1088/1674-1137/aeb3f7</guid>
     </item>
   </channel>
 </rss>
