@@ -5,8 +5,117 @@
     <link>https://repo.scoap3.org/</link>
     <description>20 most recent open-access high-energy physics articles from SCOAP3 with CERN or United States affiliations.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 16:45:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:33:27 +0000</lastBuildDate>
     <item>
+      <title>Renormalization of meson susceptibilities and RG-invariant symmetry ratios in QCD</title>
+      <link>https://doi.org/10.1103/bt6q-cntd</link>
+      <description>We analyze the ultraviolet divergence structure of meson susceptibilities in finite-temperature QCD, for lattice formulations with exact chiral symmetry. The bare susceptibility separates into additive divergences and a multiplicative renormalization ZΓ2. The additive divergences are temperature independent and are removed by the temperature subtraction. They consist of the leading power divergence αΓ/(2a2) from the identity operator, together with a mass-dependent logarithmic term ∝m2ln(1/(am)). Exact chiral symmetry forbids all mass-dependent power divergences of the susceptibility. The multiplicative factor ZΓ2 has a logarithmic dependence on the lattice spacing, controlled by the operator anomalous dimension. We show that the symmetry ratio κAB=|χAreg−χBreg|/(|χAreg|+|χBreg|), built from temperature-subtracted susceptibilities of symmetry partners, is exactly renormalization-group invariant and scheme independent. The additive divergence is removed by the subtraction, and the multi</description>
+      <source url="https://doi.org/10.1103/bt6q-cntd">Physical Review D</source>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/bt6q-cntd</guid>
+    </item><item>
+      <title>Extracting meson distribution amplitudes from nonlocal Euclidean correlations at next-to-next-to-leading order</title>
+      <link>https://doi.org/10.1103/7drg-3wm3</link>
+      <description>We present the first complete result for the next-to-next-to-leading order (NNLO) hard matching kernel indispensable for a precision extraction of light meson distribution amplitudes from lattice calculations of equal-time nonlocal Euclidean correlation functions. The results are given in both coordinate and momentum space, with the renormalization and matching accomplished in a state-of-the-art scheme. Our results can be used in both large-momentum effective theory and short-distance factorization approaches. Notably, our coordinate space kernel is directly applicable to nonsinglet quark unpolarized and helicity generalized parton distributions as well. We also illustrate the numerical impact of the NNLO matching, using the pion distribution amplitude as an example.</description>
+      <source url="https://doi.org/10.1103/7drg-3wm3">Physical Review D</source>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/7drg-3wm3</guid>
+    </item><item>
+      <title>Robust finite-momentum instabilities in dense matter</title>
+      <link>https://doi.org/10.1103/hrbc-bhhq</link>
+      <description>The predicted extent of inhomogeneous chiral phases in effective models of quantum chromodynamics is notoriously sensitive to ultraviolet regularization. We show that this sensitivity is largely artificial. In the two-flavor Nambu-Jona-Lasinio model, conventional implementations of three-dimensional cutoff, Pauli-Villars, and proper-time regularization produce strongly different finite-momentum instability regions. Once ultraviolet regulators are restricted to genuinely divergent vacuum contributions, however, all three prescriptions yield nearly identical stability diagrams. Both the onset of the moat regime and the subsequent finite-momentum instability become quantitatively robust. The apparent scheme dependence originates from regulating ultraviolet-finite medium contributions associated with the Fermi-surface response. Our results identify spatially modulated chiral correlations as a genuine property of the dense medium rather than an artifact of the ultraviolet prescription.</description>
+      <source url="https://doi.org/10.1103/hrbc-bhhq">Physical Review D</source>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/hrbc-bhhq</guid>
+    </item><item>
+      <title>Novel Approach to Short Baseline Oscillation Searches Using Neutrino Tagging with nuSCOPE</title>
+      <link>https://doi.org/10.1103/b11r-j369</link>
+      <description>We present the first study of short-baseline neutrino oscillation searches using a tagged neutrino beamline, taking the proposed nuSCOPE facility at CERN as a benchmark. In this Letter we demonstrate that tagged neutrino beams, where the neutrino flavor, energy, and propagation distance are determined with exceptional event-by-event precision, provide a new experimental approach to search for nonstandard neutrino oscillations. We evaluate the sensitivity to sterile-neutrino-induced oscillations in the νμ disappearance, νμ→νe appearance, and νe disappearance channels, demonstrating the ability to probe multiple flavor transitions and both appearance and disappearance modes within a single experiment. Our results show that tagged beams enable sensitivity improvements to mass-squared splittings spanning several orders of magnitude while substantially reducing the dependence on neutrino flux predictions that limits conventional searches. We find that nuSCOPE can probe a broad region of par</description>
+      <source url="https://doi.org/10.1103/b11r-j369">Physical Review Letters</source>
+      <author>et al.</author>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/b11r-j369</guid>
+    </item><item>
+      <title>Loop-string-hadron approach to SU(3) lattice Yang-Mills theory. II. Operator representation for the trivalent vertex</title>
+      <link>https://doi.org/10.1103/lz46-6qp5</link>
+      <description>This work is the second installment of a series on the loop-string-hadron (LSH) approach to SU(3) lattice Yang-Mills theory. Here, we present the infinite-dimensional matrix representation for arbitrary gauge-invariant operators at a trivalent vertex, which results in a standalone framework for computations that supersedes the underlying Schwinger-boson framework. To that end, we present a partial summary of the commutation relations and use it to evaluate the result of applying any gauge-invariant operator on the LSH basis states introduced in Part I [Saurabh V. Kadam et al., Loop-string-hadron approach to SU(3) lattice Yang-Mills theory: Hilbert space of a trivalent vertex, Phys. Rev. D 111, 074516 (2025).]. Classical calculations in the LSH basis run significantly faster than equivalent calculations performed using Schwinger bosons. A companion code script is provided, which implements the derived formulas and aims to facilitate rapid progress towards Hamiltonian-based calculations </description>
+      <source url="https://doi.org/10.1103/lz46-6qp5">Physical Review D</source>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/lz46-6qp5</guid>
+    </item><item>
+      <title>Pion vector form factor from LapH-smeared currents in lattice QCD</title>
+      <link>https://doi.org/10.1103/8klv-s9d1</link>
+      <description>We explore a method to extract the pion vector form factor from three-point functions using a current built from quark fields smeared by Laplacian Heaviside (LapH) projection. The LapH-smeared quark propagator retains all symmetry properties of the original one and can be reused to construct correlation functions at a reduced cost, with equal treatment of connected and disconnected diagrams. We use a two-flavor normalized hypercubic smeared (nHYP) clover ensemble with mπ=315 MeV, a=0.121 fm, and a lattice size of 243×48. We impose charge normalization at each of four LapH ranks (Nv=70, 80, 90, 100) and extrapolate the form factor linearly or quadratically to 1/Nv=0. Averaging the two fits gives results consistent with those from a conventional local-current sequential-source-technique calculation. Varying the rank only at the current or also at the pion source and sink gives similar results. The choice of extrapolation has a larger effect. Controlling this rank dependence is essential </description>
+      <source url="https://doi.org/10.1103/8klv-s9d1">Physical Review D</source>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/8klv-s9d1</guid>
+    </item><item>
+      <title>Gravitational wave imprints of a high-quality axion and the origin of flavor hierarchies</title>
+      <link>https://doi.org/10.1103/fp7z-fc2v</link>
+      <description>Axions, arising from an anomalous global Peccei-Quinn symmetry U(1)PQ, offer a compelling solution to the strong CP problem but are vulnerable to Planck-suppressed operators. Gauged Abelian flavor symmetries U(1)F, invoked to explain the flavor hierarchies via the Froggatt-Nielsen mechanism, can naturally shield the axion from such effects, yielding an accidental high-quality flavored axion with unit domain wall number. Such constructions predict two complementary signatures: (i) flavor-changing neutral currents from K→πa decays, typically associated with high flavor scales ΛFN≳fa, and (ii) stochastic gravitational waves (GWs) sourced by the evolution and decay of gauged flavonic and axionic cosmic-string networks. In addition, global axionic strings can efficiently radiate axions, potentially accounting for the observed dark matter relic abundance. We show that the resulting characteristic plateau-valley structure in the GW spectrum provides a distinctive and powerful probe of high-qu</description>
+      <source url="https://doi.org/10.1103/fp7z-fc2v">Physical Review D</source>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/fp7z-fc2v</guid>
+    </item><item>
+      <title>Novel signatures of matter-induced dark matter decay in large-volume neutrino telescopes</title>
+      <link>https://doi.org/10.1103/nnzr-fhc8</link>
+      <description>Large-volume neutrino telescopes offer a unique opportunity to search for decaying dark matter through events containing a pair of energetic, highly noncollimated muon tracks emerging from a common vertex. Such events would have negligible Standard Model backgrounds and would constitute a striking signature of new physics. Conventional dark matter annihilation or decay, however, is too strongly constrained to produce an observable rate of such events. We therefore consider scenarios in which a dark matter state is extremely long-lived in vacuum but decays much more rapidly in the presence of ordinary matter. We present two realizations of this mechanism. In the first, a long-range scalar field sourced by ordinary matter modifies the dark-sector mass spectrum, kinematically opening the decay χ2→χ1Z′ near the Earth while leaving it forbidden in vacuum. In the second, the scalar background induces a coupling between a heavy Z′ and muons, greatly enhancing the three-body decay χ2→χ1μ+μ− in</description>
+      <source url="https://doi.org/10.1103/nnzr-fhc8">Physical Review D</source>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/nnzr-fhc8</guid>
+    </item><item>
+      <title>Pion vector form factor from LapH-smeared currents in lattice QCD</title>
+      <link>https://doi.org/10.1103/8klv-s9d1</link>
+      <description>We explore a method to extract the pion vector form factor from three-point functions using a current built from quark fields smeared by Laplacian Heaviside (LapH) projection. The LapH-smeared quark propagator retains all symmetry properties of the original one and can be reused to construct correlation functions at a reduced cost, with equal treatment of connected and disconnected diagrams. We use a two-flavor normalized hypercubic smeared (nHYP) clover ensemble with mπ=315 MeV, a=0.121 fm, and a lattice size of 243×48. We impose charge normalization at each of four LapH ranks (Nv=70, 80, 90, 100) and extrapolate the form factor linearly or quadratically to 1/Nv=0. Averaging the two fits gives results consistent with those from a conventional local-current sequential-source-technique calculation. Varying the rank only at the current or also at the pion source and sink gives similar results. The choice of extrapolation has a larger effect. Controlling this rank dependence is essential </description>
+      <source url="https://doi.org/10.1103/8klv-s9d1">Physical Review D</source>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/8klv-s9d1</guid>
+    </item><item>
+      <title>QCD sum rule analysis of hidden strange 1++ tetraquark masses and radial excitations</title>
+      <link>https://doi.org/10.1103/5nlt-v8vv</link>
+      <description>We revisit the light tetraquark states with quantum numbers JPC=1++ using QCD sum rules, focusing on a complete set of derivative-free diquark-antidiquark interpolating currents. By calculating the operator product expansion up to dimension-8 condensates, we extract the ground-state mass of the hidden-strange usu¯s¯ tetraquark from both Laplace sum rules and finite-energy sum rules. Our combined analysis yields Musu¯s¯=1.45±0.13 GeV, which agrees well with the mass of the a1(1420) structure and is compatible with a possible tetraquark interpretation, without establishing its internal structure. Furthermore, we perform Gaussian sum rule (GSR) analyses to probe radial excitations, adopting a two-resonance narrow-width model. The GSR fit reveals a heavier state with mass m2=1.86±0.12 GeV and a relative coupling r=0.15±0.04 for the lighter state, providing a possible association with the a1(1930) candidate within this spectral model, rather than evidence of compactness. We also discuss pos</description>
+      <source url="https://doi.org/10.1103/5nlt-v8vv">Physical Review D</source>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/5nlt-v8vv</guid>
+    </item><item>
+      <title>Impact of lattice gluon datasets on CTEQ-TEA global PDFs</title>
+      <link>https://doi.org/10.1103/gkhl-4j4k</link>
+      <description>We investigate the potential impact of the gluon parton results from lattice QCD on the global parton distribution function analysis within the Coordinated Theoretical-Experimental Project on QCD (CTEQ-TEA) framework. The dependence on PDF parametrization is explored using the CT18As variant, incorporating the ATLAS 7-TeV precision W, Z dataset and introducing more flexible parameters to allow strangeness asymmetry at the starting scale Q0. The interplay between lattice input and jet datasets is examined by including the post-CT18 inclusive jet datasets from recent Large Hadron Collider (LHC) measurements and/or removing all-inclusive jet datasets. Finally, we demonstrate several potential phenomenological implications for the LHC, focusing on gluon-gluon parton luminosity and related processes, such as the production of a Higgs-like scalar, top-quark pairs, and their associated production with an additional jet, Higgs, or Z boson.</description>
+      <source url="https://doi.org/10.1103/gkhl-4j4k">Physical Review D</source>
+      <author>et al.</author>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/gkhl-4j4k</guid>
+    </item><item>
+      <title>More features for more model agnostic anomaly detection</title>
+      <link>https://doi.org/10.1103/x9zb-n892</link>
+      <description>An enormous amount of research and development effort has resulted in many new resonant anomaly detection methods being proposed in recent years. However, the vast majority of previous studies have suffered from two limitations: they have focused on a very small set of simulated signal benchmark models; and they have either used small sets of carefully crafted high-level jet substructure observables, which can be highly performant but are prone to model dependence, or the full collider event phase space, which is more agnostic but suffers from reduced sensitivity. In this work, we address both limitations: we formulate a number of new simulated signal benchmarks, which we make publicly available in a format fully compatible with previous studies; and we explore a high-level, yet highly agnostic, observable set consisting of energy flow polynomials in addition to the usual subjettiness variables. We evaluate this “kitchen sink” observable set for both an idealized anomaly detector and a</description>
+      <source url="https://doi.org/10.1103/x9zb-n892">Physical Review D</source>
+      <author>et al.</author>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/x9zb-n892</guid>
+    </item><item>
+      <title>Controlled chaos in 4D SCFTs</title>
+      <link>https://doi.org/10.1103/2bt8-7p3g</link>
+      <description>Chaotic dynamics play an important role in a number of physical systems. One of the qualitative hallmarks of this behavior is the appearance of a sufficiently “complex” spectrum of energy levels. This also makes it challenging to directly verify the onset of chaos in interacting quantum field theories. We present a class of 4D superconformal field theories (SCFTs) given by orbifolds of 4D N=4 super Yang-Mills theory in which operator mixing in a controlled subsector is described by an effective spin chain in one spatial dimension with nearest neighbor interactions tuned by the marginal couplings of the SCFT. Tuning the marginal couplings results in a chaotic spectrum, while generically the spin chain exhibits Anderson localization. We diagnose the onset of chaos by analyzing the statistical distribution of eigenvalues of the dilatation operator, in particular properties such as eigenvalue level repulsion, spectral rigidity, and the spectral form factor. We also show that other diagnost</description>
+      <source url="https://doi.org/10.1103/2bt8-7p3g">Physical Review D</source>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/2bt8-7p3g</guid>
+    </item><item>
+      <title>Simplified approach to extracting nucleon transversity in collinear factorization using near-side energy-energy correlators</title>
+      <link>https://doi.org/10.1103/s3r7-wj85</link>
+      <description>We develop a novel strategy for accessing the transversity parton distribution function (PDF) of the nucleon within collinear factorization using near-side energy-energy correlators in the dihadron fragmentation framework. We show how this removes the complications of previous approaches that must model either intrinsic parton transverse momentum or resonances in the invariant mass distribution of a final-state dihadron. We present leading-order analytical results for transverse-spin observables in semi-inclusive deep-inelastic scattering and electron-positron annihilation, highlighting their close similarity to the expressions one uses in extracting (un)polarized PDFs and (single-hadron) fragmentation functions in collinear factorization. We make predictions for kinematics relevant for existing and future facilities that demonstrate the feasibility of an energy-energy correlator program in extracting the transversity PDF.</description>
+      <source url="https://doi.org/10.1103/s3r7-wj85">Physical Review D</source>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/s3r7-wj85</guid>
+    </item><item>
+      <title>Searching for extra dimensions and copies of the standard model with IceCube</title>
+      <link>https://doi.org/10.1103/p531-5fmg</link>
+      <description>The hierarchy problem remains an open question in particle physics. A number of theories that address this problem lower the fundamental scale of gravity, resulting in observable consequences in the neutrino sector. In this work, we place constraints on low-scale gravity scenarios using high-energy neutrinos observed with the IceCube Neutrino Observatory. The analysis is based on 10.7 years of upward-going muon neutrino data in the energy range from 0.5 to 100 TeV. In this energy range, the theories predict characteristic spectral distortions arising from matter effects when neutrinos propagate through Earth. In the context of large extra dimension models, we constrain the compactification radius of the largest extra dimension to R≲0.17 μm at 90% confidence level for both normal and inverted neutrino mass ordering. For scenarios with multiple Standard Model copies, we obtain lower limits of up to N≳O(400), depending on the value of the lightest neutrino mass. In parts of the parameter </description>
+      <source url="https://doi.org/10.1103/p531-5fmg">Physical Review D</source>
+      <author>et al.</author>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">https://doi.org/10.1103/p531-5fmg</guid>
+    </item><item>
       <title>Measurement of the cross sections for e+e−→pn¯π− at center of mass energies from 3.510 to 4.946 GeV</title>
       <link>https://doi.org/10.1103/pbx9-1wbs</link>
       <description>Using a data sample corresponding to an integrated luminosity of 43.8 fb−1 collected with the BESIII detector at 44 center-of-mass energy points between 3.510 and 4.946 GeV, the Born cross sections for the process e+e−→pn¯π− and its charge-conjugated process are measured. The energy dependence of the dressed cross sections is investigated to search for possible contributions from vector charmonium and charmoniumlike states. No evidence for contributions from the ψ(3770), Y(4230), Y(4360), ψ(4415), Y(4500), or Y(4710) resonances is observed. The upper limits at the 90% confidence level are determined for the products of the electronic partial widths and the branching fractions for the decays of these resonances into the pn¯π−+c.c. final state.</description>
@@ -36,115 +145,6 @@
       <source url="https://doi.org/10.1103/mbrg-yvg1">Physical Review D</source>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">https://doi.org/10.1103/mbrg-yvg1</guid>
-    </item><item>
-      <title>Unified description of color-electric and color-magnetic strings in hybrid vacua of N=2 supersymmetric QCD</title>
-      <link>https://doi.org/10.1103/ygcg-tz3v</link>
-      <description>We study non-Abelian strings supported in r vacua of 4D N=2 supersymmetric QCD with gauge group U(N) and Nf quark hypermultiplets (Nf≥N), where rN (scalar) quarks develop vacuum expectation values. At the quantum level, N−r−1 monopoles in the orthogonal sector of the gauge group also form a condensate. This leads to the formation of flux tubes (strings) that can carry either color-electric or color-magnetic fluxes and confine either quarks or monopoles, respectively. We present a unified description of the 2D effective theory living on the world sheet of this non-Abelian string. In particular, we derive the exact twisted superpotential of the world-sheet theory, which is deformed by the presence of a nonperturbative gaugino condensate in 4D hybrid vacua, using the Gaiotto-Gukov-Seiberg method of resolvents. Next, we extrapolate the 2D-4D correspondence of Bogomol’nyi-Prasad-Sommerfield spectra of the world-sheet theory and 4D supersymmetric QCD (known for quark vacua) to hybrid vacua. </description>
-      <source url="https://doi.org/10.1103/ygcg-tz3v">Physical Review D</source>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/ygcg-tz3v</guid>
-    </item><item>
-      <title>Six-point consistency and uniqueness of the Veneziano amplitude</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)257</link>
-      <description>We establish uniqueness of the Veneziano four-point amplitude in a meromorphic class by combining six-point consistency with a known low-order supersymmetry relation. We consider planar tree-level scattering in four dimensions with a massless maximally supersymmetric vector multiplet and an additional scalar parity condition. A difference of supersymmetry Ward identities isolates massless factorization residues and eliminates every permitted contribution regular in a common kinematic limit. The resulting functional equation holds at every derivative order and fixes all angular dependence from the forward function after subtraction of the massless poles, at fixed Yang-Mills coupling. For a jointly meromorphic amplitude with simple planar poles, a nonempty spectrum of positive mass-squared poles separated from zero by a mass gap, nonnegative coefficients in the partial-wave expansions of scalar residues, and an exact unsubtracted forward dispersion relation, only the pole positions remai</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)257">Journal of High Energy Physics</source>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)257</guid>
-    </item><item>
-      <title>Gauge field flow for chiral gauge theories on a disk boundary</title>
-      <link>https://doi.org/10.1103/cv79-4knw</link>
-      <description>A recent nonperturbative formulation of 2n-dimensional chiral gauge theories relies on realizing chiral fermions on the 2n-dimensional boundary of a 2n+1-dimensional disk manifold [D. B. Kaplan, Phys. Rev. Lett. 132, 141603 (2024) and D. B. Kaplan and S. Sen, Phys. Rev. Lett. 132, 141604 (2024)]. It also requires extending boundary gauge configurations into the interior of the disk using some flow prescription that preserves 2n-dimensional gauge invariance. In this paper we propose a concrete realization of the equation of motion flow with the disk embedded on a square lattice. We couple the flow gauge field to fermions and demonstrate the mechanism of anomaly inflow and anomaly cancellation at work on the lattice. In addition, we consider boundary gauge configurations with net topological charge and demonstrate that boundary instanton-anti-instanton pairs annihilate as one moves into the bulk, whereas unpaired boundary (anti)instantons do not. The latter leads to singularities in the </description>
-      <source url="https://doi.org/10.1103/cv79-4knw">Physical Review D</source>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/cv79-4knw</guid>
-    </item><item>
-      <title>Observation and branching fraction measurements of J/ψ→pp¯KS0KS0 and ψ(3686)→pp¯KS0KS0</title>
-      <link>https://doi.org/10.1103/w2qd-6zdb</link>
-      <description>Using (10.087±0.044)×109 J/ψ events and (2.712±0.014)×109 ψ(3686) events collected by the Beijing spectrometer III detector operating at the Beijing electron-positron collider II collider, we report the first observation of the hadronic decays of J/ψ→pp¯KS0KS0 and ψ(3686)→pp¯KS0KS0, both with statistical significance greater than 10σ. Their branching fractions are determined to be B(J/ψ→pp¯KS0KS0)=(1.60±0.02±0.09)×10−5 and B(ψ(3686)→pp¯KS0KS0)=(3.93±0.24±0.34)×10−6. The ratio of their branching fractions is B(ψ(3686)→pp¯KS0KS0)/B(J/ψ→pp¯KS0KS0)=(24.6±1.5±2.1)%, which deviates from theoretical expectation by 4.6σ. Here, the first uncertainties are statistical and the second systematic. We have also examined the pp¯ invariant mass distributions in these decays, and no significant enhancement near the pp¯ near threshold is found.</description>
-      <source url="https://doi.org/10.1103/w2qd-6zdb">Physical Review D</source>
-      <author>et al.</author>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/w2qd-6zdb</guid>
-    </item><item>
-      <title>Infinite-Order Lattice Chiral Anomalies and CPT Symmetry</title>
-      <link>https://doi.org/10.1103/9qg3-byq5</link>
-      <description>A key property of a global symmetry’s anomaly is its order: the smallest integer n for which the diagonal symmetry of the n-copy system is anomaly-free. While many familiar lattice anomalies have finite order, perturbative anomalies in the continuum—those captured by Feynman diagrams—have infinite order. In this Letter, we show that the Onsager symmetry, a lattice realization of the chiral symmetry of a 1+1d massless Dirac fermion, has an order-two anomaly. However, imposing lattice CPT symmetry enhances this anomaly from order two to infinite order, yielding a lattice chiral symmetry structure that more faithfully matches the continuum chiral anomaly.</description>
-      <source url="https://doi.org/10.1103/9qg3-byq5">Physical Review Letters</source>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/9qg3-byq5</guid>
-    </item><item>
-      <title>Entanglement in the θ-vacuum</title>
-      <link>https://doi.org/10.1103/bl1f-hw29</link>
-      <description>We compute the entanglement entropy and the entanglement spectrum of the vacuum state in the massive Schwinger model at a finite θ angle. By computing two-point correlation functions, we show that the correlation length diverges in the critical region. We clarify the physical origin of entanglement entropy enhancement at θ=π by relating it to the competition between distinct vacuum branches of electric-flux. We show that the peak near θ=π persists across the range of masses studied and corresponds to the point of maximal competition between distinct vacuum branches with opposite electric-field orientation, where quantum fluctuations due to fermion pair creation are maximized. While this entropy enhancement is generic, a pronounced compression of the low-lying entanglement spectrum at θ=π distinguishes the near-critical case (m/g≃0.33). Using the Bisognano-Wichmann (BW) theorem, we construct a lattice BW entanglement Hamiltonian and compare it with the exact modular Hamiltonian obtained</description>
-      <source url="https://doi.org/10.1103/bl1f-hw29">Physical Review D</source>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/bl1f-hw29</guid>
-    </item><item>
-      <title>One-point functions in 2D and 4D Janus interfaces</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)241</link>
-      <description>We calculate one-point functions of the marginal operators dual to the space-varying dilaton in 4D and 2D holographic Janus interfaces, extending the results of [1]. We compare the strongly coupled supergravity and weakly coupled CFT limits for 𝒩 = 0, 1, 2, 4 Janus interfaces in 4D 𝒩 = 4 SYM and for non-supersymmetric and half-BPS Janus interfaces in the 2D D1–D5 CFT. In 4D, the 𝒩 = 0, 1 results agree only to first order in the jump parameter, and the 𝒩 = 2, 4 result agrees exactly. In 2D, exact agreement holds for the half-BPS interface, whereas the non-supersymmetric interface agrees only to first order.</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)241">Journal of High Energy Physics</source>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)241</guid>
-    </item><item>
-      <title>Mellin moments of proton unpolarized generalized parton distributions at nonzero skewness from lattice QCD with a neural-network parametrization</title>
-      <link>https://doi.org/10.1103/cd4w-smby</link>
-      <description>We use lattice QCD to determine the generalized form factors (GFFs) entering the first four Mellin moments of the unpolarized isovector (u−d) proton generalized parton distributions at nonzero skewness. The framework combines the polynomiality of the moments in the skewness ξ, with the short-distance expansion formalism, allowing the lattice-extracted reduced Ioffe-time distributions to be expressed in terms of GFFs. In order to extract the GFFs by fitting these relations to the lattice data, we parametrize each GFF with an artificial neural network as a continuous function of the invariant momentum transfer squared t, which accommodates the kinematic coverage of the data in a flexible way. With this fit, we determine the 14 GFFs that enter the first four Mellin moments, including the skewness-dependent GFFs. From the extracted GFFs, we obtain the quark total angular momentum of the isovector combination, Ju−d=0.296(11)(7) in the MS¯ scheme at μ=2 GeV, in agreement with previous lattic</description>
-      <source url="https://doi.org/10.1103/cd4w-smby">Physical Review D</source>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/cd4w-smby</guid>
-    </item><item>
-      <title>Holographic codes and bulk RG flows</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)235</link>
-      <description>We consider the coarse-graining of holographic quantum error correcting codes under a generalized notion of bulk renormalization-group flow. In particular, we study the renormalization under this flow of the A/4G term in the Faulkner-Lewkowycz-Maldacena formula and in its Rényi generalization. This provides a general quantum code perspective on the arguments of Susskind and Uglum. Specifically, given a ‘UV’ code with two-sided recovery and appropriately flat entanglement spectrum together with a set of ‘seed’ states in the UV code, we explicitly construct an ‘IR’ code with corresponding properties which contains the given seed states and is of minimal size in a sense we describe.</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)235">Journal of High Energy Physics</source>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)235</guid>
-    </item><item>
-      <title>Model-independent ZH production cross section at FCC-ee</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)239</link>
-      <description>This paper presents prospects for measuring the model-independent ZH production cross section at the FCC-ee using the recoil-mass method at center-of-mass energies of 240 GeV and 365 GeV. Analyses are carried out in the muon, electron, and hadronic decay modes of the associated Z boson. The event selections rely primarily on the kinematics of the reconstructed Z decay products, ensuring maximal independence from specific Higgs boson decay modes, while multivariate techniques are employed to further enhance sensitivity. The statistical interpretation of the leptonic and hadronic final states at 240 GeV, with an integrated luminosity of 10.8 ab , yields relative precisions of 0.52% for the combined leptonic channels and 0.38% for the hadronic channel. Their full statistical combination leads to uncertainties of 0.31% at 240 GeV and 0.52% at 365 GeV, the latter assuming an integrated luminosity of 3.12 ab . Dedicated statistical tests demonstrate model independence at the level of the obt</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)239">Journal of High Energy Physics</source>
-      <author>et al.</author>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)239</guid>
-    </item><item>
-      <title>Mixing-suppressed inelastic dark matter: A minimal model for the LZ 248 keV event</title>
-      <link>https://doi.org/10.1103/dtls-gx2m</link>
-      <description>We construct a minimal Majorana singlet-vectorlike-doublet model for the single nuclear-recoil-like event reported by LUX-ZEPLIN (LZ) near 248 keV. At the splitting inferred from the recoil energy, an electroweak-strength Z transition predicts thousands of events; singlet-doublet mixing suppresses the rate without moving the recoil spectrum. Fixed-coupling interpretations instead require a larger splitting in the extreme halo tail, but solar gravitational acceleration removes this suppression, while the larger splitting shifts recoils toward LZ’s empty high-energy sideband. In our model, the same mixing suppresses solar capture and annihilation, while the small mass gap required for coannihilation weakens Higgs-mediated cooling, allowing the captured population to remain extended and out of equilibrium. Imposing the relic abundance and normalizing the rate to one event leaves a two-dimensional mass-splitting parameter space. A thermalized population gives the conservative IceCube limit</description>
-      <source url="https://doi.org/10.1103/dtls-gx2m">Physical Review D</source>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/dtls-gx2m</guid>
-    </item><item>
-      <title>Modular flow and the area operator</title>
-      <link>https://doi.org/10.1007/JHEP12(2026)236</link>
-      <description>In the context of the AdS/CFT correspondence, the Jafferis-Lewkowycz-Maldacena-Suh (JLMS) formula relates the boundary modular Hamiltonian to the HRT area operator and the corresponding bulk modular Hamiltonian. In standard discussions of a holographic code built from perturbative excitations on a fixed classical background, the A/4G term dominates over the bulk modular Hamiltonian in the limit G → 0. However, this setup is insufficient to describe the action of boundary modular flows that change the classical background. In contrast, our recent discussion of ‘large’ codes provides a useful framework to obtain a JLMS formula that relates bulk and boundary modular flows acting on appropriate states in the code. Here, one sees that the bulk modular Hamiltonian is not in fact subdominant when the modular flow defined by one state acts on another state peaked around a sufficiently different classical background. Instead, the bulk modular Hamiltonian can be of order 1/G and can dominate ove</description>
-      <source url="https://doi.org/10.1007/JHEP12(2026)236">Journal of High Energy Physics</source>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1007/JHEP12(2026)236</guid>
-    </item><item>
-      <title>Search for Dark Matter Particle Interactions in an Extended Nuclear Recoil Energy Window with the LUX-ZEPLIN (LZ) Experiment</title>
-      <link>https://doi.org/10.1103/zh6b-1771</link>
-      <description>We report on a search for dark matter particles interacting with xenon nuclei in an exposure of 2.84 tonne−yr with the LUX-ZEPLIN experiment. An extended nuclear recoil energy window up to approximately 270 keV enables searches for effective field theory and inelastic models of dark matter where high-energy recoils account for a larger fraction of the predicted recoil spectrum compared to the nominal spin independent interaction. We observe one event with characteristics consistent with a nuclear recoil of 248±23(stat)±23(sys) keV, in a region where the known background expectation is low. A profile likelihood ratio test finds tension with the background-only hypothesis at a global significance of 2.6σ when accounting for look-elsewhere effects, with a maximum local significance of 3.4σ across the models tested. We describe the analysis and event of interest, the background model used in the statistical inference, and detail several of the rare background topologies considered.</description>
-      <source url="https://doi.org/10.1103/zh6b-1771">Physical Review Letters</source>
-      <author>et al.</author>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/zh6b-1771</guid>
-    </item><item>
-      <title>Final report on the measurement of the positive muon anomalous magnetic moment at Fermilab to 127 ppb precision</title>
-      <link>https://doi.org/10.1103/l9mn-bblh</link>
-      <description>This report details the final measurement of the muon magnetic anomaly, aμ=(gμ−2)/2, by the Muon g−2 experiment at Fermi National Accelerator Laboratory (FNAL), using positive muons collected from 2021 to 2023. The value of aμ is determined from the ratio of the anomalous spin precession frequency to the shielded proton precession frequency in the muon storage ring magnetic field, combined with external constants known at the 22 ppb level. The new dataset, containing over 2.5 times the statistics of our previous results, yields aμFNAL Run−4/5/6=116 592 0710(162)×10−12 (139 ppb), or aμFNAL=116 592 0705(148)×10−12 (127 ppb) when combined with our previous results. The new experimental world average, dominated by the measurements at FNAL, is aμExp=116 592 0715(145)×10−12 (124 ppb).</description>
-      <source url="https://doi.org/10.1103/l9mn-bblh">Physical Review D</source>
-      <author>et al.</author>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/l9mn-bblh</guid>
-    </item><item>
-      <title>Endothermic Z′-portal dark matter: LZ-LHC complementarity</title>
-      <link>https://doi.org/10.1103/2zxc-4b6l</link>
-      <description>Motivated by the 2.6σ high-energy recoil event recently reported by the LUX-ZEPLIN (LZ) Collaboration, we consider an endothermic Z′-portal Majorana dark matter framework and discuss the complementarity between the LZ event and LHC searches for a Z′ resonance. As a concrete realization, we consider a gauged U(1) B−L extension of the Standard Model. The phenomenology of the framework is essentially controlled by two free parameters: the U(1) B−L gauge coupling gBL and the Z′ boson mass mZ′. For a fixed mZ′, the observed dark matter abundance requires the dark matter mass to be near the Z′ resonance, mDM∼mZ′/2, and sets a lower bound on gBL. Complementarily, LHC searches for a Z′ resonance set an upper bound on gBL. The parameter space allowed by the dark matter abundance and LHC constraints can account for the recent LZ event. The synergy between future Z′ resonance searches at the High-Luminosity LHC and the LZ experiment may provide a test of this framework.</description>
-      <source url="https://doi.org/10.1103/2zxc-4b6l">Physical Review D</source>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://doi.org/10.1103/2zxc-4b6l</guid>
     </item><item>
       <title>Low-energy threshold and multi-messenger trigger system for the JUNO experiment * We are grateful for the ongoing cooperation from the China General Nuclear Power Group and the Taishan Nuclear Power Joint Venture Co. Ltd.This work was supported in part by: the Chinese Academy of Sciences, the National Key R&amp;D Program of China, the People's Government of Guangdong Province, the New Cornerstone Science Foundation, and the Tsung--Dao Lee Institute of Shanghai Jiao Tong University in China. We appreciate the contributions from the Institut National de Physique Nucl'eaire et de Physique des Particules (IN2P3) in France, the Istituto Nazionale di Fisica Nucleare (INFN) in Italy, the Fonds de la Recherche Scientifique (F.R.S.--FNRS) and the Institut Interuniversitaire des Sciences Nucl'eaires (IISN) in Belgium, the European Structural and Investment Funds, the Czech Ministry of Education, Youth and Sports and the Charles University Research Center in Czech Republic, the Deutsche Forschungsgemeinschaft (DFG), the Helmholtz Association, and the Cluster of Excellence PRISMA++ in Germany, the Joint Institute for Nuclear Research (JINR), the Slovak Research and Development Agency in the Slovak Republic, the MOST and MOE in Taipei, the Program Management Unit for Human Resources &amp; Institutional Development, Research and Innovation, Chulalongkorn University, and Suranaree University of Technology in Thailand, the Science and Technology Facilities Council (STFC) in the United Kingdom, and the University of California at Irvine and the National Science Foundation (NSF) in the United States. We also acknowledge the computing resources provided by the Chinese Academy of Sciences, IN2P3, INFN, and JINR, which are essential for data processing and analysis within the JUNO Collaboration.</title>
       <link>https://doi.org/10.1088/1674-1137/aeb3f7</link>
